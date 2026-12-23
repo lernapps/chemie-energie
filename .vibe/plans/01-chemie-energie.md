@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: chemie-energie, first version
@@ -61,7 +61,13 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - Erledigt: Recherche und Plan genehmigt (Auflagen unter Key decisions), `create`, Grundgerüst (Format 2,
   `chemie/energie`, de+en, ein Platzhalterkapitel `umwandeln`), Komponente `src/components/EnergieAnzeige.*`.
 - Als Nächstes: Content-Guide (`.agents/skills/app-content/SKILL.md`), dann die Musterseite.
-- C-02 fehlt noch in `vorgaben`: Stellen offen lassen.
+- C-02 liegt in `src/components/` (siehe „Komponente C-02“): offene Versuchsstellen damit füllen.
+
+### Für den PR
+
+- C-02 übernommen (chemie-stoffe 9bc18a6): nur Formatierung geändert (`vp check --fix`, sonst `checks-pass` rot).
+- `.github/workflows/pages.yml`: Job `preview` abgeschaltet (`if: false`), weil Regeln §6 Veröffentlichen und Pages
+  verbieten. `app` prüft weiter, `deploy` (nur `main`) unverändert.
 
 ### Befehle (in /home/user/chemie-energie)
 
@@ -401,8 +407,19 @@ Satz `aria-live`, keine Überschriften, Test für die Logik (Summen, Teile je `a
 
 #### Komponente C-02 `VersuchAnzeige` (fremd, Repo chemie-stoffe)
 
-Noch nicht da. Nicht nachbauen; Stellen oben offen lassen (Text „Das siehst du“ trägt bis dahin) und im PR listen.
-Später nach /home/user/vorgaben/konzepte/komponenten/ bzw. aus `chemie-stoffe` kopieren, Herkunft im Dateikopf.
+Übernommen nach `src/components/VersuchAnzeige.{vue,ts,test.ts}` und `VersuchZeichen.ts` (vorgaben aed363b,
+chemie-stoffe 9bc18a6); nur vom Formatierer umbrochen, sonst unverändert, nicht nachbauen. Noch auf keiner Seite.
+
+So kommt sie auf eine Seite: Block `type: vue-component`, `component: VersuchAnzeige`, `nojs` (je Sprache) und `props`:
+- `gefaess`: `becherglas` | `reagenzglas`
+- `geraete`: `brenner`, `thermometer`, `leitfaehigkeit`, `glimmspan`, `kalkwasser`, `knallgas` (max. zwei Messgeräte)
+- `sicherheit`: `schutzbrille`, `handschuhe`, `abzug`, `ghs02/03/05/07` oder `[]`
+- `schritte`: je `{ satz: {de,en}, inhalt: { fluessig: 0–1, farbe, feststoff, eis, blasen, trueb }, stand: { thermometer: 21, … } }`
+- `texte` (je de/en): `bild`, `ebene`, `schritt` (mit `{n}`, `{m}`), `zurueck`, `weiter`, `sicherheit` (Wort je Zeichen),
+  dazu die Wörter der Geräte (`thermometer` mit `{t}`, `brennerAn/Aus`, …)
+- `skala`: optional `{ von, bis }`
+YAML-Beispiel und Gerätetabelle: /home/user/vorgaben/konzepte/komponenten/C-02/README.md, Wörter in `demo/versuche.js`.
+Der Satz nennt nur, was man sieht. Waage und Ballon fehlen (#419). GESTIS je Versuch selbst abgleichen.
 
 #### Neues Kapitel oder neue Seite
 

@@ -51,11 +51,8 @@ jobs:
     steps:
       - uses: lernapps/tooling/actions/app-publish@v0.27.0
   preview:
-    # a pull request from this repo only; on closing, it removes the preview without a check
-    if: >-
-      always() && github.event_name == 'pull_request' &&
-      github.event.pull_request.head.repo.full_name == github.repository &&
-      (github.event.action == 'closed' || needs.app.result == 'success')
+    # Abgeschaltet: die Regeln (§6) verbieten Veröffentlichen und Pages, auch die PR-Vorschau auf gh-pages.
+    if: false
     needs: app
     runs-on: ubuntu-latest
     permissions:
