@@ -155,9 +155,9 @@ blocks:
       - type: text
         text:
           de: |
-            Und wenn ein Gemisch beim Reagieren kälter wird? Dann nehmen die Stoffe Energie aus der Umgebung auf. Ihre Produkte liegen höher. Die Reaktion ist **endotherm**.
+            Und wenn ein Gemisch beim Reagieren kälter wird, ohne dass du kühlst? Dann nehmen die Stoffe Energie aus der Umgebung auf. Ihre Produkte liegen höher. Die Reaktion ist **endotherm**. Das gilt auch für Reaktionen, die nur laufen, solange du heizt: Dort wird nichts kälter.
           en: |
-            What if a mixture gets colder while reacting? Then the substances take up energy from the surroundings. Its products are higher. The reaction is **endothermic**.
+            What if a mixture gets colder while reacting, without any cooling? Then the substances take up energy from the surroundings. Their products are higher. The reaction is **endothermic**. This also holds for reactions that only run while you heat them: there nothing gets colder.
       - type: vue-component
         component: EnergieAnzeige
         props:
@@ -266,10 +266,10 @@ blocks:
         task:
           text:
             de: |
-              Zwei Gemische reagieren (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C
+              Zwei Gemische reagieren, niemand heizt (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C
               auf {{m.b1}} °C. Bei welchem Gemisch zeichnest du die Stufe der Produkte **tiefer**?
             en: |
-              Two mixtures react (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
+              Two mixtures react, nobody heats them (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
               {{m.b1}} °C. For which mixture do you draw the level of the products **lower**?
         answer:
           value: m.antwort
@@ -293,8 +293,8 @@ blocks:
               de: "Genau umgedreht. Frag bei jedem Gemisch: Geht die Energie an die Umgebung oder kommt sie von dort?"
               en: "Exactly the wrong way round. Ask for each mixture: does the energy go to the surroundings or come from there?"
         hint:
-          de: "Prüfe A und B einzeln. Wärmer: Energie geht an die Umgebung. Kälter: Energie kommt aus der Umgebung."
-          en: "Check A and B one by one. Warmer: energy goes to the surroundings. Colder: energy comes from them."
+          de: "Prüfe A und B einzeln. Niemand heizt. Wärmer: Energie geht an die Umgebung. Kälter: Energie kommt aus der Umgebung."
+          en: "Check A and B one by one. Nobody heats. Warmer: energy goes to the surroundings. Colder: energy comes from them."
       - type: ordering
         id: zeichnen-schritte
         text:

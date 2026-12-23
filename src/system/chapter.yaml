@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "System, Umgebung und Katalysator", en: "System, surroundings and catalyst" }
-pages: [system-umgebung, das-brauchst-du, loesungswaerme, katalysator]
+pages: [das-brauchst-du, system-umgebung, loesungswaerme, katalysator]
 selfAssessment:
   pages:
     - exercises:
@@ -8,7 +8,7 @@ selfAssessment:
         - /system/system-umgebung/#fluss-richtung
     - exercises:
         - /system/loesungswaerme/#waerme-oder-kalt
-        - /system/loesungswaerme/#temperaturaenderung
+        - /system/loesungswaerme/#erklaerung
     - exercises:
-        - /system/katalysator/#ea-mit-kat
-        - /system/katalysator/#bleibt-gleich
+        - /system/katalysator/#warum-schneller
+        - /system/katalysator/#kalter-katalysator

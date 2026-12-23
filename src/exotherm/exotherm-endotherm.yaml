@@ -20,8 +20,8 @@ blocks:
       - type: single-choice
         id: geraet-waehlen
         text:
-          de: Zwei Stoffe reagieren im Glas. Womit prüfst du, ob dabei Wärme abgegeben oder aufgenommen wird?
-          en: Two substances react in a glass. What do you use to check whether heat is given off or taken up?
+          de: Zwei Stoffe reagieren im Glas, ohne dass du heizt. Womit prüfst du, ob dabei Wärme abgegeben oder aufgenommen wird?
+          en: Two substances react in a glass without any heating. What do you use to check whether heat is given off or taken up?
         options:
           - text: { de: Mit einer Waage, en: With a balance }
             correct: false
@@ -65,7 +65,7 @@ blocks:
         props:
           gefaess: reagenzglas
           geraete: [thermometer]
-          sicherheit: [schutzbrille, handschuhe, ghs02, ghs07]
+          sicherheit: [schutzbrille, handschuhe, ghs02, ghs05, ghs07]
           skala: { von: 0, bis: 40 }
           texte:
             bild:
@@ -80,6 +80,7 @@ blocks:
                 { de: "Schutzbrille tragen: Säure kann die Augen schädigen", en: "Wear goggles: acid can harm eyes" }
               handschuhe: { de: "Schutzhandschuhe tragen", en: "Wear protective gloves" }
               ghs02: { de: "Magnesium und Wasserstoff: entzündbar", en: "Magnesium and hydrogen: flammable" }
+              ghs05: { de: "Salzsäure: kann Metalle angreifen", en: "Hydrochloric acid: may corrode metals" }
               ghs07:
                 {
                   de: "Salzsäure: reizt Haut, Augen und Atemwege",
@@ -98,8 +99,8 @@ blocks:
               inhalt: { fluessig: 0.6, farbe: farblos, feststoff: grau, blasen: true }
               stand: { thermometer: 31 }
         nojs:
-          de: "Versuch (Stoffe), nur zum Ansehen: Magnesium kommt in verdünnte Salzsäure. Gasblasen (Wasserstoff) steigen auf, die Temperatur steigt (Beispielwerte: 20 °C auf 31 °C). Schutzbrille und Handschuhe tragen. Magnesium und Wasserstoff sind entzündbar, Salzsäure reizt Haut, Augen und Atemwege."
-          en: "Experiment (substance level), watch only: magnesium is added to dilute hydrochloric acid. Bubbles of gas (hydrogen) rise, the temperature rises (example values: 20 °C to 31 °C). Wear goggles and gloves. Magnesium and hydrogen are flammable, hydrochloric acid irritates skin, eyes and airways."
+          de: "Versuch (Stoffe), nur zum Ansehen: Magnesium kommt in verdünnte Salzsäure. Gasblasen (Wasserstoff) steigen auf, die Temperatur steigt (Beispielwerte: 20 °C auf 31 °C). Schutzbrille und Handschuhe tragen. Magnesium und Wasserstoff sind entzündbar, Salzsäure reizt Haut, Augen und Atemwege und kann Metalle angreifen."
+          en: "Experiment (substance level), watch only: magnesium is added to dilute hydrochloric acid. Bubbles of gas (hydrogen) rise, the temperature rises (example values: 20 °C to 31 °C). Wear goggles and gloves. Magnesium and hydrogen are flammable, hydrochloric acid irritates skin, eyes and airways and may corrode metals."
       - type: text
         text:
           de: |
@@ -164,16 +165,19 @@ blocks:
       - type: definition
         term: { de: endotherm, en: endothermic }
         explanation:
-          de: "Eine Reaktion, bei der die Stoffe Energie aus der Umgebung aufnehmen. Die Umgebung wird kälter."
-          en: "A reaction in which the substances take up energy from the surroundings. The surroundings get colder."
+          de: "Eine Reaktion, bei der die Stoffe Energie aus der Umgebung aufnehmen. Ohne Heizen wird die Umgebung dabei kälter. Manche laufen nur, solange man heizt."
+          en: "A reaction in which the substances take up energy from the surroundings. Without heating, the surroundings get colder. Some only run while they are heated."
       - type: text
         text:
           de: |
             Im Glas misst das Thermometer das Gemisch. **Steigt** die Temperatur, hat die Reaktion Wärme freigesetzt.
             Diese Wärme geht danach an die Umgebung: Die Reaktion ist exotherm.
 
-            **Sinkt** die Temperatur, braucht die Reaktion Energie. Sie holt sie aus dem Wasser und dem Glas, deshalb
+            **Sinkt** die Temperatur, ohne dass du kühlst, braucht die Reaktion Energie. Sie holt sie aus dem Wasser und dem Glas, deshalb
             werden diese kälter. „Kälte“ entsteht dabei nicht: Es fehlt Wärme. Die Reaktion ist endotherm.
+
+            Manche endothermen Reaktionen laufen nur, wenn du dauernd heizt. Dann wird die Umgebung nicht kälter, und
+            trotzdem nehmen die Stoffe Energie auf.
 
             **Eine harmlose Version von Versuch 2 für zu Hause:** Gib Brausepulver in wenig Wasser und fühle am Glas. Das Glas
             wird etwas kühler.
@@ -181,8 +185,11 @@ blocks:
             In the glass the thermometer measures the mixture. If the temperature **rises**, the reaction has released
             heat. This heat then goes to the surroundings: the reaction is exothermic.
 
-            If the temperature **drops**, the reaction needs energy. It takes it from the water and the glass, so they
+            If the temperature **drops** without any cooling, the reaction needs energy. It takes it from the water and the glass, so they
             get colder. No “coldness” is made: heat is missing. The reaction is endothermic.
+
+            Some endothermic reactions only run while you keep heating. Then the surroundings do not get colder, yet the
+            substances still take up energy.
 
             **A safe version of experiment 2 for home:** put sherbet powder into a little water and feel the glass. The
             glass gets a little cooler.
@@ -212,6 +219,18 @@ blocks:
             message:
               de: "Die Zahl der Grade passt, die Richtung nicht. Ist der Wert gestiegen oder gesunken?"
               en: "The number of degrees fits, the direction does not. Did the value rise or fall?"
+          - answer: -5
+            message:
+              {
+                de: "Ein Teilstrich daneben. Zähle die Striche an beiden Thermometern.",
+                en: "One mark off. Count the marks on both thermometers.",
+              }
+          - answer: -7
+            message:
+              {
+                de: "Ein Teilstrich daneben. Zähle die Striche an beiden Thermometern.",
+                en: "One mark off. Count the marks on both thermometers.",
+              }
           - answer: 15
             message:
               de: Du hast nur den Endwert abgelesen. Gefragt ist die Änderung.
@@ -231,10 +250,10 @@ blocks:
         task:
           text:
             de: |
-              Zwei Gemische reagieren (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C
+              Zwei Gemische reagieren, niemand heizt (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C
               auf {{m.b1}} °C. Bei welchem Gemisch ist die Reaktion **exotherm**?
             en: |
-              Two mixtures react (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
+              Two mixtures react, nobody heats them (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
               {{m.b1}} °C. For which mixture is the reaction **exothermic**?
         answer:
           value: m.antwort
@@ -263,8 +282,8 @@ blocks:
       - type: multiple-choice
         id: beobachtung
         text:
-          de: Ein Gemisch in Wasser wird beim Reagieren kälter. Was stimmt?
-          en: A mixture in water gets colder while reacting. What is true?
+          de: Ein Gemisch in Wasser wird beim Reagieren kälter, ohne dass jemand kühlt. Was stimmt?
+          en: A mixture in water gets colder while reacting, without any cooling. What is true?
         options:
           - text: { de: Die Reaktion erzeugt Kälte und gibt sie ab., en: The reaction makes coldness and gives it off. }
             correct: false

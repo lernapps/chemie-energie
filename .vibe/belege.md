@@ -45,3 +45,10 @@ Fachlich:
 
 - Konzentrationen: H₂O₂ ist mit einem 30-%-Datenblatt belegt; GHS05 (H318) gilt ab 8 %. Salzsäure mit einem 10-%-Datenblatt.
   Die App nennt keine Konzentrationen und zeigt die Versuche nur; die Zeichen setzen diese Bereiche voraus.
+
+# Nachtrag nach der Lernbarkeitsprüfung und Fachabnahme
+
+- Lagerfeuer brennt weiter, weil die exotherme Reaktion die Aktivierungsenergie liefert: de.wikipedia.org/wiki/Aktivierungsenergie
+- Katalysator wirkt nur in einem Temperaturbereich (Kaltstart): de.wikipedia.org/wiki/Fahrzeugkatalysator
+- Salzsäure H290 (GHS05): Hedinger-Datenblatt oben · Mangan(IV)-oxid H373 (GHS08): Labbox-Datenblatt oben
+- Wunderkerze bleibt gestrichen (Abbrand nicht belegt).

@@ -15,8 +15,8 @@ Erklär-App (Deutsch und Englisch) für `chemie/energie`, Issue lernapps/apps#42
 Komponenten:
 
 - `EnergieAnzeige` (neu, nur Anzeige): Energiekette, Stufen, Berg, Katalysator, System und Umgebung, Schritt für Schritt.
-- `VersuchAnzeige` (C-02, aus `chemie-stoffe` 9bc18a6): Versuche zum Zusehen.
-- Ein Test prüft die vier Aufgabengeneratoren mit einem naiven Löser über 67 Seeds.
+- `VersuchAnzeige` (C-02, neu aus `origin/vorgaben` d63e769): Versuche zum Zusehen.
+- Ein Test prüft die sieben Aufgabengeneratoren mit naiven Lösern über 67 Seeds.
 
 ## Schlussprüfungen
 
@@ -31,13 +31,13 @@ Agenten erneut gegengeprüft** (auch nicht fachlich).
 | schwer: Systembild umschloss Glas samt Wasser | Salz als Bodensatz, Grenze nur darum, Pfeile zwischen Wasser und Salz; Test ergänzt |
 | schwer: „Zu Hause“ bezog sich auf den Säureversuch | hinter Versuch 2, als harmlose Version davon |
 | schwer: Lösungswärme zählte Wasser zum System | Stufen „festes Salz“ → „gelöstes Salz“, Wasser ist Umgebung, Satz „als Ganzes“ gestrichen |
-| mittel: Braunstein ohne H373 | Text ergänzt („kann … Organe schädigen“); **Zeichen GHS08 fehlt**, C-02 kennt es nicht und wird hier nicht geändert |
+| mittel: Braunstein ohne H373 | Text ergänzt („kann … Organe schädigen“); Zeichen GHS08 ergänzt (siehe Fachabnahme) |
 | mittel: Versuch 1 ohne Handschuhe und Säuregefahr | Handschuhe, GHS07, Gas „Wasserstoff“ genannt |
 | mittel: Harnstoff als „Salz“ | „andere Stoffe“ |
 | leicht: „gemessen“ bei Beispielwerten | umformuliert |
 | leicht: „Berg niedriger“ als Zeitschritt | ersetzt durch „Span flammt auf“ |
 | leicht: Konzentrationsbereich H₂O₂ | in `.vibe/belege.md` |
-| leicht: Zeichen ohne Commons-Dateinamen | nicht geändert: Datei gehört zu C-02; Dateinamen ungeprüft |
+| leicht: Zeichen ohne Commons-Dateinamen | das neue C-02 nennt die Dateien in seiner README |
 
 ### Prüfung als Kind (de/en, 360 px)
 
@@ -51,15 +51,56 @@ Agenten erneut gegengeprüft** (auch nicht fachlich).
 | mittel: Wortbruch in Sortieraufgaben | „Zugeben“ statt „Dazugeben“; der Umbruch selbst ist ein Fund an die Vorlage und kommt bei langen Wörtern weiter vor |
 | niedrig: „1 Teile“, „Teile“ unerklärt, Geschichte springt, „20 Teile“ keine Zahl | behoben |
 
+## Prüfung der Lernbarkeit
+
+Neuer Agent (`fable`), Bericht: `.vibe/lernpruefung.md` (Stand 3a982fd). Behoben, mit Tests, `lernapps check` und im
+Browser (360 px, de/en, geänderte Übungen richtig und falsch geklickt). Die Nachprüfung der behobenen Stellen steht
+**noch aus**.
+
+| Fund | Änderung |
+|---|---|
+| F1 Schlagwort-Übungen | neue Fälle: Das erste Schlagwort führt zur falschen Form; Schlagwort-Löser im Test |
+| F2 Abschreiben | vier neue Fälle, die nicht im Text stehen |
+| F3 Kapitel 1 ohne Schluss | zwei schwierigere Übungen (`wohin-die-sieben`, `licht-anteil`) und Rückblick |
+| F4 Reiben, Grenze des Kugelbilds | Reiben liefert Wärme als Anstoß; Kugel ist nur ein Bild. **Offen:** Bildfolge zum Streichholz (C-02 zeigt kein Streichholz) |
+| F5 Kapitel 2 endet trivial | `ablauf` ersetzt durch `ea-endotherm`, `holzstoss`, `methan` |
+| F6 Warum schneller | zwei Sätze und `warum-schneller` |
+| F7 Merk-Aufgabe am Ende | `diagramm-vergleichen` mit Begründung, `kat-energie`, `kalter-katalysator` statt `kat-ablauf` |
+| F8 „1 Teile“ | Strahlung ab 2 |
+| kann später, behoben | F11 (nur `grenze`), F12, F14, F16 (teilweise: Auswahl neu, Schritt 1 genannt), F17, F18 (Satz, Teilstrich-Hinweise, Seitenziele) |
+
+Nicht behoben:
+
+- F9 `temperaturaenderung`: Ein Umbau überschneidet sich mit `erklaerung`; die Übung ist aus der Selbsteinschätzung genommen.
+- F10 gleiche A/B-Form, F15 Bild der Teilchenebene: brauchen neue Aufgabenformen und Bilder, nicht billig.
+- F11 bei `kerze-kuerzer` und `temperatur-oder-energie`, F13 Vorhersagen: Feinschliff, nicht gemacht.
+- F16 Aufgabe 13 („Festlegung dieser App“): ohne die Festlegung wäre die Frage nicht eindeutig.
+- F18 Halbgeviertstrich im Zahlenfeld und kleine Legende im Katalysator-Bild: Vorlage bzw. gemeinsame Komponente.
+- Bei frei getippten Zahlen ohne bekannten Fehler bleibt der Standardtext der Vorlage.
+
+## Fachabnahme des Orchestrators
+
+| Punkt | Änderung |
+|---|---|
+| PR-Vorschau | `pages.yml` entspricht wieder der Vorlage, siehe unten |
+| C-02 | neu kopiert: Gefahrzeichen schrumpfen bei 360 px nicht mehr, `ghs08` vorhanden |
+| Braunstein | `ghs08` (H373); beim Ausrufezeichen bleibt „gesundheitsschädlich“; die Ansicht ohne JavaScript nennt die Gefahren |
+| Magnesium mit Salzsäure | `ghs05` (H290: kann Metalle angreifen) |
+| „1 Teile“ im Generator | Strahlung 2 bis 8 |
+| endotherm | „Umgebung wird kälter“ gilt nur ohne Heizen; Texte, Übungen und Rückmeldungen (de/en) angepasst |
+
+## PR-Vorschau
+
+`.github/workflows/pages.yml` ist wie in der Vorlage: Der Job `preview` läuft bei Pull Requests aus diesem Repo. Laut
+Orchestrator schreibt er im privaten Repo ohne Pages nur den Branch `gh-pages`. Pages-Einstellungen und Sichtbarkeit
+wurden nicht angefasst. `deploy` läuft nur auf `main`: **Ein Merge nach `main` löst `deploy` aus.**
+
 ## Entscheidungen
 
 - **Systemgrenze ist eine Festlegung:** System = die reagierenden oder sich lösenden Stoffe; Wasser, Gefäß, Thermometer und
   Luft sind Umgebung. So bleibt „Die Umgebung wird wärmer: Das System gibt Energie ab“ überall gleich anwendbar. Das Issue
   schreibt „System (Reaktionsgefäß)“; die App nennt eine andere Grenze nicht falsch, sondern „nicht die Festlegung dieser App“.
 - Magnesium mit Salzsäure und H₂O₂ mit Braunstein werden nur gezeigt, ohne Mengen und Anleitung.
-- `.github/workflows/pages.yml`: Job `preview` abgeschaltet (`if: false`), weil Veröffentlichen und Pages für diese
-  Arbeit ausgeschlossen sind. `app` prüft weiter, `deploy` (nur `main`) ist unverändert. **Ein Merge nach `main` löst
-  `deploy` aus.**
 - C-02 wurde nur umformatiert (`vp check --fix`, sonst `checks-pass` rot), inhaltlich nicht geändert.
 - GESTIS-Vorfall: Ein Subagent rief die GESTIS-API mit einem nicht für uns ausgestellten Token auf. Die
   Berechtigungsprüfung sperrte das, die Sperre wurde nicht umgangen.
@@ -72,7 +113,7 @@ Agenten erneut gegengeprüft** (auch nicht fachlich).
 - Konzentrationen von Salzsäure und H₂O₂: **ungeprüft** (die App nennt keine; die Zeichen setzen 10 % Säure und H₂O₂ ab
   8 % voraus).
 - Temperaturen (Beispiel- und Übungswerte): **ungeprüft**. Ammoniumnitrat und Harnstoff in gekauften Kältepacks: nur „oft“.
-- Lizenz einiger Zeichen auf Commons (M004, GHS02, GHS03, GHS05) und „unverändert übernommen“: **ungeprüft**.
+- Lizenz einiger Zeichen auf Commons (M004, M009, GHS02, GHS05, GHS07, GHS08) und „unverändert übernommen“: **ungeprüft**.
 - Inhalte der Wikipedia-Links, vor allem der englischen: **ungeprüft**.
 - Vorlesen, Tutor, Ziehen per Finger, echtes Handy, Dunkelmodus, Desktop-Abbildungen: **ungeprüft**.
 
@@ -84,7 +125,6 @@ Agenten erneut gegengeprüft** (auch nicht fachlich).
 - Vorlage: Zahlen aus Generatoren nehmen eine Einheit nur an, wenn die Aufgabe sie ausdrücklich setzt.
 - Werkzeug: Die Medienübersicht meldet bei den eigenen CC-BY-4.0-Zeichnungen den fehlenden Autorennamen, `lernapps check`
   meldet dazu nichts.
-- C-02: Das Zeichen GHS08 fehlt; Dateinamen der Commons-Zeichen fehlen.
 - Lernlandkarte: Der Strang steht auf „draft“. Sie wurde nicht geändert.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)

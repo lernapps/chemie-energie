@@ -1,265 +1,314 @@
-# Alltagsfälle je Energieform, gleich viele je Form. w = die anderen Formen, t = warum eine davon nicht passt.
+# Alltagsfälle je Energieform, gleich viele je Form. Das Schlagwort vor dem Doppelpunkt führt in die Irre.
+# w = die anderen Formen, t = warum eine davon nicht passt.
 - {
-    "fall": { "de": "Sonnenlicht wärmt eine Bank: das Licht", "en": "Sunlight falls on a bench: the light" },
+    "fall":
+      {
+        "de": "Strom bringt eine Lampe zum Leuchten: das, was von der Lampe zum Buch gelangt",
+        "en": "Current makes a lamp shine: what travels from the lamp to your book",
+      },
     "form": { "de": "Strahlung", "en": "radiation" },
     "w1": { "de": "chemisch", "en": "chemical" },
     "t1":
       {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
       },
     "w2": { "de": "thermisch", "en": "thermal" },
     "t2":
       {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
       },
     "w3": { "de": "elektrisch", "en": "electrical" },
     "t3":
       {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
       },
   }
 - {
-    "fall": { "de": "Das Leuchten einer Kerzenflamme", "en": "The glow of a candle flame" },
+    "fall":
+      {
+        "de": "Ein Blatt wächst im Sonnenlicht: das, was danach in seinem Traubenzucker und Sauerstoff steckt",
+        "en": "A leaf grows in sunlight: what is then held in its glucose and oxygen",
+      },
+    "form": { "de": "chemisch", "en": "chemical" },
+    "w1": { "de": "thermisch", "en": "thermal" },
+    "t1":
+      {
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
+      },
+    "w2": { "de": "Strahlung", "en": "radiation" },
+    "t2":
+      {
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
+      },
+    "w3": { "de": "elektrisch", "en": "electrical" },
+    "t3":
+      {
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
+      },
+  }
+- {
+    "fall":
+      {
+        "de": "Ein Wasserkocher macht Wasser heiß: das, was dafür durch sein Kabel kommt",
+        "en": "A kettle makes water hot: what comes through its cable to do that",
+      },
+    "form": { "de": "elektrisch", "en": "electrical" },
+    "w1": { "de": "chemisch", "en": "chemical" },
+    "t1":
+      {
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
+      },
+    "w2": { "de": "thermisch", "en": "thermal" },
+    "t2":
+      {
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
+      },
+    "w3": { "de": "Strahlung", "en": "radiation" },
+    "t3":
+      {
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
+      },
+  }
+- {
+    "fall":
+      {
+        "de": "Die Herdplatte glüht: das, was du aus der Entfernung im Gesicht spürst",
+        "en": "The stove plate glows: what you feel on your face from a distance",
+      },
     "form": { "de": "Strahlung", "en": "radiation" },
     "w1": { "de": "chemisch", "en": "chemical" },
     "t1":
       {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
       },
     "w2": { "de": "thermisch", "en": "thermal" },
     "t2":
       {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
       },
     "w3": { "de": "elektrisch", "en": "electrical" },
     "t3":
       {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
       },
   }
 - {
-    "fall": { "de": "Das Licht eines Lagerfeuers", "en": "The light of a campfire" },
+    "fall":
+      {
+        "de": "Ein Akku wird mit Strom geladen: das, was danach in seinen Stoffen steckt",
+        "en": "A battery is charged by a current: what is held in its substances afterwards",
+      },
+    "form": { "de": "chemisch", "en": "chemical" },
+    "w1": { "de": "thermisch", "en": "thermal" },
+    "t1":
+      {
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
+      },
+    "w2": { "de": "Strahlung", "en": "radiation" },
+    "t2":
+      {
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
+      },
+    "w3": { "de": "elektrisch", "en": "electrical" },
+    "t3":
+      {
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
+      },
+  }
+- {
+    "fall":
+      {
+        "de": "Die Stoffe in einer Batterie reagieren: das, was durch den Draht zum Motor geht",
+        "en": "The substances in a battery react: what goes through the wire to the motor",
+      },
+    "form": { "de": "elektrisch", "en": "electrical" },
+    "w1": { "de": "chemisch", "en": "chemical" },
+    "t1":
+      {
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
+      },
+    "w2": { "de": "thermisch", "en": "thermal" },
+    "t2":
+      {
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
+      },
+    "w3": { "de": "Strahlung", "en": "radiation" },
+    "t3":
+      {
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
+      },
+  }
+- {
+    "fall":
+      {
+        "de": "Ein Toaster läuft mit Strom: das, was der heiße Draht selbst in sich hat",
+        "en": "A toaster runs on current: what the hot wire itself holds",
+      },
+    "form": { "de": "thermisch", "en": "thermal" },
+    "w1": { "de": "chemisch", "en": "chemical" },
+    "t1":
+      {
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
+      },
+    "w2": { "de": "Strahlung", "en": "radiation" },
+    "t2":
+      {
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
+      },
+    "w3": { "de": "elektrisch", "en": "electrical" },
+    "t3":
+      {
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
+      },
+  }
+- {
+    "fall":
+      {
+        "de": "Holz und Sauerstoff haben reagiert: das, was die Steine am Feuer gespeichert haben",
+        "en": "Wood and oxygen have reacted: what the stones by the fire have stored",
+      },
+    "form": { "de": "thermisch", "en": "thermal" },
+    "w1": { "de": "chemisch", "en": "chemical" },
+    "t1":
+      {
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
+      },
+    "w2": { "de": "Strahlung", "en": "radiation" },
+    "t2":
+      {
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
+      },
+    "w3": { "de": "elektrisch", "en": "electrical" },
+    "t3":
+      {
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
+      },
+  }
+- {
+    "fall":
+      {
+        "de": "Holz und Sauerstoff reagieren: das, was nachts den Zeltplatz hell macht",
+        "en": "Wood and oxygen react: what makes the campsite bright at night",
+      },
     "form": { "de": "Strahlung", "en": "radiation" },
     "w1": { "de": "chemisch", "en": "chemical" },
     "t1":
       {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
       },
     "w2": { "de": "thermisch", "en": "thermal" },
     "t2":
       {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
       },
     "w3": { "de": "elektrisch", "en": "electrical" },
     "t3":
       {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
       },
   }
 - {
-    "fall": { "de": "Suppe, frisch vom Herd", "en": "Soup fresh from the stove" },
-    "form": { "de": "thermisch", "en": "thermal" },
-    "w1": { "de": "chemisch", "en": "chemical" },
-    "t1":
+    "fall":
       {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
+        "de": "Die Suppe ist noch warm: das, was in ihren Nährstoffen steckt und dein Körper später nutzt",
+        "en": "The soup is still warm: what is held in its nutrients for your body to use later",
       },
-    "w2": { "de": "Strahlung", "en": "radiation" },
-    "t2":
-      {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
-      },
-    "w3": { "de": "elektrisch", "en": "electrical" },
-    "t3":
-      {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
-      },
-  }
-- {
-    "fall": { "de": "Warmes Wasser in der Badewanne", "en": "Warm water in a bathtub" },
-    "form": { "de": "thermisch", "en": "thermal" },
-    "w1": { "de": "chemisch", "en": "chemical" },
-    "t1":
-      {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
-      },
-    "w2": { "de": "Strahlung", "en": "radiation" },
-    "t2":
-      {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
-      },
-    "w3": { "de": "elektrisch", "en": "electrical" },
-    "t3":
-      {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
-      },
-  }
-- {
-    "fall": { "de": "Eine heiße Herdplatte", "en": "A hot stove plate" },
-    "form": { "de": "thermisch", "en": "thermal" },
-    "w1": { "de": "chemisch", "en": "chemical" },
-    "t1":
-      {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
-      },
-    "w2": { "de": "Strahlung", "en": "radiation" },
-    "t2":
-      {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
-      },
-    "w3": { "de": "elektrisch", "en": "electrical" },
-    "t3":
-      {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
-      },
-  }
-- {
-    "fall": { "de": "Strom in der Leitung zur Lampe", "en": "Current in the wire to a lamp" },
-    "form": { "de": "elektrisch", "en": "electrical" },
-    "w1": { "de": "chemisch", "en": "chemical" },
-    "t1":
-      {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
-      },
-    "w2": { "de": "thermisch", "en": "thermal" },
-    "t2":
-      {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
-      },
-    "w3": { "de": "Strahlung", "en": "radiation" },
-    "t3":
-      {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
-      },
-  }
-- {
-    "fall": { "de": "Strom aus der Steckdose im Ladekabel", "en": "Mains current in a charging cable" },
-    "form": { "de": "elektrisch", "en": "electrical" },
-    "w1": { "de": "chemisch", "en": "chemical" },
-    "t1":
-      {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
-      },
-    "w2": { "de": "thermisch", "en": "thermal" },
-    "t2":
-      {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
-      },
-    "w3": { "de": "Strahlung", "en": "radiation" },
-    "t3":
-      {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
-      },
-  }
-- {
-    "fall": { "de": "Strom von der Solarzelle zur Pumpe", "en": "Current from a solar cell to a pump" },
-    "form": { "de": "elektrisch", "en": "electrical" },
-    "w1": { "de": "chemisch", "en": "chemical" },
-    "t1":
-      {
-        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gemeint?",
-        "en": "Chemical energy is held in substances that can still react. Is that meant here?",
-      },
-    "w2": { "de": "thermisch", "en": "thermal" },
-    "t2":
-      {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
-      },
-    "w3": { "de": "Strahlung", "en": "radiation" },
-    "t3":
-      {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
-      },
-  }
-- {
-    "fall": { "de": "Gas und Sauerstoff, bevor der Gasherd brennt", "en": "Gas and oxygen before the stove burns" },
     "form": { "de": "chemisch", "en": "chemical" },
     "w1": { "de": "thermisch", "en": "thermal" },
     "t1":
       {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
       },
     "w2": { "de": "Strahlung", "en": "radiation" },
     "t2":
       {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
       },
     "w3": { "de": "elektrisch", "en": "electrical" },
     "t3":
       {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
       },
   }
 - {
-    "fall": { "de": "Holz und Sauerstoff, bevor das Feuer brennt", "en": "Wood and oxygen before the fire burns" },
-    "form": { "de": "chemisch", "en": "chemical" },
-    "w1": { "de": "thermisch", "en": "thermal" },
+    "fall":
+      {
+        "de": "Eine Solarzelle liegt in der Sonne: das, was durch das Kabel zur Pumpe geht",
+        "en": "A solar cell lies in the sun: what goes through the cable to the pump",
+      },
+    "form": { "de": "elektrisch", "en": "electrical" },
+    "w1": { "de": "chemisch", "en": "chemical" },
     "t1":
       {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
       },
-    "w2": { "de": "Strahlung", "en": "radiation" },
+    "w2": { "de": "thermisch", "en": "thermal" },
     "t2":
       {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
+        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
+        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
       },
-    "w3": { "de": "elektrisch", "en": "electrical" },
+    "w3": { "de": "Strahlung", "en": "radiation" },
     "t3":
       {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
       },
   }
 - {
-    "fall": { "de": "Die Stoffe in einer neuen Batterie", "en": "The substances in a new battery" },
-    "form": { "de": "chemisch", "en": "chemical" },
-    "w1": { "de": "thermisch", "en": "thermal" },
+    "fall":
+      {
+        "de": "Die Sonne hat eine Bank gewärmt: das, was am Abend noch in der Bank steckt",
+        "en": "The sun has warmed a bench: what is still in the bench in the evening",
+      },
+    "form": { "de": "thermisch", "en": "thermal" },
+    "w1": { "de": "chemisch", "en": "chemical" },
     "t1":
       {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist das hier gemeint?",
-        "en": "You recognise thermal energy by the temperature of an object. Is that meant here?",
+        "de": "Chemische Energie steckt in Stoffen, die noch reagieren können. Ist das hier gefragt?",
+        "en": "Chemical energy is held in substances that can still react. Is that what is asked?",
       },
     "w2": { "de": "Strahlung", "en": "radiation" },
     "t2":
       {
-        "de": "Strahlung ist als Licht unterwegs, ohne Kabel. Ist hier das Licht gemeint?",
-        "en": "Radiation travels as light, without a cable. Is light meant here?",
+        "de": "Strahlung ist unterwegs, ohne Kabel und ohne Körper. Ist das gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Radiation travels without a cable and without an object. Is that asked? Read after the colon.",
       },
     "w3": { "de": "elektrisch", "en": "electrical" },
     "t3":
       {
-        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist hier ein Strom gemeint?",
-        "en": "Electrical energy is carried by an electric current. Is a current meant here?",
+        "de": "Elektrische Energie wird mit elektrischem Strom übertragen. Ist nach dem Strom gefragt? Lies nach dem Doppelpunkt.",
+        "en": "Electrical energy is carried by an electric current. Is the current asked about? Read after the colon.",
       },
   }

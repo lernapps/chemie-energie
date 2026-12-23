@@ -25,7 +25,7 @@ Kapitel `umwandeln` (Energie wandelt sich um):
 - Ich kann Energieumwandlungen bei Reaktionen beschreiben (`energieumwandlung-bei-reaktionen`) · `umwandlung` ·
   `umwandlung-zuordnen`, `gartenlampe`, `kerze-kuerzer`, `handwaermer-kette`
 - Ich kann erklären, dass Energie erhalten bleibt (`energieerhaltung`) · `erhaltung` · `fehlender-balken`,
-  `summe-gleich`, `lagerfeuer`, `handy-warm`
+  `summe-gleich`, `lagerfeuer`, `handy-warm`, `wohin-die-sieben`, `licht-anteil`
 
 Kapitel `exotherm`:
 
@@ -34,7 +34,7 @@ Kapitel `exotherm`:
 - Ich kann Energiediagramme lesen (`energieschema-lesen`) · `energiediagramm` (Musterseite) · `woher-warm`,
   `diagramm-lesen`, `beschriften`, `diagramm-waehlen`, `zeichnen-schritte`
 - Ich kann erklären, warum eine Reaktion einen Anstoß braucht (`aktivierungsenergie`) · `aktivierungsenergie` ·
-  `anstoss`, `berg-markieren`, `ea-ablesen`, `ablauf`
+  `anstoss`, `berg-markieren`, `ea-ablesen`, `ea-endotherm`, `holzstoss`, `methan`
 
 Kapitel `system`:
 
@@ -44,7 +44,8 @@ Kapitel `system`:
 - Ich kann erklären, warum sich Lösungen erwärmen oder abkühlen (`energie-beim-loesen-von-salzen`) ·
   `loesungswaerme` · `vorhersage-salz`, `waerme-oder-kalt`, `temperaturaenderung`, `erklaerung`, `pack-waehlen`
 - Ich kann die Wirkung eines Katalysators erklären (`katalysator`) · `katalysator` · `kat-frage`,
-  `diagramm-vergleichen`, `ea-mit-kat`, `bleibt-gleich`, `kat-ablauf`
+  `diagramm-vergleichen`, `bleibt-gleich`, `warum-schneller`, `ea-mit-kat`, `kat-energie`,
+  `kalter-katalysator`
 
 ## Content structure
 
@@ -75,8 +76,12 @@ Kapitel `system`:
   `fluss-richtung` (`data/loesungen.yaml`). In der Hälfte der „nur bei“-Fälle startet das kältere Gemisch höher,
   damit „größte Zahl“ nicht zum Ergebnis führt. Test: `src/components/NaiverLoeser.test.ts` (`naiv`, 67 Seeds).
   Eine neue `generated`-Übung kommt in diesen Test (Anzahl dort anpassen).
-- Fall → Energieform (`form-erkennen`, `data/energiefaelle.yaml`); Balkenrechnung (`fehlender-balken`).
-- Ablesen (`number` mit `figure` im `material`): `thermometer-ablesen`, `ea-ablesen`, `ea-mit-kat`.
+- Fall → Energieform (`form-erkennen`, `data/energiefaelle.yaml`): Ein Schlagwort vor dem Doppelpunkt führt zur falschen
+  Form. Balkenrechnung (`fehlender-balken`), Umkehrrechnung (`licht-anteil`, `data/lichtanteile.yaml`). Jede
+  `generated`-Übung hat einen naiven Löser im Test.
+- Ablesen (`number` mit `figure` im `material`): `thermometer-ablesen`, `ea-ablesen`, `ea-endotherm`, `ea-mit-kat`,
+  `kat-energie`.
+- Jedes Kapitel beginnt einfach, aber nicht trivial, und endet mit den schwierigeren Übungen.
 - `ordering` mit kurzen Einträgen ohne Zahlen und nur einer sinnvollen Reihenfolge; `matching`, `single-choice`,
   `multiple-choice`, `true-false`. Rückmeldungen nennen Fehler und Weg, nie das Ergebnis.
 
@@ -102,6 +107,9 @@ nicht für uns ausgestellte Zugangsdaten sind tabu. Ungeprüftes steht im PR ode
 4. `npx vp check --fix`, `npx vp test`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
+
+- „endotherm: die Umgebung wird kälter“ nur mit „ohne Heizen“: Manche Reaktionen laufen nur, solange man heizt.
+- Keine Übung, die sich aus Schlagwörtern, Reihenfolgewörtern oder einer Liste darüber lösen lässt.
 
 - `ordering` darf nur eine sinnvolle Reihenfolge haben (Lernerprüfung der Musterseite).
 - Nie „wird warm, also weniger Energie“ ohne Zwischenschritt: erst Umgebung benennen (Lernerprüfung).

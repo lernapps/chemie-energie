@@ -2,6 +2,8 @@ import { expect, test } from "vite-plus/test";
 import {
   ablesungen,
   begrenzt,
+  masse,
+  lampenText,
   schrittText,
   SKALA_OBEN,
   SKALA_UNTEN,
@@ -29,6 +31,11 @@ const texte: Texte = {
   klar: "klar",
   trueb: "trüb",
   knall: "Plopp",
+  waage: "Die Waage zeigt {m} g",
+  offen: "Offen",
+  ballonSchlaff: "Ballon schlaff",
+  ballonPrall: "Ballon prall",
+  stopfen: "Stopfen",
 };
 const schritt = (stand: Schritt["stand"], inhalt: Schritt["inhalt"] = {}): Schritt => ({ satz: "", inhalt, stand });
 
@@ -88,6 +95,48 @@ test("a screen reader reads the gas from the delivery tube, in German and Englis
   }
 });
 
+test("the balance shows one decimal with the language's sign", () => {
+  expect(masse(25)).toBe("25,0");
+  expect(masse(25.44, ".")).toBe("25.4");
+  expect(masse(-0.04)).toBe("0,0");
+  expect(masse(-1.26)).toBe("−1,3");
+});
+
+test("a screen reader reads the balance and whether the vessel is open or closed", () => {
+  const lies = (stand: Schritt["stand"], gefaess: "erlenmeyerkolben" | "reagenzglas" | "becherglas") =>
+    ablesungen(["waage"], schritt(stand), texte, gefaess);
+  expect(lies({ waage: 120 }, "erlenmeyerkolben")).toEqual(["Die Waage zeigt 120,0 g", "Offen"]);
+  expect(lies({ waage: 120, ballon: "prall" }, "erlenmeyerkolben")).toEqual([
+    "Die Waage zeigt 120,0 g",
+    "Ballon prall",
+  ]);
+  expect(lies({ ballon: "schlaff" }, "reagenzglas")).toEqual(["Ballon schlaff"]);
+  // a beaker takes no balloon, and only the flask is read as open
+  expect(lies({ ballon: "prall" }, "becherglas")).toEqual([]);
+  expect(lies({}, "reagenzglas")).toEqual([]);
+});
+
+test("a screen reader reads the stopper instead of the open flask", () => {
+  const lies = (stand: Schritt["stand"], gefaess: "erlenmeyerkolben" | "reagenzglas" | "becherglas") =>
+    ablesungen(["waage"], schritt(stand), texte, gefaess);
+  expect(lies({ waage: 120, stopfen: true }, "erlenmeyerkolben")).toEqual(["Die Waage zeigt 120,0 g", "Stopfen"]);
+  expect(lies({ stopfen: true }, "reagenzglas")).toEqual(["Stopfen"]);
+  expect(lies({ stopfen: false }, "erlenmeyerkolben")).toEqual(["Offen"]);
+  expect(lies({ stopfen: true }, "becherglas")).toEqual([]);
+  expect(lies({ stopfen: true, ballon: "schlaff" }, "erlenmeyerkolben")).toEqual(["Ballon schlaff"]);
+});
+
 test("every safety sign has paths", () => {
   for (const z of Object.values(zeichen)) expect(z.pfade.length).toBeGreaterThan(0);
+});
+
+test("a weak glow has its own word, and counts as on without one", () => {
+  expect(lampenText("schwach", { ...texte, lampeSchwach: "Lampe leuchtet schwach" })).toBe("Lampe leuchtet schwach");
+  expect(lampenText("schwach", texte)).toBe("Lampe an");
+  expect(lampenText(true, texte)).toBe("Lampe an");
+  expect(lampenText(undefined, texte)).toBe("Lampe aus");
+});
+
+test("a screen reader reads the label of the sample first", () => {
+  expect(ablesungen(["leitfaehigkeit"], schritt({}, { name: "Kochsalz" }), texte)).toEqual(["Kochsalz", "Lampe aus"]);
 });

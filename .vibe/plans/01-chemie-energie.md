@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 11 }
+failedChecks: { checks-pass: 13 }
 ---
 
 # Plan: chemie-energie, first version
@@ -85,9 +85,11 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 
 ### Für den PR
 
-- C-02 übernommen (chemie-stoffe 9bc18a6): nur Formatierung geändert (`vp check --fix`, sonst `checks-pass` rot).
-- `.github/workflows/pages.yml`: Job `preview` abgeschaltet (`if: false`), weil Regeln §6 Veröffentlichen und Pages
-  verbieten. `app` prüft weiter, `deploy` (nur `main`) unverändert.
+- C-02 neu aus den Vorgaben übernommen (konzepte/komponenten/C-02, Stand `origin/vorgaben` d63e769): nur Formatierung
+  geändert (`vp check --fix`).
+- `.github/workflows/pages.yml`: entspricht wieder der Vorlage (Job `preview` mit ursprünglicher Bedingung, Fachabnahme).
+  Laut Orchestrator schreibt er im privaten Repo ohne Pages nur den Branch `gh-pages`. Pages-Einstellungen und
+  Sichtbarkeit nicht angefasst.
 
 - GESTIS: Ein früherer Subagent rief die GESTIS-API mit einem nicht für uns ausgestellten Token auf; die Aktion wurde
   von der Berechtigungsprüfung gesperrt, nicht umgangen. Danach kein API-Aufruf mehr.
@@ -97,7 +99,7 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - Ungeprüft: Temperaturen (Beispiel- oder Übungswerte); die englischen Wikipedia-Links nur auf Erreichbarkeit;
   Lerner- und Fachprüfung von Kapitel 3.
 
-- Naiv-Test (`src/components/NaiverLoeser.test.ts`, 4 Generatoren, 67 Seeds): „größte Zahl“ lag erst in etwa der Hälfte
+- Naiv-Test (`src/components/NaiverLoeser.test.ts`, 7 Generatoren, 67 Seeds): „größte Zahl“ lag erst in etwa der Hälfte
   richtig; Übungswerte geändert, jetzt ≥70 % falsch. Er liegt in `components/`, weil `src/` nichts anderes zulässt.
 - Fachprüfung der Musterseite nicht einzeln gemacht; Teil der Schlussprüfung 2.
 

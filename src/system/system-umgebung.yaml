@@ -119,14 +119,16 @@ blocks:
             Die Grenze ist eine **Festlegung**. Man könnte sie auch anders ziehen. Dann ändert sich die Beschreibung,
             aber nicht, was im Glas passiert. Wichtig ist, dass du sie zuerst nennst.
 
-            Dann zeigt der Pfeil, wohin die Energie fließt. Wird die Umgebung **wärmer**, gibt das System Energie **ab**.
-            Wird sie **kälter**, nimmt das System Energie **auf**.
+            Dann zeigt der Pfeil, wohin die Energie fließt. Solange niemand heizt oder kühlt, gilt: Wird die Umgebung **wärmer**, gibt das System Energie **ab**.
+            Wird sie **kälter**, nimmt das System Energie **auf**. Wird dauernd geheizt, kann das System Energie aufnehmen, ohne dass die
+            Umgebung kälter wird.
           en: |
             The boundary is a **choice**. It could be drawn differently. Then the description changes, but not what
             happens in the glass. What matters is that you name it first.
 
-            Then the arrow shows where the energy flows. If the surroundings get **warmer**, the system **gives off**
-            energy. If they get **colder**, the system **takes up** energy.
+            Then the arrow shows where the energy flows. As long as nobody heats or cools: if the surroundings get **warmer**, the system **gives off**
+            energy. If they get **colder**, the system **takes up** energy. While something is being heated, the system can take up energy without the
+            surroundings getting colder.
       - type: vue-component
         component: EnergieAnzeige
         props:
@@ -194,10 +196,10 @@ blocks:
         task:
           text:
             de: |
-              Zwei Salze lösen sich (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C auf
+              Zwei Salze lösen sich ohne Heizen (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C auf
               {{m.b1}} °C. Bei welchem Salz zeigt der Energiepfeil **aus dem System hinaus**?
             en: |
-              Two salts dissolve (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
+              Two salts dissolve without heating (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
               {{m.b1}} °C. For which salt does the energy arrow point **out of the system**?
         answer:
           value: m.antwort
@@ -229,7 +231,11 @@ blocks:
           de: Eine Mitschülerin zählt das Wasser mit zum System. Was sagst du?
           en: A classmate counts the water as part of the system. What do you say?
         options:
-          - text: { de: "Das ist physikalisch falsch.", en: "That is physically wrong." }
+          - text:
+              {
+                de: "Falsch, denn Wasser kann in der Physik nie zu einem System gehören.",
+                en: "Wrong, because in physics water can never be part of a system.",
+              }
             correct: false
             info:
               {
@@ -238,18 +244,22 @@ blocks:
               }
           - text:
               {
-                de: "Möglich, aber nicht die Festlegung dieser App. Sag zuerst, was du System nennst.",
-                en: "Possible, but not the choice made in this app. First say what you call the system.",
+                de: "Möglich, dann sag das zuerst. Diese App zählt es zur Umgebung.",
+                en: "Possible, then say so first. This app counts it as surroundings.",
               }
             correct: true
             info:
               { de: "Die Grenze legt man fest, bevor man beschreibt.", en: "You set the boundary before you describe." }
-          - text: { de: "Dann wird das Wasser nicht mehr wärmer.", en: "Then the water no longer gets warmer." }
+          - text:
+              {
+                de: "Möglich, dann wird das Wasser beim Lösen aber nicht mehr wärmer.",
+                en: "Possible, but then the water no longer gets warmer as it dissolves.",
+              }
             correct: false
             info:
               {
                 de: "Die Beschreibung ändert nichts am Versuch.",
-                en: The description changes nothing in the experiment.,
+                en: "The description changes nothing in the experiment.",
               }
         explanation:
           de: Die Grenze ist eine Festlegung. Diese App zählt nur die reagierenden oder sich lösenden Stoffe zum System.

@@ -220,20 +220,35 @@
               "pairs":
                 [
                   {
-                    "left": { "de": "heißer Tee in der Tasse", "en": "hot tea in a cup" },
+                    "left":
+                      {
+                        "de": "was ein Stein vom Lagerfeuer in deinen Schlafsack mitbringt",
+                        "en": "what a stone from the campfire brings into your sleeping bag",
+                      },
                     "right": { "de": "thermisch", "en": "thermal" },
                   },
                   {
-                    "left": { "de": "Licht von der Sonne", "en": "light from the sun" },
+                    "left":
+                      {
+                        "de": "was vom Kachelofen ohne Berührung und Luftzug ins Gesicht kommt",
+                        "en": "what reaches your face from a tiled stove without touch or draught",
+                      },
                     "right": { "de": "Strahlung", "en": "radiation" },
                   },
                   {
                     "left":
-                      { "de": "Holz und Sauerstoff vor dem Lagerfeuer", "en": "wood and oxygen before the campfire" },
+                      {
+                        "de": "was in Benzin und Sauerstoff steckt, bevor das Mofa startet",
+                        "en": "what petrol and oxygen hold before the moped starts",
+                      },
                     "right": { "de": "chemisch", "en": "chemical" },
                   },
                   {
-                    "left": { "de": "Strom im Ladekabel", "en": "current in a charging cable" },
+                    "left":
+                      {
+                        "de": "was vom Windrad durch die Leitung ins Dorf geht",
+                        "en": "what goes from a wind turbine along the line to the village",
+                      },
                     "right": { "de": "elektrisch", "en": "electrical" },
                   },
                 ],
@@ -256,8 +271,8 @@
                 {
                   "text":
                     {
-                      "de": "{{f.fall}}. Um welche Energieform geht es?",
-                      "en": "{{f.fall}}. Which form of energy is this about?",
+                      "de": "{{f.fall}}. Welche Energieform ist gefragt?",
+                      "en": "{{f.fall}}. Which form of energy is asked for?",
                     },
                 },
               "answer":
@@ -282,8 +297,8 @@
                 ],
               "hint":
                 {
-                  "de": "Stoffe, die reagieren können? Etwas Warmes? Licht? Strom?",
-                  "en": "Substances that can react? Something warm? Light? A current?",
+                  "de": "Wonach fragt der Teil nach dem Doppelpunkt? Das erste Wort kann täuschen.",
+                  "en": "What does the part after the colon ask about? The first word can mislead.",
                 },
             },
             {

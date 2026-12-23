@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: "Wärme beim Lösen", en: "Heat of dissolving" }
+title: { de: "Wärme beim Lösen", en: "Heat of solution" }
 description:
   de: Warum sich Salze warm oder kalt lösen.
   en: Why some salts dissolve warm and others cold.
@@ -133,11 +133,11 @@ blocks:
         task:
           text:
             de: |
-              Zwei Salze lösen sich (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C auf
-              {{m.b1}} °C. Bei welchem Salz setzt Schritt 2 (Wasser um die Ionen) **mehr** frei, als Schritt 1 kostet?
+              Zwei Salze lösen sich ohne Heizen (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C auf
+              {{m.b1}} °C. Bei welchem Salz setzt Schritt 2 (Wasser um die Ionen) **mehr** frei, als Schritt 1 (Ionen aus dem Kristall lösen) kostet?
             en: |
-              Two salts dissolve (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
-              {{m.b1}} °C. For which salt does step 2 (water around the ions) release **more** than step 1 costs?
+              Two salts dissolve without heating (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
+              {{m.b1}} °C. For which salt does step 2 (water around the ions) release **more** than step 1 (pulling the ions out of the crystal) costs?
         answer:
           value: m.antwort
           compare:
