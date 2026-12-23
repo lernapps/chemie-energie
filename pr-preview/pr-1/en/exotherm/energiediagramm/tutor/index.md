@@ -43,9 +43,10 @@ Draw and read exothermic and endothermic reactions as two levels.
 
 ### A picture for energy
 
-On a trip, a hand warmer in your jacket warms your fingers.
-Into the notebook “Where does the energy go?” goes an energy diagram of it.
-This drawing shows whether substances give off or take up energy.
+In your jacket pocket a hand warmer warms your cold fingers.
+How can you draw where its energy goes?
+An energy diagram does this.
+It shows whether substances give off or take up energy.
 
 Afterwards you can read an energy diagram and plan its steps.
 

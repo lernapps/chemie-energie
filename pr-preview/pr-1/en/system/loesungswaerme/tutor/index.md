@@ -43,8 +43,11 @@ Why some salts dissolve warm and others cold.
 
 ### Cold or warm?
 
-On a trip you find two packs: one gets cold by itself, the other warm.
-Into the notebook “Where does the energy go?” goes: why?
+At sport, a cold pack helps against bumps.
+Some get cold by themselves as soon as you squeeze them.
+A heat pack gets warm instead.
+Inside such packs, a salt can dissolve in water.
+What makes the difference?
 
 - Exercise `vorhersage-salz` (below)
 

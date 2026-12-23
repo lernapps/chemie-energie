@@ -43,8 +43,11 @@ Warum sich Salze warm oder kalt lösen.
 
 ### Kalt oder warm?
 
-Auf einem Ausflug findest du zwei Beutel: Einer wird von selbst kalt, der andere warm.
-Ins Notizheft „Wohin geht die Energie?“ kommt: Warum?
+Beim Sport hilft ein Kältepack gegen Beulen.
+Manches wird von selbst kalt, sobald du es drückst.
+Ein Wärmebeutel wird dagegen warm.
+In solchen Beuteln kann sich ein Salz in Wasser lösen.
+Woran liegt der Unterschied?
 
 - Aufgabe `vorhersage-salz` (unten)
 

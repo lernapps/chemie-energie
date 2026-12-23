@@ -43,8 +43,9 @@ Die Grenze festlegen und zeigen, wohin die Energie fließt.
 
 ### Was gehört dazu?
 
-Auf einem Ausflug schaust du zu, wie sich zwei Salze in Wasser lösen.
-Ins Notizheft „Wohin geht die Energie?“ kommt: Warum wird Wasser dabei kälter oder wärmer?
+Auf dem Campingtisch stehen zwei Gläser Wasser.
+In jedem löst sich ein Salz.
+Ein Glas wird dabei kälter, das andere wärmer. Warum?
 
 Dafür legst du fest, was genau du beobachtest. Diesen Teil nennt man System.
 

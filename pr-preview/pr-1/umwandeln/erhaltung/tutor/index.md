@@ -43,9 +43,7 @@ Vorher und nachher ist die Summe der Energie gleich.
 
 ### Zähl nach
 
-Auf einem Ausflug leuchtet dir abends eine Lampe mit Batterie. Ihre Energie wechselt dabei die Form.
-
-Ins Notizheft „Wohin geht die Energie?“ kommt: Geht dabei etwas verloren?
+Deine Batterielampe leuchtet abends neben dem Schlafsack. Ihre Energie wechselt dabei die Form. Geht dabei etwas verloren?
 
 Danach kannst du ausrechnen, wo die Energie nach einer Umwandlung steckt.
 

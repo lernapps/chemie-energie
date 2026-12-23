@@ -43,12 +43,12 @@ Ein kleinerer Berg, dieselben Stufen.
 
 ### Geht es schneller?
 
-Nach einem Ausflug fahrt ihr im Auto nach Hause. Das Auto hat einen Abgaskatalysator.
+Das Auto, das dich nach Hause fährt, hat einen Abgaskatalysator.
 In diesem Bauteil reinigen Reaktionen die Abgase.
 
 Viele Reaktionen brauchen Energie zum Start. Im Diagramm ist das der Energieberg.
 
-Ins Notizheft „Wohin geht die Energie?“ kommt: Geht eine Reaktion auch ohne mehr Hitze schneller?
+Geht eine Reaktion auch ohne mehr Hitze schneller?
 
 Danach kannst du erklären, warum ein Katalysator eine Reaktion schneller macht.
 

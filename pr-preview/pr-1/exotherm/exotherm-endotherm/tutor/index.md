@@ -43,8 +43,9 @@ Mit dem Thermometer entscheiden, ob Stoffe Energie abgeben oder aufnehmen.
 
 ### Warm oder kalt?
 
-Auf einem Ausflug hast du einen warmen Handwärmer und ein kaltes Kältepack dabei.
-Ins Notizheft „Wohin geht die Energie?“ kommt, in welche Richtung die Energie jeweils geht.
+Im Rucksack liegen ein Handwärmer und ein Kältepack.
+Benutzt du sie, wird der eine warm und das andere kalt.
+In welche Richtung geht dabei jeweils die Energie?
 
 - Aufgabe `geraet-waehlen` (unten)
 

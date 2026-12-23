@@ -43,8 +43,9 @@ Set the boundary and show where the energy flows.
 
 ### What belongs to it?
 
-On a trip you watch two salts dissolve in water.
-Into the notebook “Where does the energy go?” goes: why does the water get colder or warmer?
+Two glasses of water stand on the camping table.
+A salt dissolves in each.
+One glass gets colder, the other warmer. Why?
 
 To find out, you set what exactly you are looking at. This part is called the system.
 

@@ -43,9 +43,9 @@ In reactions and devices, energy changes its form.
 
 ### A candle burns
 
-On a trip, a candle burns in a lantern in front of the tent in the evening. You see light and feel warmth. The candle gets shorter. Wax and oxygen react to form new substances.
+In the evening a candle burns in a lantern in front of your tent. You see light and feel warmth. The candle gets shorter. Wax and oxygen react to form new substances.
 
-Into the notebook “Where does the energy go?” goes: which form of energy is there before, which after?
+Which form of energy is there before, which after?
 
 Afterwards you can say how the form of energy changes in a reaction.
 

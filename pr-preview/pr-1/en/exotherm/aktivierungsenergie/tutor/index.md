@@ -43,8 +43,8 @@ Why many reactions first need a push, shown as a hill in the energy diagram.
 
 ### Why is nothing burning?
 
-On a trip your matches are in their box. There is plenty of air. Yet none of them is burning.
-Into the notebook “Where does the energy go?” goes: why does nothing light by itself?
+Matches lie in their box for months. There is plenty of air.
+Yet none of them burns. Why not?
 
 - Exercise `anstoss` (below)
 

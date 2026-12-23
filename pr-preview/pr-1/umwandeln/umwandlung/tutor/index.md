@@ -43,9 +43,9 @@ Bei Reaktionen und Geräten wechselt Energie ihre Form.
 
 ### Eine Kerze brennt
 
-Auf einem Ausflug brennt abends vor dem Zelt eine Kerze in einer Laterne. Du siehst Licht und spürst Wärme. Die Kerze wird dabei kürzer. Wachs und Sauerstoff reagieren zu neuen Stoffen.
+Abends brennt vor deinem Zelt eine Kerze in einer Laterne. Du siehst Licht und spürst Wärme. Die Kerze wird dabei kürzer. Wachs und Sauerstoff reagieren zu neuen Stoffen.
 
-Ins Notizheft „Wohin geht die Energie?“ kommt: Welche Energieform ist vorher da, welche nachher?
+Welche Energieform ist vorher da, welche nachher?
 
 Danach kannst du sagen, wie sich die Energieform bei einer Reaktion ändert.
 

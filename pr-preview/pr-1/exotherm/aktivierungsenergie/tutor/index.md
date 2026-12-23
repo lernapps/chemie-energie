@@ -43,8 +43,8 @@ Warum viele Reaktionen erst einen Anstoß brauchen, als Berg im Energiediagramm.
 
 ### Warum brennt nichts?
 
-Auf einem Ausflug liegen deine Streichhölzer in der Schachtel. Luft ist genug da. Trotzdem brennt keines.
-Ins Notizheft „Wohin geht die Energie?“ kommt: Warum brennt nichts von selbst?
+Streichhölzer liegen monatelang in der Schachtel. Luft ist genug da.
+Trotzdem brennt keines. Warum nicht?
 
 - Aufgabe `anstoss` (unten)
 

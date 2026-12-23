@@ -43,12 +43,12 @@ A smaller hill, the same levels.
 
 ### Can it go faster?
 
-After a trip you are driving home by car. The car has a catalytic converter.
+The car that takes you home has a catalytic converter.
 In this part, reactions clean the exhaust gases.
 
 Many reactions need energy to start. In the diagram this is the energy hill.
 
-Into the notebook “Where does the energy go?” goes: can a reaction speed up without more heat?
+Can a reaction speed up without more heat?
 
 Afterwards you can explain why a catalyst makes a reaction faster.
 

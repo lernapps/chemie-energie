@@ -43,9 +43,10 @@ Exotherme und endotherme Reaktionen als zwei Stufen zeichnen und lesen.
 
 ### Ein Bild für die Energie
 
-Auf einem Ausflug wärmt ein Handwärmer in deiner Jacke deine Finger.
-Ins Notizheft „Wohin geht die Energie?“ kommt dazu ein Energiediagramm.
-Diese Zeichnung zeigt, ob Stoffe Energie abgeben oder aufnehmen.
+In deiner Jackentasche wärmt ein Handwärmer die kalten Finger.
+Wie zeichnet man, wohin seine Energie geht?
+Dafür gibt es das Energiediagramm.
+Es zeigt, ob Stoffe Energie abgeben oder aufnehmen.
 
 Danach kannst du ein Energiediagramm lesen und seine Schritte planen.
 

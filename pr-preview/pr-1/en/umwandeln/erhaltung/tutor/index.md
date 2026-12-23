@@ -43,9 +43,7 @@ The total energy is the same before and after.
 
 ### Count
 
-On a trip, a battery lamp gives you light in the evening. Its energy changes form as it does so.
-
-Into the notebook “Where does the energy go?” goes: does anything get lost on the way?
+Your battery lamp shines next to your sleeping bag in the evening. Its energy changes form as it does so. Does anything get lost on the way?
 
 Afterwards you can work out where the energy is after a conversion.
 
