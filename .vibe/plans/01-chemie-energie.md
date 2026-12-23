@@ -97,6 +97,10 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - Ungeprüft: Temperaturen (Beispiel- oder Übungswerte); die englischen Wikipedia-Links nur auf Erreichbarkeit;
   Lerner- und Fachprüfung von Kapitel 3.
 
+- Naiv-Test (`src/components/NaiverLoeser.test.ts`, 4 Generatoren, 67 Seeds): „größte Zahl“ lag erst in etwa der Hälfte
+  richtig; Übungswerte geändert, jetzt ≥70 % falsch. Er liegt in `components/`, weil `src/` nichts anderes zulässt.
+- Fachprüfung der Musterseite nicht einzeln gemacht; Teil der Schlussprüfung 2.
+
 ### Befehle (in /home/user/chemie-energie)
 
 - `npm install` (einmal je Container)
@@ -465,28 +469,29 @@ Karte; Muster der Musterseite; `npx vp build`, `lernapps check`, Commit.
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Komponente EnergieAnzeige (art stufen) und Musterseite exotherm/energiediagramm bauen, wie unter Content method.
+- [x] Komponente EnergieAnzeige (art stufen) und Musterseite exotherm/energiediagramm bauen, wie unter Content method.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: Teil der Schlussprüfung 2) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1 umwandeln: Recap und drei Seiten; EnergieAnzeige art kette mit Energiezähler.
-- [ ] Kapitel 2: exotherm-endotherm und aktivierungsenergie; EnergieAnzeige art berg.
+      Creator: Genehmigt vom Orchestrator im Auftrag des Menschen (Regeln, Nachtrag 1, Auflage 1): ohne Halt weiter
+- [x] Kapitel 1 umwandeln: Recap und drei Seiten; EnergieAnzeige art kette mit Energiezähler.
+- [x] Kapitel 2: exotherm-endotherm und aktivierungsenergie; EnergieAnzeige art berg.
 - [x] Kapitel 3 system: Recap und drei Seiten; EnergieAnzeige art system und katalysator.
-- [ ] VersuchAnzeige (C-02) aus chemie-stoffe übernehmen und offene Versuchsstellen füllen, sobald sie gemeldet ist.
-- [ ] Auflage 2: Kapitel 1 beginnt mit der Messung (C-02, Handwärmer und Thermometer), nicht mit Sortieren; Stelle offen lassen, bis C-02 in vorgaben ist.
-- [ ] Auflage 3: Systemgrenze als Festlegung bauen (System = reagierende oder sich lösende Stoffe); Rückmeldungen nennen eine andere Wahl nicht physikalisch falsch; Begründung in den PR.
-- [ ] Auflage 4: alle Seiten, Übungen, nojs und Komponententexte in de und en prüfen: chemische Energie gehört zu Wachs und Sauerstoff zusammen (ebenso andere Verbrennungen).
-- [ ] Auflage 5: Magnesium mit Salzsäure und H2O2 mit Braunstein nur zeigen: keine Mengen, keine Anleitung.
-- [ ] Vor dem PR: GESTIS-Angaben, H-Sätze und alle Zahlenwerte an der Quelle belegen oder streichen; Ergebnis im PR.
+- [x] VersuchAnzeige (C-02) aus chemie-stoffe übernehmen und offene Versuchsstellen füllen, sobald sie gemeldet ist.
+- [x] Auflage 2: Kapitel 1 beginnt mit der Messung (C-02, Handwärmer und Thermometer), nicht mit Sortieren; Stelle offen lassen, bis C-02 in vorgaben ist.
+- [x] Auflage 3: Systemgrenze als Festlegung bauen (System = reagierende oder sich lösende Stoffe); Rückmeldungen nennen eine andere Wahl nicht physikalisch falsch; Begründung in den PR.
+- [x] Auflage 4: alle Seiten, Übungen, nojs und Komponententexte in de und en prüfen: chemische Energie gehört zu Wachs und Sauerstoff zusammen (ebenso andere Verbrennungen).
+- [x] Auflage 5: Magnesium mit Salzsäure und H2O2 mit Braunstein nur zeigen: keine Mengen, keine Anleitung.
+- [x] Vor dem PR: GESTIS-Angaben, H-Sätze und alle Zahlenwerte an der Quelle belegen oder streichen; Ergebnis im PR.
 - [ ] Schlussprüfung 1: ein frischer Agent ohne Vorwissen als Kind der Zielstufe, Deutsch und Englisch; Funde beheben.
 - [ ] Schlussprüfung 2: ein frischer Agent ohne Vorwissen fachlich (Chemie, Sicherheit, Bildrechte); Funde beheben.
 - [ ] Regeln §6: PR work → main mit allen Kapiteln, Funden und Ungeprüftem öffnen. Ende: kein Push auf main, kein Veröffentlichen, keine Pages, kein Katalogeintrag, kein Merge.

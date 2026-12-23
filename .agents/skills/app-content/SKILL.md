@@ -5,59 +5,105 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Energie bei chemischen Reaktionen“, Deutsch (Ausgang) und Englisch. Plan und Auflagen:
+`.vibe/plans/01-chemie-energie.md`; Belege: `.vibe/belege.md`.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Strang `chemie/energie` der Lernlandkarte (https://lernapps.net/apps/map/chemie.json), kein Lehrplan. Keine
+Klassenstufe in Titeln, Beschreibungen, Texten oder README.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Format: Baustein · Seite · Übungen. Kapitel = Ordner in `src/`, Reihenfolge in `src/app.yaml` und `chapter.yaml`.
+
+Kapitel `umwandeln` (Energie wandelt sich um):
+
+- Recap `kennzeichen-chemischer-reaktionen` · `das-brauchst-du` · `self-test`
+- Ich kann Energieformen unterscheiden (`energieformen-unterscheiden`) · `energieformen` · `temperatur-oder-energie`,
+  `formen-zuordnen`, `form-erkennen`, `wo-chemisch`
+- Ich kann Energieumwandlungen bei Reaktionen beschreiben (`energieumwandlung-bei-reaktionen`) · `umwandlung` ·
+  `umwandlung-zuordnen`, `gartenlampe`, `kerze-kuerzer`, `handwaermer-kette`
+- Ich kann erklären, dass Energie erhalten bleibt (`energieerhaltung`) · `erhaltung` · `fehlender-balken`,
+  `summe-gleich`, `lagerfeuer`, `handy-warm`
+
+Kapitel `exotherm`:
+
+- Ich kann exotherm und endotherm unterscheiden (`exotherm-und-endotherm`) · `exotherm-endotherm` · `geraet-waehlen`,
+  `thermometer-ablesen`, `einordnen`, `beobachtung`
+- Ich kann Energiediagramme lesen (`energieschema-lesen`) · `energiediagramm` (Musterseite) · `woher-warm`,
+  `diagramm-lesen`, `beschriften`, `diagramm-waehlen`, `zeichnen-schritte`
+- Ich kann erklären, warum eine Reaktion einen Anstoß braucht (`aktivierungsenergie`) · `aktivierungsenergie` ·
+  `anstoss`, `berg-markieren`, `ea-ablesen`, `ablauf`
+
+Kapitel `system`:
+
+- Ich kann den Energieaustausch mit der Umgebung beschreiben (`energieaustausch-mit-der-umgebung`) ·
+  `system-umgebung` · `vorhersage`, `system-oder-umgebung`, `fluss-richtung`, `grenze`, `aussagen`
+- Recap `salze-loesen`, `temperatur-und-reaktionsgeschwindigkeit` · `das-brauchst-du` · zwei `self-test`
+- Ich kann erklären, warum sich Lösungen erwärmen oder abkühlen (`energie-beim-loesen-von-salzen`) ·
+  `loesungswaerme` · `vorhersage-salz`, `waerme-oder-kalt`, `temperaturaenderung`, `erklaerung`, `pack-waehlen`
+- Ich kann die Wirkung eines Katalysators erklären (`katalysator`) · `katalysator` · `kat-frage`,
+  `diagramm-vergleichen`, `ea-mit-kat`, `bleibt-gleich`, `kat-ablauf`
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Lernseite: Einstieg (kurze Notizheft-Szene „Wohin geht die Energie?“, meist mit erster Aufgabe), Beobachten (Versuch),
+  Erklären (`definition`, `EnergieAnzeige`), Üben (mindestens vier Übungen, gemischt). Abschnitts-ids `einstieg`,
+  `beobachten`, `erklaeren`, `uebung`; `energieformen` nutzt `messen`, `formen`, `uebung`, `umwandlung` und
+  `erhaltung` beginnen bei `beobachten`.
+- Kapitelende: Abschnitt `rueckblick` (auf den Seiten, die ihn haben).
+- Recap-Seite: `recap:` statt `competencies`, „Ich kann“-Satz, kurz, höchstens zwei `self-test`.
+- Die Dateien in `src/umwandeln/` sind im JSON-Stil geschrieben (gültiges YAML), die anderen im Blockstil.
+- Selbsteinschätzung: `selfAssessment` je `chapter.yaml`, zwei Übungen je Lernseite.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- „du“ / „you“, kurze Sätze. Ausgangsstoffe und Produkte (nicht Edukte), Aktivierungsenergie, System, Umgebung,
+  Katalysator; „Vorgang“ für das Lösen eines Salzes (keine „Reaktion“).
+- Jedes Fachwort steht genau einmal als `definition` (Glossar), auf der Seite, die es einführt.
+- System = die Stoffe, die reagieren oder sich lösen; alles andere ist Umgebung. Das ist eine Festlegung: Eine andere
+  Wahl heißt nie „physikalisch falsch“, sondern „nicht die Festlegung dieser App“.
+- Chemische Energie nie dem Wachs allein zuschreiben: „Wachs und Sauerstoff zusammen“ (ebenso andere Verbrennungen).
+- Zahlen ohne Beleg heißen „ausgedachte Übungswerte“ und rechnen in „Teilen“, nicht in kJ.
+- Calciumchlorid immer „wasserfrei“.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Zwei Gemische A/B vergleichen (`generated`, vier gleich häufige Antworten, Fehler „vertauscht“ als Datenfeld):
+  `einordnen` (`data/messungen.yaml`), `diagramm-waehlen` (`data/stufenfaelle.yaml`), `waerme-oder-kalt` und
+  `fluss-richtung` (`data/loesungen.yaml`). In der Hälfte der „nur bei“-Fälle startet das kältere Gemisch höher,
+  damit „größte Zahl“ nicht zum Ergebnis führt. Test: `src/components/NaiverLoeser.test.ts` (`naiv`, 67 Seeds).
+  Eine neue `generated`-Übung kommt in diesen Test (Anzahl dort anpassen).
+- Fall → Energieform (`form-erkennen`, `data/energiefaelle.yaml`); Balkenrechnung (`fehlender-balken`).
+- Ablesen (`number` mit `figure` im `material`): `thermometer-ablesen`, `ea-ablesen`, `ea-mit-kat`.
+- `ordering` mit kurzen Einträgen ohne Zahlen und nur einer sinnvollen Reihenfolge; `matching`, `single-choice`,
+  `multiple-choice`, `true-false`. Rückmeldungen nennen Fehler und Weg, nie das Ergebnis.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- `EnergieAnzeige` (`src/components/`): `art` kette, stufen, berg, katalysator, system; Beispielzahlen, keine
+  Messwerte. `VersuchAnzeige` (aus `chemie-stoffe`, nicht nachbauen oder ändern): Versuche, „nur zusehen“.
+- Eigene SVG in `src/images/`, `licence: CC-BY-4.0`; Übungen zeigen Bilder, keine Komponenten. Jedes Bild hat einen
+  Alttext; `EnergieAnzeige` trägt die Ebene als Wort.
+- Magnesium mit Salzsäure und Wasserstoffperoxid mit Braunstein nur zeigen: keine Mengen, keine Anleitung.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Fakten aus den im Plan (Notes „Geprüfte Aussagen“) und in `.vibe/belege.md` genannten Quellen; auf den Seiten
+Wikipedia-Links zum Weiterlesen. Gefahren aus offenen Sicherheitsdatenblättern, ECHA oder RiSU; die GESTIS-API und
+nicht für uns ausgestellte Zugangsdaten sind tabu. Ungeprüftes steht im PR oder wird gestrichen.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein in der Karte lesen; Seite als Datei im Kapitelordner anlegen, in `pages` und ggf. `chapters` eintragen.
+2. Nach den Mustern oben bauen (Vorbild `src/exotherm/energiediagramm.yaml`); Fachwörter als `definition`, einmal.
+3. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+4. `npx vp check --fix`, `npx vp test`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- `ordering` darf nur eine sinnvolle Reihenfolge haben (Lernerprüfung der Musterseite).
+- Nie „wird warm, also weniger Energie“ ohne Zwischenschritt: erst Umgebung benennen (Lernerprüfung).
+- Höchstens etwa vier kurze Wörter je `ordering`-Eintrag (schmale Spalte bei 360 px).
+- Bei A/B-Aufgaben die Startwerte variieren: Sonst lag „größte Zahl“ in etwa der Hälfte der Fälle richtig.

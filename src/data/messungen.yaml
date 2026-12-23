@@ -10,14 +10,14 @@
 - {
     a0: 20,
     a1: 26,
-    b0: 22,
-    b1: 18,
+    b0: 28,
+    b1: 24,
     antwort: { de: nur bei A, en: only for A },
     vertauscht: { de: nur bei B, en: only for B },
   }
 - {
-    a0: 20,
-    a1: 14,
+    a0: 28,
+    a1: 22,
     b0: 22,
     b1: 26,
     antwort: { de: nur bei B, en: only for B },
@@ -74,14 +74,14 @@
 - {
     a0: 22,
     a1: 30,
-    b0: 20,
-    b1: 15,
+    b0: 32,
+    b1: 27,
     antwort: { de: nur bei A, en: only for A },
     vertauscht: { de: nur bei B, en: only for B },
   }
 - {
-    a0: 22,
-    a1: 14,
+    a0: 27,
+    a1: 19,
     b0: 20,
     b1: 25,
     antwort: { de: nur bei B, en: only for B },

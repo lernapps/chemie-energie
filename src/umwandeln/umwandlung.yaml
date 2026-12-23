@@ -78,6 +78,24 @@
           [
             {
               "type": "definition",
+              "term": { "de": "Ausgangsstoffe", "en": "reactants" },
+              "explanation":
+                {
+                  "de": "Die Stoffe, die vor der Reaktion da sind und miteinander reagieren.",
+                  "en": "The substances that are there before the reaction and react.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Produkte", "en": "products" },
+              "explanation":
+                {
+                  "de": "Die neuen Stoffe, die bei der Reaktion entstehen.",
+                  "en": "The new substances that form in the reaction.",
+                },
+            },
+            {
+              "type": "definition",
               "term": { "de": "Energieumwandlung", "en": "energy conversion" },
               "explanation":
                 {
