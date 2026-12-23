@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Das brauchst du", en: "What you need" }
+description:
+  de: "Kurz wiederholt: Salze lösen und Temperatur bei Reaktionen."
+  en: "A short review: dissolving salts and temperature in reactions."
+recap: [chemie/salze-loesen, chemie/temperatur-und-reaktionsgeschwindigkeit]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        **Ich kann das Lösen eines Salzes in Wasser als Vorgang mit Ionen beschreiben.** Ein Salzkristall besteht aus
+        Ionen. Beim Lösen trennen sie sich, und Wasser-Moleküle umgeben jedes Ion.
+
+        **Ich kann erklären, wie eine Änderung der Temperatur die Geschwindigkeit einer Reaktion beeinflusst.** Bei
+        höherer Temperatur bewegen sich die Teilchen schneller und stoßen öfter und heftiger zusammen. Deshalb läuft die
+        Reaktion schneller.
+      en: |
+        Can you do this already?
+
+        **I can describe dissolving a salt in water as a process with ions.** A salt crystal is made of ions. When it
+        dissolves, they separate and water molecules surround each ion.
+
+        **I can explain how a change in temperature affects the speed of a reaction.** At a higher temperature the
+        particles move faster and collide more often and harder. So the reaction runs faster.
+  - type: self-test
+    question:
+      {
+        de: Was passiert mit Kochsalz (Natriumchlorid) in Wasser?,
+        en: What happens to table salt (sodium chloride) in water?,
+      }
+    options:
+      - text: { de: "Die Ionen verschwinden.", en: "The ions vanish." }
+        correct: false
+        info: { de: "Die Ionen sind noch da, nur fein verteilt.", en: "The ions are still there, just spread out." }
+      - text:
+          {
+            de: "Die Ionen trennen sich, Wasser-Moleküle umgeben sie.",
+            en: "The ions separate and water molecules surround them.",
+          }
+        correct: true
+        info: { de: "Die Ionen bleiben erhalten.", en: "The ions are kept." }
+  - type: self-test
+    question:
+      { de: "Du erwärmst ein reagierendes Gemisch. Was passiert?", en: "You warm a reacting mixture. What happens?" }
+    options:
+      - text: { de: "Die Reaktion läuft schneller.", en: "The reaction runs faster." }
+        correct: true
+        info:
+          { de: "Die Teilchen stoßen öfter und heftiger zusammen.", en: "The particles collide more often and harder." }
+      - text: { de: "Die Teilchen werden größer.", en: "The particles get bigger." }
+        correct: false
+        info:
+          { de: "Teilchen wachsen nicht. Sie bewegen sich schneller.", en: "Particles do not grow. They move faster." }

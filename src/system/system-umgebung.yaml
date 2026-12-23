@@ -1,0 +1,273 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "System und Umgebung", en: "System and surroundings" }
+description:
+  de: Die Grenze festlegen und zeigen, wohin die Energie fließt.
+  en: Set the boundary and show where the energy flows.
+competencies: [energieaustausch-mit-der-umgebung]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Was gehört dazu?", en: "What belongs to it?" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Sportplatz. In dein Notizheft „Wohin geht die Energie?“ kommt ein Versuch: Zwei Salze lösen sich in Wasser.
+            Erst misst du, dann legst du fest, was du beobachtest.
+          en: |
+            Sports field. An experiment goes into your notebook “Where does the energy go?”: two salts dissolve in
+            water. First you measure, then you set what you are watching.
+      - type: single-choice
+        id: vorhersage
+        text:
+          de: Ein Salz löst sich, und das Thermometer im Wasser sinkt. Wohin ging die Energie?
+          en: A salt dissolves and the thermometer in the water drops. Where did the energy go?
+        options:
+          - text: { de: "Aus dem Wasser in das sich lösende Salz", en: "From the water into the dissolving salt" }
+            correct: true
+            info:
+              {
+                de: "Das Wasser gibt Wärme ab, deshalb wird es kälter.",
+                en: "The water gives off heat, so it gets colder.",
+              }
+          - text: { de: "Kälte kam aus dem Salz ins Wasser", en: "Coldness came from the salt into the water" }
+            correct: false
+            info:
+              {
+                de: "Kälte fließt nicht. Kälter heißt, dass Wärme weggegangen ist.",
+                en: "Coldness does not flow. Colder means heat has left.",
+              }
+          - text: { de: "Sie ist verschwunden", en: "It vanished" }
+            correct: false
+            info: { de: "Energie verschwindet nicht.", en: "Energy does not vanish." }
+        explanation:
+          de: Wird die Umgebung kälter, hat das Gelöste Energie aufgenommen.
+          en: If the surroundings get colder, what dissolves has taken up energy.
+  - type: section
+    id: beobachten
+    title: { de: "Versuch", en: "Experiment" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Schau nur zu. Die Temperaturen sind **Beispielwerte**, keine Messungen. Glas 1: Ammoniumchlorid. Glas 2:
+            Calciumchlorid ohne Wasser im Kristall („wasserfrei“).
+          en: |
+            Only watch. The temperatures are **example values**, not measurements. Beaker 1: ammonium chloride. Beaker 2:
+            calcium chloride without water in the crystal (“anhydrous”).
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [thermometer]
+          sicherheit: [schutzbrille, ghs07]
+          skala: { von: 0, bis: 50 }
+          texte:
+            bild:
+              de: "Versuch im Becherglas mit Thermometer. Was man sieht, steht im Satz darunter."
+              en: "Experiment in a beaker with a thermometer. The sentence below says what you see."
+            ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: "Zurück", en: "Back" }
+            weiter: { de: "Nächster Schritt", en: "Next step" }
+            sicherheit:
+              schutzbrille: { de: "Schutzbrille tragen", en: "Wear safety goggles" }
+              ghs07:
+                de: "Beide Salze reizen die Augen, Ammoniumchlorid ist beim Verschlucken gesundheitsschädlich"
+                en: "Both salts irritate the eyes, ammonium chloride is harmful if swallowed"
+            thermometer: { de: "Thermometer: {t} °C", en: "Thermometer: {t} °C" }
+          schritte:
+            - satz: { de: "Glas 1: Wasser, 20 °C.", en: "Beaker 1: water, 20 °C." }
+              inhalt: { fluessig: 0.6, farbe: wasser }
+              stand: { thermometer: 20 }
+            - satz:
+                de: "Glas 1: Ammoniumchlorid kommt dazu. Es löst sich, das Thermometer sinkt auf 15 °C."
+                en: "Beaker 1: ammonium chloride is added. It dissolves, the thermometer drops to 15 °C."
+              inhalt: { fluessig: 0.65, farbe: wasser, feststoff: weiss }
+              stand: { thermometer: 15 }
+            - satz: { de: "Glas 2: Wasser, 20 °C.", en: "Beaker 2: water, 20 °C." }
+              inhalt: { fluessig: 0.6, farbe: wasser }
+              stand: { thermometer: 20 }
+            - satz:
+                de: "Glas 2: Calciumchlorid kommt dazu. Es löst sich, das Thermometer steigt auf 33 °C."
+                en: "Beaker 2: calcium chloride is added. It dissolves, the thermometer rises to 33 °C."
+              inhalt: { fluessig: 0.65, farbe: wasser, feststoff: weiss }
+              stand: { thermometer: 33 }
+        nojs:
+          de: "Versuch (Stoffe), nur zum Ansehen: Ammoniumchlorid löst sich in Wasser, die Temperatur sinkt (Beispielwerte 20 °C auf 15 °C). Wasserfreies Calciumchlorid löst sich, die Temperatur steigt (20 °C auf 33 °C). Schutzbrille tragen, beide Salze reizen die Augen."
+          en: "Experiment (substance level), watch only: ammonium chloride dissolves in water, the temperature drops (example values 20 °C to 15 °C). Anhydrous calcium chloride dissolves, the temperature rises (20 °C to 33 °C). Wear safety goggles, both salts irritate the eyes."
+      - type: text
+        text:
+          de: "Quellen für die Richtung: [Uni Ulm, Lösungsenthalpie (Ammoniumchlorid)](https://vorsam.uni-ulm.de/vs/Versuche/TH/PDF/TH039V00.pdf), [Calciumchlorid (Wikipedia)](https://de.wikipedia.org/wiki/Calciumchlorid)."
+          en: "Sources for the direction (in German): [Ulm University, enthalpy of solution (ammonium chloride)](https://vorsam.uni-ulm.de/vs/Versuche/TH/PDF/TH039V00.pdf), [calcium chloride (Wikipedia)](https://de.wikipedia.org/wiki/Calciumchlorid)."
+  - type: section
+    id: erklaeren
+    title: { de: "Die Grenze festlegen", en: "Set the boundary" }
+    blocks:
+      - type: definition
+        term: { de: "System", en: "System" }
+        explanation:
+          de: "Der Teil, den du beobachtest. In dieser App legen wir fest: die Stoffe, die reagieren oder sich lösen."
+          en: "The part you watch. In this app we set it as: the substances that react or dissolve."
+      - type: text
+        text:
+          de: "**Umgebung** ist alles außerhalb des Systems: hier das Wasser, das Glas, das Thermometer, die Luft und deine Hand."
+          en: "The **surroundings** are everything outside the system: here the water, glass, thermometer, air and your hand."
+      - type: text
+        text:
+          de: |
+            Die Grenze ist eine **Festlegung**. Man könnte sie auch anders ziehen. Dann ändert sich die Beschreibung,
+            aber nicht, was im Glas passiert. Wichtig ist, dass du sie zuerst nennst.
+
+            Dann zeigt der Pfeil, wohin die Energie fließt. Wird die Umgebung **wärmer**, gibt das System Energie **ab**.
+            Wird sie **kälter**, nimmt das System Energie **auf**.
+          en: |
+            The boundary is a **choice**. It could be drawn differently. Then the description changes, but not what
+            happens in the glass. What matters is that you name it first.
+
+            Then the arrow shows where the energy flows. If the surroundings get **warmer**, the system **gives off**
+            energy. If they get **colder**, the system **takes up** energy.
+      - type: vue-component
+        component: EnergieAnzeige
+        props:
+          art: system
+          ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+          system: { de: "System: das Salz", en: "System: the salt" }
+          umgebung: { de: "Umgebung", en: "Surroundings" }
+          richtung: aufnahme
+          zurueck: { de: "Zurück", en: "Back" }
+          weiter: { de: "Nächster Schritt", en: "Next step" }
+          schritte:
+            - satz:
+                {
+                  de: "Die Grenze: innen das sich lösende Salz, außen Wasser, Glas und Luft.",
+                  en: "The boundary: inside the dissolving salt, outside water, glass and air.",
+                }
+              zeigt: [grenze]
+            - satz:
+                {
+                  de: "Glas 1 wird kälter. Die Pfeile zeigen ins System.",
+                  en: "Beaker 1 gets colder. The arrows point into the system.",
+                }
+              zeigt: [fluss]
+        nojs:
+          de: "Bild (Stoffe): Eine Grenze um das sich lösende Ammoniumchlorid. Pfeile zeigen aus der Umgebung hinein: Das System nimmt Energie auf."
+          en: "Picture (substance level): a boundary around the dissolving ammonium chloride. Arrows point from the surroundings inwards: the system takes up energy."
+  - type: section
+    id: uebung
+    title: { de: "Üben", en: "Practise" }
+    blocks:
+      - type: matching
+        id: system-oder-umgebung
+        text:
+          {
+            de: "Calciumchlorid löst sich in Wasser. Ordne nach der Festlegung dieser App.",
+            en: "Calcium chloride dissolves in water. Sort by the choice made in this app.",
+          }
+        pairs:
+          - left: { de: "Calciumchlorid", en: "calcium chloride" }
+            right: { de: "System: löst sich", en: "system: dissolves" }
+          - left: { de: "Wasser", en: "water" }
+            right: { de: "Umgebung: flüssig", en: "surroundings: liquid" }
+          - left: { de: "Becherglas", en: "beaker" }
+            right: { de: "Umgebung: Gefäß", en: "surroundings: vessel" }
+          - left: { de: "Thermometer", en: "thermometer" }
+            right: { de: "Umgebung: Messgerät", en: "surroundings: instrument" }
+        hint:
+          {
+            de: "Frag: Was löst sich? Das ist in dieser App das System.",
+            en: "Ask: what dissolves? That is the system in this app.",
+          }
+        explanation:
+          de: System ist, was sich löst. Alles andere ist Umgebung.
+          en: The system is what dissolves. Everything else is surroundings.
+      - type: generated
+        id: fluss-richtung
+        given:
+          m: { pick: 1, from: { data: loesungen } }
+        task:
+          text:
+            de: |
+              Zwei Salze lösen sich (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C auf
+              {{m.b1}} °C. Bei welchem Salz zeigt der Energiepfeil **aus dem System hinaus**?
+            en: |
+              Two salts dissolve (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
+              {{m.b1}} °C. For which salt does the energy arrow point **out of the system**?
+        answer:
+          value: m.antwort
+          compare:
+            choice:
+              - { de: "nur bei A", en: "only for A" }
+              - { de: "nur bei B", en: "only for B" }
+              - { de: "bei A und bei B", en: "for both A and B" }
+              - { de: "weder bei A noch bei B", en: "for neither A nor B" }
+        mistakes:
+          - value: m.vertauscht
+            message:
+              de: "Genau umgedreht. Wer wird wärmer oder kälter: das Wasser. Woher hat es die Wärme, oder wohin gibt es sie?"
+              en: "Exactly the wrong way round. What gets warmer or colder is the water. Where does its heat come from or go?"
+        hint:
+          de: "Wird das Wasser wärmer, kam die Energie aus dem System."
+          en: "If the water gets warmer, the energy came from the system."
+      - type: single-choice
+        id: grenze
+        text:
+          de: Eine Mitschülerin zählt das Wasser mit zum System. Was sagst du?
+          en: A classmate counts the water as part of the system. What do you say?
+        options:
+          - text: { de: "Das ist physikalisch falsch.", en: "That is physically wrong." }
+            correct: false
+            info:
+              {
+                de: "Die Grenze ist eine Festlegung, man kann sie anders ziehen.",
+                en: "The boundary is a choice, it can be drawn differently.",
+              }
+          - text:
+              {
+                de: "Möglich, aber nicht die Festlegung dieser App. Sag zuerst, was du System nennst.",
+                en: "Possible, but not the choice made in this app. First say what you call the system.",
+              }
+            correct: true
+            info:
+              { de: "Die Grenze legt man fest, bevor man beschreibt.", en: "You set the boundary before you describe." }
+          - text: { de: "Dann wird das Wasser nicht mehr wärmer.", en: "Then the water no longer gets warmer." }
+            correct: false
+            info:
+              {
+                de: "Die Beschreibung ändert nichts am Versuch.",
+                en: The description changes nothing in the experiment.,
+              }
+        explanation:
+          de: Die Grenze ist eine Festlegung. Diese App zählt nur die reagierenden oder sich lösenden Stoffe zum System.
+          en: The boundary is a choice. This app counts only the reacting or dissolving substances as the system.
+      - type: multiple-choice
+        id: aussagen
+        text:
+          de: In dieser App ist das Salz das System. Das Wasser wird wärmer. Was stimmt?
+          en: In this app the salt is the system. The water gets warmer. What is true?
+        options:
+          - text:
+              { de: "Das System gibt Energie an die Umgebung ab.", en: "The system gives energy to the surroundings." }
+            correct: true
+            info: { de: "Die Umgebung wird wärmer.", en: "The surroundings get warmer." }
+          - text: { de: "Das Wasser gehört zur Umgebung.", en: "The water is part of the surroundings." }
+            correct: true
+            info: { de: "So ist die Grenze hier festgelegt.", en: "That is how the boundary is set here." }
+          - text: { de: "Die Wärme ist neu entstanden.", en: "The heat was newly created." }
+            correct: false
+            info:
+              {
+                de: "Energie entsteht nicht neu, sie wird weitergegeben.",
+                en: "Energy is not created, it is passed on.",
+              }
+          - text: { de: "Die Temperatur ist dasselbe wie die Wärme.", en: "Temperature is the same as heat." }
+            correct: false
+            info:
+              {
+                de: "Die Temperatur misst man, Wärme ist Energie, die übergeht.",
+                en: "Temperature is measured, heat is energy that passes over.",
+              }
+        hint: { de: "Frag zuerst: Was ist System, was Umgebung?", en: "Ask first: what is system, what surroundings?" }
+        explanation:
+          de: Die Umgebung wird wärmer, weil das System Energie abgibt.
+          en: The surroundings get warmer because the system gives off energy.

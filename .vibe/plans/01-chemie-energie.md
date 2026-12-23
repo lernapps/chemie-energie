@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 8 }
+failedChecks: { checks-pass: 10 }
 ---
 
 # Plan: chemie-energie, first version
@@ -88,6 +88,14 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - C-02 übernommen (chemie-stoffe 9bc18a6): nur Formatierung geändert (`vp check --fix`, sonst `checks-pass` rot).
 - `.github/workflows/pages.yml`: Job `preview` abgeschaltet (`if: false`), weil Regeln §6 Veröffentlichen und Pages
   verbieten. `app` prüft weiter, `deploy` (nur `main`) unverändert.
+
+- GESTIS: Ein früherer Subagent rief die GESTIS-API mit einem nicht für uns ausgestellten Token auf; die Aktion wurde
+  von der Berechtigungsprüfung gesperrt, nicht umgangen. Danach kein API-Aufruf mehr.
+- Gefahren aus offenen Sicherheitsdatenblättern (Liste in `.vibe/belege.md`), nicht aus ECHA oder RiSU. Ungeprüft:
+  Konzentrationen von Salzsäure und H₂O₂ (die App nennt keine; die Zeichen gelten für 10 % Säure bzw. H₂O₂ ab 8 %);
+  Aktualität der Datenblätter; Ammoniumnitrat/Harnstoff in gekauften Kältepacks (nur „oft“).
+- Ungeprüft: Temperaturen (Beispiel- oder Übungswerte); die englischen Wikipedia-Links nur auf Erreichbarkeit;
+  Lerner- und Fachprüfung von Kapitel 3.
 
 ### Befehle (in /home/user/chemie-energie)
 
@@ -472,7 +480,7 @@ Karte; Muster der Musterseite; `npx vp build`, `lernapps check`, Commit.
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 umwandeln: Recap und drei Seiten; EnergieAnzeige art kette mit Energiezähler.
 - [ ] Kapitel 2: exotherm-endotherm und aktivierungsenergie; EnergieAnzeige art berg.
-- [ ] Kapitel 3 system: Recap und drei Seiten; EnergieAnzeige art system und katalysator.
+- [x] Kapitel 3 system: Recap und drei Seiten; EnergieAnzeige art system und katalysator.
 - [ ] VersuchAnzeige (C-02) aus chemie-stoffe übernehmen und offene Versuchsstellen füllen, sobald sie gemeldet ist.
 - [ ] Auflage 2: Kapitel 1 beginnt mit der Messung (C-02, Handwärmer und Thermometer), nicht mit Sortieren; Stelle offen lassen, bis C-02 in vorgaben ist.
 - [ ] Auflage 3: Systemgrenze als Festlegung bauen (System = reagierende oder sich lösende Stoffe); Rückmeldungen nennen eine andere Wahl nicht physikalisch falsch; Begründung in den PR.

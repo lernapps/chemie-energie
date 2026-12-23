@@ -1,0 +1,288 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Der Katalysator", en: "The catalyst" }
+description:
+  de: Ein kleinerer Berg, dieselben Stufen.
+  en: A smaller hill, the same levels.
+competencies: [katalysator]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Schneller ohne Hitze", en: "Faster without heat" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Heimfahrt. Im Auto sitzt ein Abgaskatalysator. Höhere Temperatur macht Reaktionen schneller. Geht es auch
+            ohne stärkeres Erhitzen?
+          en: |
+            On the way home. The car has a catalytic converter. A higher temperature speeds reactions up. Can it be done
+            without heating more?
+      - type: single-choice
+        id: kat-frage
+        text:
+          de: Ein Stoff beschleunigt eine Reaktion und ist danach noch da. Was vermutest du über den Berg?
+          en: A substance speeds up a reaction and is still there afterwards. What do you think about the hill?
+        options:
+          - text: { de: "Er wird niedriger.", en: "It gets lower." }
+            correct: true
+            info: { de: "Dann schaffen mehr Teilchen den Weg.", en: "Then more particles make it over." }
+          - text: { de: "Die Produkte liegen danach tiefer.", en: "The products end up lower." }
+            correct: false
+            info: { de: "Ausgangsstoffe und Produkte bleiben dieselben.", en: "Reactants and products stay the same." }
+          - text:
+              {
+                de: Der Stoff liefert die Energie für die Reaktion.,
+                en: The substance supplies the energy for the reaction.,
+              }
+            correct: false
+            info:
+              {
+                de: "Er ist danach noch da, er wurde nicht verbraucht.",
+                en: "It is still there afterwards, it was not used up.",
+              }
+        explanation:
+          de: Ein Katalysator macht den Weg über den Berg leichter.
+          en: A catalyst makes the way over the hill easier.
+  - type: section
+    id: beobachten
+    title: { de: "Versuch", en: "Experiment" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Schau nur zu, mache den Versuch nicht nach. Wasserstoffperoxid zerfällt von selbst nur langsam zu Wasser und
+            Sauerstoff. Braunstein (Mangan(IV)-oxid) wirkt hier als Katalysator. Die Glimmspanprobe zeigt Sauerstoff.
+          en: |
+            Only watch, do not copy the experiment. Hydrogen peroxide breaks down into water and oxygen only slowly by
+            itself. Manganese(IV) oxide works as a catalyst here. The glowing splint test shows oxygen.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete: [glimmspan]
+          sicherheit: [schutzbrille, handschuhe, ghs05, ghs07]
+          texte:
+            bild:
+              de: "Versuch im Reagenzglas mit Glimmspan. Was man sieht, steht im Satz darunter."
+              en: "Experiment in a test tube with a glowing splint. The sentence below says what you see."
+            ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: "Zurück", en: "Back" }
+            weiter: { de: "Nächster Schritt", en: "Next step" }
+            sicherheit:
+              schutzbrille: { de: "Schutzbrille tragen", en: "Wear safety goggles" }
+              handschuhe: { de: "Schutzhandschuhe tragen", en: "Wear protective gloves" }
+              ghs05:
+                {
+                  de: "Wasserstoffperoxid: kann die Augen schwer schädigen",
+                  en: "Hydrogen peroxide: can seriously damage eyes",
+                }
+              ghs07: { de: "Braunstein: gesundheitsschädlich", en: "Manganese(IV) oxide: harmful" }
+            spanGlimmt: { de: "Der Span glimmt", en: "The splint glows" }
+            spanFlammt: { de: "Der Span flammt auf", en: "The splint bursts into flame" }
+          schritte:
+            - satz:
+                {
+                  de: "Im Glas ist eine farblose Flüssigkeit. Kaum Bläschen.",
+                  en: "There is a colourless liquid in the tube. Hardly any bubbles.",
+                }
+              inhalt: { fluessig: 0.5, farbe: farblos }
+              stand: {}
+            - satz:
+                {
+                  de: "Schwarzer Braunstein kommt dazu. Es sprudelt heftig.",
+                  en: "Black manganese(IV) oxide is added. It fizzes strongly.",
+                }
+              inhalt: { fluessig: 0.5, farbe: farblos, feststoff: schwarz, blasen: true }
+              stand: {}
+            - satz:
+                { de: "Ein glimmender Span im Glas flammt auf.", en: "A glowing splint in the tube bursts into flame." }
+              inhalt: { fluessig: 0.5, farbe: farblos, feststoff: schwarz, blasen: true }
+              stand: { span: flammt }
+            - satz:
+                {
+                  de: "Am Ende liegt der schwarze Stoff noch am Boden.",
+                  en: "At the end the black substance still lies at the bottom.",
+                }
+              inhalt: { fluessig: 0.5, farbe: farblos, feststoff: schwarz }
+              stand: {}
+        nojs:
+          de: "Versuch (Stoffe), nur zum Ansehen: In eine farblose Flüssigkeit (Wasserstoffperoxid) kommt schwarzer Braunstein. Es sprudelt heftig, ein glimmender Span flammt auf, der Braunstein liegt am Ende noch da. Schutzbrille und Handschuhe tragen."
+          en: "Experiment (substance level), watch only: black manganese(IV) oxide is added to a colourless liquid (hydrogen peroxide). It fizzes strongly, a glowing splint bursts into flame, the black substance is still there at the end. Wear goggles and gloves."
+      - type: text
+        text:
+          de: "Zum Weiterlesen: [Mangan(IV)-oxid](https://de.wikipedia.org/wiki/Mangan(IV)-oxid) und [Glimmspanprobe](https://de.wikipedia.org/wiki/Glimmspanprobe)."
+          en: "Read more: [Manganese dioxide](https://en.wikipedia.org/wiki/Manganese_dioxide) and [glowing splint test](https://en.wikipedia.org/wiki/Glowing_splint)."
+  - type: section
+    id: erklaeren
+    title: { de: "Ein leichterer Weg", en: "An easier way" }
+    blocks:
+      - type: definition
+        term: { de: "Katalysator", en: "Catalyst" }
+        explanation:
+          de: "Ein Stoff, der eine Reaktion beschleunigt, indem er die Aktivierungsenergie senkt. Er wird dabei nicht verbraucht."
+          en: "A substance that speeds up a reaction by lowering the activation energy. It is not used up."
+      - type: vue-component
+        component: EnergieAnzeige
+        props:
+          art: katalysator
+          ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+          achse: { de: "Energie", en: "Energy" }
+          ausgang: { de: "Ausgangsstoffe", en: "Reactants" }
+          produkt: { de: "Produkte", en: "Products" }
+          aktivierung: { de: "Aktivierungsenergie", en: "Activation energy" }
+          ohneName: { de: "ohne Katalysator", en: "without catalyst" }
+          mitName: { de: "mit Katalysator", en: "with catalyst" }
+          lage: tiefer
+          zurueck: { de: "Zurück", en: "Back" }
+          weiter: { de: "Nächster Schritt", en: "Next step" }
+          schritte:
+            - satz: { de: "Ohne Katalysator: ein hoher Berg.", en: "Without catalyst: a high hill." }
+              zeigt: [ausgang, produkt, pfeil, berg, aktivierung]
+            - satz:
+                {
+                  de: "Mit Katalysator: ein niedrigerer Berg auf anderem Weg. Start und Ziel bleiben gleich.",
+                  en: "With catalyst: a lower hill on another route. Start and finish stay the same.",
+                }
+              zeigt: [katalysator]
+        nojs:
+          de: "Diagramm (Stoffe): Zwei Kurven von den Ausgangsstoffen zu den tieferen Produkten. Die Kurve mit Katalysator hat den niedrigeren Berg. Start und Ziel sind gleich."
+          en: "Diagram (substance level): two curves from the reactants to the lower products. The curve with catalyst has the lower hill. Start and finish are the same."
+      - type: text
+        text:
+          de: |
+            Im Auto helfen Platin, Palladium und Rhodium. An ihnen reagieren Kohlenstoffmonoxid und Kohlenwasserstoffe zu
+            Kohlenstoffdioxid und Wasser, Stickoxide zu Stickstoff ([Fahrzeugkatalysator](https://de.wikipedia.org/wiki/Fahrzeugkatalysator)).
+          en: |
+            In the car platinum, palladium and rhodium help. On them carbon monoxide and hydrocarbons react to carbon
+            dioxide and water, nitrogen oxides to nitrogen
+            ([catalytic converter](https://en.wikipedia.org/wiki/Catalytic_converter)).
+  - type: section
+    id: uebung
+    title: { de: "Üben", en: "Practise" }
+    blocks:
+      - type: single-choice
+        id: diagramm-vergleichen
+        text:
+          {
+            de: Welche Kurve gehört zur Reaktion mit Katalysator?,
+            en: Which curve belongs to the reaction with catalyst?,
+          }
+        material:
+          - type: figure
+            image: images/zwei-kurven.svg
+            alt:
+              de: "Skala von 0 bis 7. Kurve 1 (durchgezogen) und Kurve 2 (gestrichelt) starten bei 3 und enden bei 1. Kurve 1 hat ihren Gipfel bei 7, Kurve 2 bei 5."
+              en: "Scale from 0 to 7. Curve 1 (solid) and curve 2 (dashed) start at 3 and end at 1. Curve 1 peaks at 7, curve 2 at 5."
+            caption: { de: "Energie in Teilen (Beispielzahlen).", en: "Energy in parts (example numbers)." }
+            source: { de: "eigene Zeichnung", en: "own drawing" }
+            licence: CC-BY-4.0
+        options:
+          - text: { de: "Kurve 1", en: "Curve 1" }
+            correct: false
+            info: { de: "Vergleiche die Höhe der Gipfel.", en: "Compare the height of the peaks." }
+          - text: { de: "Kurve 2", en: "Curve 2" }
+            correct: true
+            info: { de: "Sie hat den niedrigeren Berg.", en: "It has the lower hill." }
+          - text: { de: "Beide gleich gut", en: "Both equally" }
+            correct: false
+            info: { de: "Die Berge sind verschieden hoch.", en: "The hills differ in height." }
+        explanation:
+          de: Ein Katalysator senkt den Berg, Start und Ziel bleiben.
+          en: A catalyst lowers the hill, start and finish stay.
+      - type: number
+        id: ea-mit-kat
+        text:
+          de: Wie groß ist die Aktivierungsenergie mit Katalysator (in Teilen)?
+          en: How large is the activation energy with catalyst (in parts)?
+        material:
+          - type: figure
+            image: images/zwei-kurven.svg
+            alt:
+              de: "Skala von 0 bis 7. Kurve 1 (durchgezogen) und Kurve 2 (gestrichelt) starten bei 3 und enden bei 1. Kurve 1 hat ihren Gipfel bei 7, Kurve 2 bei 5."
+              en: "Scale from 0 to 7. Curve 1 (solid) and curve 2 (dashed) start at 3 and end at 1. Curve 1 peaks at 7, curve 2 at 5."
+            caption: { de: "Energie in Teilen (Beispielzahlen).", en: "Energy in parts (example numbers)." }
+            source: { de: "eigene Zeichnung", en: "own drawing" }
+            licence: CC-BY-4.0
+        answer: 2
+        tolerance: 0
+        unit: { de: "Teile", en: "parts" }
+        mistakes:
+          - answer: 4
+            message:
+              {
+                de: "Das ist die Kurve ohne Katalysator, oder du misst ab dem Ziel.",
+                en: "That is the curve without catalyst, or you measured from the finish.",
+              }
+          - answer: 5
+            message:
+              {
+                de: "Du hast ab null gemessen. Wo startet die Reaktion?",
+                en: "You measured from zero. Where does the reaction start?",
+              }
+        hint:
+          {
+            de: "Finde zuerst die richtige Kurve, dann miss ab ihrem Start.",
+            en: "Find the right curve first, then measure from its start.",
+          }
+        explanation:
+          de: "Gipfel der Kurve 2 minus Start: 5 − 3 = 2 Teile."
+          en: "Peak of curve 2 minus start: 5 − 3 = 2 parts."
+      - type: multiple-choice
+        id: bleibt-gleich
+        text: { de: "Was bleibt mit Katalysator gleich?", en: "What stays the same with a catalyst?" }
+        options:
+          - text: { de: "Die Energie der Ausgangsstoffe", en: "The energy of the reactants" }
+            correct: true
+            info: { de: "Der Start bleibt.", en: "The start stays." }
+          - text: { de: "Die Energie der Produkte", en: "The energy of the products" }
+            correct: true
+            info: { de: "Das Ziel bleibt.", en: "The finish stays." }
+          - text: { de: "Die Aktivierungsenergie", en: "The activation energy" }
+            correct: false
+            info: { de: "Genau sie wird kleiner.", en: "Exactly this gets smaller." }
+          - text: { de: "Die Geschwindigkeit der Reaktion", en: "The speed of the reaction" }
+            correct: false
+            info:
+              {
+                de: "Sie ändert sich, darum nimmt man den Katalysator.",
+                en: "It changes, that is why the catalyst is used.",
+              }
+        hint: { de: "Vergleiche Anfang und Ende beider Kurven.", en: "Compare start and end of both curves." }
+        explanation:
+          de: Start und Ziel bleiben, nur der Weg dazwischen ändert sich.
+          en: Start and finish stay, only the way between changes.
+      - type: ordering
+        id: kat-ablauf
+        text:
+          {
+            de: So wirkt Braunstein im Versuch. Ordne.,
+            en: How manganese(IV) oxide acts in the experiment. Put in order.,
+          }
+        items:
+          - { de: Dazugeben, en: Add it }
+          - { de: Berg niedriger, en: Lower hill }
+          - { de: Es sprudelt, en: It fizzes }
+          - { de: Stoff bleibt, en: It remains }
+        hint: { de: "Folge dem Versuch von Anfang bis Ende.", en: "Follow the experiment from start to finish." }
+        explanation:
+          de: Erst dazugeben, dann wird der Weg leichter, dann sprudelt es. Am Ende ist der Katalysator noch da.
+          en: First add it, then the way is easier, then it fizzes. At the end the catalyst is still there.
+  - type: section
+    id: rueckblick
+    title: { de: "Rückblick", en: "Looking back" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ins Notizheft kommt:
+
+            - **System und Umgebung:** Du legst die Grenze fest.
+            - **Lösungswärme:** Die Bilanz aus Trennen und Umhüllen entscheidet.
+            - **Katalysator:** Der Berg wird niedriger, Start und Ziel bleiben.
+          en: |
+            For your notebook:
+
+            - **System and surroundings:** you set the boundary.
+            - **Heat of solution:** the balance of separating and surrounding decides.
+            - **Catalyst:** the hill gets lower, start and finish stay.

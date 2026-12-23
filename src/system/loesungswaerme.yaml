@@ -1,0 +1,240 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Wärme beim Lösen", en: "Heat of dissolving" }
+description:
+  de: Warum sich Salze warm oder kalt lösen.
+  en: Why some salts dissolve warm and others cold.
+competencies: [energie-beim-loesen-von-salzen]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Kalt oder warm?", en: "Cold or warm?" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dem Sportplatz liegen zwei Beutel: ein Kältepack und ein Wärmebeutel. Unser Modell: Im Kältepack
+            löst sich Ammoniumchlorid, im Wärmebeutel Calciumchlorid (wasserfrei). Gekaufte Kältepacks enthalten oft
+            andere Salze wie Ammoniumnitrat oder auch Harnstoff. Das Lösen ist ein **Vorgang**, keine Reaktion.
+          en: |
+            On the sports field lie two packs: a cold pack and a heat pack. Our model: ammonium chloride dissolves in the
+            cold pack, calcium chloride (anhydrous) in the heat pack. Bought cold packs often contain other substances such
+            as ammonium nitrate or urea. Dissolving is a **process**, not a reaction.
+      - type: single-choice
+        id: vorhersage-salz
+        text:
+          de: Ein Salz macht das Wasser kälter. Was passiert beim Lösen mit der Energie?
+          en: A salt makes the water colder. What happens to the energy while it dissolves?
+        options:
+          - text:
+              { de: "Das Lösen nimmt Energie aus dem Wasser auf.", en: "Dissolving takes up energy from the water." }
+            correct: true
+            info: { de: "Deshalb wird das Wasser kälter.", en: "That is why the water gets colder." }
+          - text: { de: "Das Salz gibt Kälte ab.", en: "The salt gives off coldness." }
+            correct: false
+            info:
+              {
+                de: "Kälte wird nicht abgegeben. Das Wasser verliert Wärme.",
+                en: "Coldness is not given off. The water loses heat.",
+              }
+          - text: { de: "Das Lösen setzt Energie frei.", en: "Dissolving releases energy." }
+            correct: false
+            info: { de: "Dann würde das Wasser wärmer.", en: "Then the water would get warmer." }
+        explanation:
+          de: Kälter im Wasser heißt, dass das Lösen Energie aufnimmt.
+          en: Colder water means that dissolving takes up energy.
+  - type: section
+    id: beobachten
+    title: { de: "Was du gemessen hast", en: "What you measured" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Im Versuch von vorhin (Beispielwerte) sank die Temperatur mit Ammoniumchlorid von 20 °C auf 15 °C. Mit
+            Calciumchlorid stieg sie von 20 °C auf 33 °C.
+          en: |
+            In the experiment before (example values) the temperature dropped from 20 °C to 15 °C with ammonium
+            chloride. With calcium chloride it rose from 20 °C to 33 °C.
+  - type: section
+    id: erklaeren
+    title: { de: "Zwei Vorgänge in einem", en: "Two processes in one" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ebene: Teilchen.** Beim Lösen passieren zwei Dinge:
+
+            1. Die Ionen werden aus dem Kristall gelöst. Das **kostet** Energie.
+            2. Wasser-Moleküle lagern sich um die Ionen. Das **setzt** Energie **frei**.
+
+            Die **Bilanz** entscheidet. Kostet Schritt 1 mehr, als Schritt 2 liefert, wird die Lösung kälter. Liefert
+            Schritt 2 mehr, wird sie wärmer. Das Lösen aus dem Kristall setzt also keine Energie frei.
+          en: |
+            **Level: particles.** Two things happen when a salt dissolves:
+
+            1. The ions are pulled out of the crystal. That **costs** energy.
+            2. Water molecules gather around the ions. That **releases** energy.
+
+            The **balance** decides. If step 1 costs more than step 2 gives, the solution gets colder. If step 2 gives
+            more, it gets warmer. Pulling ions out of the crystal therefore releases no energy.
+      - type: definition
+        term: { de: "Lösungswärme", en: "Heat of solution" }
+        explanation:
+          de: Die Energie, die beim Lösen eines Stoffes insgesamt abgegeben oder aufgenommen wird.
+          en: The energy given off or taken up overall when a substance dissolves.
+      - type: text
+        text:
+          de: "Zum Weiterlesen: [Lösungsenthalpie (Wikipedia)](https://de.wikipedia.org/wiki/L%C3%B6sungsw%C3%A4rme)."
+          en: "Read more: [Enthalpy of solution (Wikipedia)](https://en.wikipedia.org/wiki/Enthalpy_change_of_solution)."
+      - type: vue-component
+        component: EnergieAnzeige
+        props:
+          art: stufen
+          ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+          achse: { de: "Energie", en: "Energy" }
+          ausgang: { de: "Salz + Wasser", en: "salt + water" }
+          produkt: { de: "Salzlösung", en: "salt solution" }
+          lage: hoeher
+          zurueck: { de: "Zurück", en: "Back" }
+          weiter: { de: "Nächster Schritt", en: "Next step" }
+          schritte:
+            - satz: { de: "Ammoniumchlorid: Zuerst Salz und Wasser.", en: "Ammonium chloride: first salt and water." }
+              zeigt: [ausgang]
+            - satz:
+                {
+                  de: "Die Lösung liegt höher, sie hat mehr Energie.",
+                  en: "The solution is higher, it has more energy.",
+                }
+              zeigt: [produkt]
+            - satz:
+                {
+                  de: "Die Energie kommt aus der Umgebung, hier auch aus dem Wasser.",
+                  en: "The energy comes from the surroundings, here also from the water.",
+                }
+              zeigt: [pfeil]
+        nojs:
+          de: "Diagramm (Stoffe) für Ammoniumchlorid: Salz und Wasser liegen tiefer als die Salzlösung. Energie wird aufgenommen."
+          en: "Diagram (substance level) for ammonium chloride: salt and water are lower than the salt solution. Energy is taken up."
+      - type: text
+        text:
+          de: "Im Diagramm zählt das gelöste Salz mit Wasser als Ganzes. Das Wasser kühlt ab, weil es die Energie zuerst liefert."
+          en: "The diagram counts salt and water as a whole. The water cools because it first supplies the energy."
+  - type: section
+    id: uebung
+    title: { de: "Üben", en: "Practise" }
+    blocks:
+      - type: generated
+        id: waerme-oder-kalt
+        given:
+          m: { pick: 1, from: { data: loesungen } }
+        task:
+          text:
+            de: |
+              Zwei Salze lösen sich (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C auf
+              {{m.b1}} °C. Bei welchem Salz setzt Schritt 2 (Wasser um die Ionen) **mehr** frei, als Schritt 1 kostet?
+            en: |
+              Two salts dissolve (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
+              {{m.b1}} °C. For which salt does step 2 (water around the ions) release **more** than step 1 costs?
+        answer:
+          value: m.antwort
+          compare:
+            choice:
+              - { de: "nur bei A", en: "only for A" }
+              - { de: "nur bei B", en: "only for B" }
+              - { de: "bei A und bei B", en: "for both A and B" }
+              - { de: "weder bei A noch bei B", en: "for neither A nor B" }
+        mistakes:
+          - value: m.vertauscht
+            message:
+              de: "Genau umgedreht. Wird die Lösung wärmer, bleibt Energie übrig. Welches Salz macht wärmer?"
+              en: "Exactly the wrong way round. If the solution gets warmer, energy is left over. Which salt warms?"
+        hint: { de: "Lies je Salz: wärmer oder kälter?", en: "Read for each salt: warmer or colder?" }
+      - type: number
+        id: temperaturaenderung
+        text:
+          de: Um wie viel Grad ändert sich die Temperatur von 1 (vorher) zu 2 (nachher)? Steigt sie, schreib ein Plus.
+          en: By how many degrees does the temperature change from 1 (before) to 2 (after)? If it rises, write a plus.
+        material:
+          - type: figure
+            image: images/thermometer-loesen.svg
+            alt:
+              de: "Zwei Thermometer mit Skala von 10 bis 30. Thermometer 1 reicht drei Teilstriche über 15, Thermometer 2 bis 25."
+              en: "Two thermometers with a scale from 10 to 30. Thermometer 1 reaches three marks above 15, thermometer 2 reaches 25."
+            caption: { de: "1 vor dem Lösen, 2 danach, in °C.", en: "1 before dissolving, 2 after, in °C." }
+            source: { de: "eigene Zeichnung", en: "own drawing" }
+            licence: CC-BY-4.0
+        answer: 7
+        tolerance: 0
+        unit: { de: "°C", en: "°C" }
+        mistakes:
+          - answer: -7
+            message: { de: "Die Grade passen, die Richtung nicht.", en: "The number fits, the direction does not." }
+          - answer: 25
+            message:
+              {
+                de: "Das ist nur der Endwert. Gefragt ist die Änderung.",
+                en: "That is only the final value. The question asks for the change.",
+              }
+        hint: { de: "Rechne nachher minus vorher.", en: "Work out after minus before." }
+        explanation:
+          de: "25 °C − 18 °C = +7 °C. Das Lösen gibt Energie an das Wasser ab."
+          en: "25 °C − 18 °C = +7 °C. Dissolving gives energy to the water."
+      - type: single-choice
+        id: erklaerung
+        text:
+          de: Beim Lösen von Calciumchlorid (wasserfrei) wird das Wasser warm. Warum?
+          en: When anhydrous calcium chloride dissolves, the water gets warm. Why?
+        options:
+          - text:
+              {
+                de: "Die Bindungen im Kristall setzen beim Brechen Energie frei.",
+                en: "The bonds in the crystal release energy when they break.",
+              }
+            correct: false
+            info: { de: "Trennen kostet immer Energie.", en: "Separating always costs energy." }
+          - text:
+              {
+                de: "Die Wasser-Moleküle um die Ionen setzen mehr frei, als das Trennen kostet.",
+                en: "Water molecules around the ions release more than separating costs.",
+              }
+            correct: true
+            info: { de: "Die Bilanz ist eine Abgabe.", en: "The balance is a release." }
+          - text: { de: "Die Ionen werden beim Lösen größer.", en: "The ions get bigger while dissolving." }
+            correct: false
+            info: { de: "Teilchen wachsen nicht.", en: "Particles do not grow." }
+        explanation:
+          de: Trennen kostet Energie, das Umhüllen mit Wasser-Molekülen liefert mehr.
+          en: Separating costs energy, surrounding with water molecules gives more.
+      - type: multiple-choice
+        id: pack-waehlen
+        text:
+          de: Du willst einen verstauchten Knöchel kühlen. Welche Aussagen helfen dir?
+          en: You want to cool a sprained ankle. Which statements help you?
+        options:
+          - text:
+              {
+                de: "Nimm einen Beutel, in dem sich ein Salz mit Abkühlung löst.",
+                en: "Take a pack in which a salt dissolves with cooling.",
+              }
+            correct: true
+            info: { de: "Er nimmt Wärme von der Haut auf.", en: "It takes heat from your skin." }
+          - text:
+              {
+                de: "Beim Lösen nimmt der Beutel Energie aus der Umgebung auf.",
+                en: "While dissolving, the pack takes up energy from the surroundings.",
+              }
+            correct: true
+            info: { de: "Deshalb wird er kalt.", en: "That is why it gets cold." }
+          - text:
+              {
+                de: "Ein Beutel mit Calciumchlorid (wasserfrei) kühlt am besten.",
+                en: "A pack with anhydrous calcium chloride cools best.",
+              }
+            correct: false
+            info: { de: "Dieses Salz wärmt beim Lösen.", en: "This salt warms while dissolving." }
+          - text: { de: "Der Beutel schickt Kälte in den Knöchel.", en: "The pack sends coldness into the ankle." }
+            correct: false
+            info: { de: "Wärme geht vom Knöchel weg.", en: "Heat leaves the ankle." }
+        hint: { de: "Frag: Welche Richtung hat die Energie?", en: "Ask: which way does the energy go?" }
+        explanation:
+          de: Kühlen heißt, der Haut Wärme zu entziehen.
+          en: Cooling means taking heat away from the skin.
