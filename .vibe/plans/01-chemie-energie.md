@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 4 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: chemie-energie, first version
@@ -62,6 +62,19 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
   `chemie/energie`, de+en, ein Platzhalterkapitel `umwandeln`), Komponente `src/components/EnergieAnzeige.*`.
 - Als Nächstes: Content-Guide (`.agents/skills/app-content/SKILL.md`), dann die Musterseite.
 - C-02 liegt in `src/components/` (siehe „Komponente C-02“): offene Versuchsstellen damit füllen.
+
+### Musterseite gebaut (`src/exotherm/energiediagramm.yaml`) — das übernehmen die übrigen Seiten
+
+- Abschnitte `einstieg` (kurze Notizheft-Szene, erste Aufgabe), `beobachten`, `erklaeren`, `uebung`; vier Übungsarten.
+- Versuch: `VersuchAnzeige`, „nur zusehen“ ohne Mengen, Sätze nennen nur Sichtbares, Quelle als Link darunter;
+  vereinfachtes Bild wird so benannt.
+- Zahlen nur mit Quelle (hier etwa 40 °C: GDCh, Wärmepflaster; 20 °C = angenommene Raumtemperatur). Sonst qualitativ;
+  Übungswerte anonymer Gemische heißen „ausgedachte Übungswerte“. Eisenpulver H228 laut derselben Quelle, GESTIS offen.
+- Fachwörter als `definition` (Glossar). Richtige Option nicht immer zuerst.
+- `generated` mit Datei in `src/data/`, 4 gleich häufige Antworten, Fehler „vertauscht“ als Datenfeld.
+- `ordering`: höchstens etwa vier kurze Wörter je Eintrag (bei 360 px schmale Spalte, Fund an die Vorlage, in den PR).
+- Offen: Lerner- und Fachprüfung der Musterseite; Hinweis `prerequisites-in-order` verschwindet mit
+  `exotherm-endotherm`; Kapitel `exotherm` hat erst diese Seite.
 
 ### Für den PR
 
