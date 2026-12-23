@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 10 }
+failedChecks: { checks-pass: 11 }
 ---
 
 # Plan: chemie-energie, first version
@@ -100,6 +100,9 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - Naiv-Test (`src/components/NaiverLoeser.test.ts`, 4 Generatoren, 67 Seeds): „größte Zahl“ lag erst in etwa der Hälfte
   richtig; Übungswerte geändert, jetzt ≥70 % falsch. Er liegt in `components/`, weil `src/` nichts anderes zulässt.
 - Fachprüfung der Musterseite nicht einzeln gemacht; Teil der Schlussprüfung 2.
+
+- Schlussprüfungen (`.vibe/pruefung-kind.md`, `.vibe/pruefung-fach.md`) eingearbeitet; PR-Text in `.vibe/pr.md`.
+  Offen: PR öffnen.
 
 ### Befehle (in /home/user/chemie-energie)
 
@@ -492,8 +495,8 @@ Karte; Muster der Musterseite; `npx vp build`, `lernapps check`, Commit.
 - [x] Auflage 4: alle Seiten, Übungen, nojs und Komponententexte in de und en prüfen: chemische Energie gehört zu Wachs und Sauerstoff zusammen (ebenso andere Verbrennungen).
 - [x] Auflage 5: Magnesium mit Salzsäure und H2O2 mit Braunstein nur zeigen: keine Mengen, keine Anleitung.
 - [x] Vor dem PR: GESTIS-Angaben, H-Sätze und alle Zahlenwerte an der Quelle belegen oder streichen; Ergebnis im PR.
-- [ ] Schlussprüfung 1: ein frischer Agent ohne Vorwissen als Kind der Zielstufe, Deutsch und Englisch; Funde beheben.
-- [ ] Schlussprüfung 2: ein frischer Agent ohne Vorwissen fachlich (Chemie, Sicherheit, Bildrechte); Funde beheben.
+- [x] Schlussprüfung 1: ein frischer Agent ohne Vorwissen als Kind der Zielstufe, Deutsch und Englisch; Funde beheben.
+- [x] Schlussprüfung 2: ein frischer Agent ohne Vorwissen fachlich (Chemie, Sicherheit, Bildrechte); Funde beheben.
 - [ ] Regeln §6: PR work → main mit allen Kapiteln, Funden und Ungeprüftem öffnen. Ende: kein Push auf main, kein Veröffentlichen, keine Pages, kein Katalogeintrag, kein Merge.
 <!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

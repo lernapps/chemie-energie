@@ -77,7 +77,11 @@ blocks:
                   de: "Wasserstoffperoxid: kann die Augen schwer schädigen",
                   en: "Hydrogen peroxide: can seriously damage eyes",
                 }
-              ghs07: { de: "Braunstein: gesundheitsschädlich", en: "Manganese(IV) oxide: harmful" }
+              ghs07:
+                {
+                  de: "Braunstein: gesundheitsschädlich, kann bei längerer Einwirkung Organe schädigen",
+                  en: "Manganese(IV) oxide: harmful, may damage organs through prolonged exposure",
+                }
             spanGlimmt: { de: "Der Span glimmt", en: "The splint glows" }
             spanFlammt: { de: "Der Span flammt auf", en: "The splint bursts into flame" }
           schritte:
@@ -260,14 +264,14 @@ blocks:
             en: How manganese(IV) oxide acts in the experiment. Put in order.,
           }
         items:
-          - { de: Dazugeben, en: Add it }
-          - { de: Berg niedriger, en: Lower hill }
+          - { de: Zugeben, en: Add it }
           - { de: Es sprudelt, en: It fizzes }
-          - { de: Stoff bleibt, en: It remains }
+          - { de: Span flammt auf, en: Splint flares }
+          - { de: Rest am Boden, en: Solid is left }
         hint: { de: "Folge dem Versuch von Anfang bis Ende.", en: "Follow the experiment from start to finish." }
         explanation:
-          de: Erst dazugeben, dann wird der Weg leichter, dann sprudelt es. Am Ende ist der Katalysator noch da.
-          en: First add it, then the way is easier, then it fizzes. At the end the catalyst is still there.
+          de: Erst dazugeben, dann sprudelt es, und der Span zeigt den Sauerstoff. Am Ende liegt der Katalysator noch da.
+          en: First add it, then it fizzes, and the splint shows the oxygen. At the end the catalyst is still there.
   - type: section
     id: rueckblick
     title: { de: "Rückblick", en: "Looking back" }

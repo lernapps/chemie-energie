@@ -39,6 +39,7 @@
                     ],
                   "summe": { "de": "Summe", "en": "Total" },
                   "einheit": { "de": "Teile", "en": "parts" },
+                  "einzahl": { "de": "Teil", "en": "part" },
                   "zurueck": { "de": "Zurück", "en": "Back" },
                   "weiter": { "de": "Nächster Schritt", "en": "Next step" },
                   "schritte":
@@ -46,8 +47,8 @@
                       {
                         "satz":
                           {
-                            "de": "Vorher: Wachs und Sauerstoff zusammen haben chemische Energie. Die Zahlen sind ausgedacht.",
-                            "en": "Before: wax and oxygen together have chemical energy. The numbers are made up.",
+                            "de": "Vorher: Wachs und Sauerstoff zusammen haben chemische Energie. Die Zahlen sind ausgedacht: Ein „Teil“ ist eine gedachte Portion Energie.",
+                            "en": "Before: wax and oxygen together have chemical energy. The numbers are made up: a “part” is an imagined portion of energy.",
                           },
                         "zeigt": ["ausgang"],
                       },

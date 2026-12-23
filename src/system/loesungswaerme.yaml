@@ -14,7 +14,7 @@ blocks:
           de: |
             Auf dem Sportplatz liegen zwei Beutel: ein Kältepack und ein Wärmebeutel. Unser Modell: Im Kältepack
             löst sich Ammoniumchlorid, im Wärmebeutel Calciumchlorid (wasserfrei). Gekaufte Kältepacks enthalten oft
-            andere Salze wie Ammoniumnitrat oder auch Harnstoff. Das Lösen ist ein **Vorgang**, keine Reaktion.
+            andere Stoffe wie Ammoniumnitrat oder Harnstoff. Das Lösen ist ein **Vorgang**, keine Reaktion.
           en: |
             On the sports field lie two packs: a cold pack and a heat pack. Our model: ammonium chloride dissolves in the
             cold pack, calcium chloride (anhydrous) in the heat pack. Bought cold packs often contain other substances such
@@ -44,7 +44,7 @@ blocks:
           en: Colder water means that dissolving takes up energy.
   - type: section
     id: beobachten
-    title: { de: "Was du gemessen hast", en: "What you measured" }
+    title: { de: "Was der Versuch zeigte", en: "What the experiment showed" }
     blocks:
       - type: text
         text:
@@ -91,33 +91,37 @@ blocks:
           art: stufen
           ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
           achse: { de: "Energie", en: "Energy" }
-          ausgang: { de: "Salz + Wasser", en: "salt + water" }
-          produkt: { de: "Salzlösung", en: "salt solution" }
+          ausgang: { de: "festes Salz", en: "solid salt" }
+          produkt: { de: "gelöstes Salz", en: "dissolved salt" }
           lage: hoeher
           zurueck: { de: "Zurück", en: "Back" }
           weiter: { de: "Nächster Schritt", en: "Next step" }
           schritte:
-            - satz: { de: "Ammoniumchlorid: Zuerst Salz und Wasser.", en: "Ammonium chloride: first salt and water." }
+            - satz:
+                {
+                  de: "Ammoniumchlorid: Zuerst das feste Salz. Es ist das System, das Wasser ist Umgebung.",
+                  en: "Ammonium chloride: first the solid salt. It is the system, the water is surroundings.",
+                }
               zeigt: [ausgang]
             - satz:
                 {
-                  de: "Die Lösung liegt höher, sie hat mehr Energie.",
-                  en: "The solution is higher, it has more energy.",
+                  de: "Das gelöste Salz liegt höher, es hat mehr Energie.",
+                  en: "The dissolved salt is higher, it has more energy.",
                 }
               zeigt: [produkt]
             - satz:
                 {
-                  de: "Die Energie kommt aus der Umgebung, hier auch aus dem Wasser.",
-                  en: "The energy comes from the surroundings, here also from the water.",
+                  de: "Diese Energie kommt aus der Umgebung, vor allem aus dem Wasser.",
+                  en: "This energy comes from the surroundings, mainly from the water.",
                 }
               zeigt: [pfeil]
         nojs:
-          de: "Diagramm (Stoffe) für Ammoniumchlorid: Salz und Wasser liegen tiefer als die Salzlösung. Energie wird aufgenommen."
-          en: "Diagram (substance level) for ammonium chloride: salt and water are lower than the salt solution. Energy is taken up."
+          de: "Diagramm (Stoffe) für Ammoniumchlorid: Das feste Salz liegt tiefer als das gelöste Salz. Das System nimmt Energie aus der Umgebung auf."
+          en: "Diagram (substance level) for ammonium chloride: the solid salt is lower than the dissolved salt. The system takes up energy from the surroundings."
       - type: text
         text:
-          de: "Im Diagramm zählt das gelöste Salz mit Wasser als Ganzes. Das Wasser kühlt ab, weil es die Energie zuerst liefert."
-          en: "The diagram counts salt and water as a whole. The water cools because it first supplies the energy."
+          de: "Das Diagramm zeigt nur das System, also das Salz. Das Wasser gehört zur Umgebung: Es gibt Wärme an das Salz ab und wird deshalb kälter."
+          en: "The diagram shows only the system, that is the salt. The water is part of the surroundings: it gives heat to the salt and so gets colder."
   - type: section
     id: uebung
     title: { de: "Üben", en: "Practise" }
@@ -143,6 +147,14 @@ blocks:
               - { de: "bei A und bei B", en: "for both A and B" }
               - { de: "weder bei A noch bei B", en: "for neither A nor B" }
         mistakes:
+          - value: m.teil1
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
+          - value: m.teil2
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
           - value: m.vertauscht
             message:
               de: "Genau umgedreht. Wird die Lösung wärmer, bleibt Energie übrig. Welches Salz macht wärmer?"

@@ -114,7 +114,11 @@
                       "en": "Made-up practice values: before, the reactants have {{v}} parts of chemical energy. After, the products have {{c}} parts of chemical energy, {{s}} parts leave as radiation, the rest is thermal. How many parts are thermal?",
                     },
                 },
-              "answer": { "value": "v - c - s", "compare": { "number": { "format": "integer" } } },
+              "answer":
+                {
+                  "value": "v - c - s",
+                  "compare": { "number": { "format": "integer", "unit": { "de": "Teile", "en": "parts" } } },
+                },
               "mistakes":
                 [
                   {

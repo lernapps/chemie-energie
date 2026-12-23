@@ -28,6 +28,7 @@ const props = defineProps<{
   nachher?: Anteil[];
   summe?: string; // Name des Zählers
   einheit?: string; // Einheit der Werte, z. B. „Teile“
+  einzahl?: string; // Einheit beim Wert 1, z. B. „Teil“
   zurueck: string; // Beschriftung der Knöpfe
   weiter: string;
   achse?: string;
@@ -160,6 +161,11 @@ button:disabled {
   stroke: var(--page-text);
   stroke-width: 2;
   stroke-dasharray: 9 6;
+}
+.salz {
+  fill: var(--page-surface);
+  stroke: var(--page-text);
+  stroke-width: 1.5;
 }
 .spitze {
   fill: var(--page-text);

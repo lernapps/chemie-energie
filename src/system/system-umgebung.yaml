@@ -13,10 +13,10 @@ blocks:
         text:
           de: |
             Sportplatz. In dein Notizheft „Wohin geht die Energie?“ kommt ein Versuch: Zwei Salze lösen sich in Wasser.
-            Erst misst du, dann legst du fest, was du beobachtest.
+            Erst schaust du zu, dann legst du fest, was du beobachtest.
           en: |
             Sports field. An experiment goes into your notebook “Where does the energy go?”: two salts dissolve in
-            water. First you measure, then you set what you are watching.
+            water. First you watch, then you set what you are looking at.
       - type: single-choice
         id: vorhersage
         text:
@@ -157,30 +157,36 @@ blocks:
     id: uebung
     title: { de: "Üben", en: "Practise" }
     blocks:
-      - type: matching
+      - type: multiple-choice
         id: system-oder-umgebung
         text:
-          {
-            de: "Calciumchlorid löst sich in Wasser. Ordne nach der Festlegung dieser App.",
-            en: "Calcium chloride dissolves in water. Sort by the choice made in this app.",
-          }
-        pairs:
-          - left: { de: "Calciumchlorid", en: "calcium chloride" }
-            right: { de: "System: löst sich", en: "system: dissolves" }
-          - left: { de: "Wasser", en: "water" }
-            right: { de: "Umgebung: flüssig", en: "surroundings: liquid" }
-          - left: { de: "Becherglas", en: "beaker" }
-            right: { de: "Umgebung: Gefäß", en: "surroundings: vessel" }
-          - left: { de: "Thermometer", en: "thermometer" }
-            right: { de: "Umgebung: Messgerät", en: "surroundings: instrument" }
+          de: "Calciumchlorid löst sich in Wasser. Was gehört nach der Festlegung dieser App zur Umgebung?"
+          en: "Calcium chloride dissolves in water. By the choice made in this app, what belongs to the surroundings?"
+        options:
+          - text: { de: "das Wasser", en: "the water" }
+            correct: true
+            info: { de: "Es löst sich nicht und reagiert nicht.", en: "It does not dissolve or react." }
+          - text: { de: "die gelösten Calcium- und Chlorid-Ionen", en: "the dissolved calcium and chloride ions" }
+            correct: false
+            info:
+              { de: "Sie stammen aus dem Stoff, der sich löst.", en: "They come from the substance that dissolves." }
+          - text: { de: "das Becherglas", en: "the beaker" }
+            correct: true
+            info: { de: "Es ist nur das Gefäß.", en: "It is only the vessel." }
+          - text: { de: "das noch ungelöste Calciumchlorid", en: "the calcium chloride not yet dissolved" }
+            correct: false
+            info: { de: "Frag: Ist das ein Stoff, der sich löst?", en: "Ask: is this a substance that dissolves?" }
+          - text: { de: "das Thermometer", en: "the thermometer" }
+            correct: true
+            info: { de: "Es misst nur.", en: "It only measures." }
         hint:
           {
-            de: "Frag: Was löst sich? Das ist in dieser App das System.",
-            en: "Ask: what dissolves? That is the system in this app.",
+            de: "Frag bei jedem: Löst es sich, oder ist es nur drumherum?",
+            en: "Ask for each: does it dissolve, or is it only around?",
           }
         explanation:
-          de: System ist, was sich löst. Alles andere ist Umgebung.
-          en: The system is what dissolves. Everything else is surroundings.
+          de: System ist, was sich löst, auch nach dem Lösen. Alles andere ist Umgebung.
+          en: The system is what dissolves, also after it has dissolved. Everything else is surroundings.
       - type: generated
         id: fluss-richtung
         given:
@@ -202,6 +208,14 @@ blocks:
               - { de: "bei A und bei B", en: "for both A and B" }
               - { de: "weder bei A noch bei B", en: "for neither A nor B" }
         mistakes:
+          - value: m.teil1
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
+          - value: m.teil2
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
           - value: m.vertauscht
             message:
               de: "Genau umgedreht. Wer wird wärmer oder kälter: das Wasser. Woher hat es die Wärme, oder wohin gibt es sie?"

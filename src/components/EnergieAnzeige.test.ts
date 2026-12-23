@@ -105,3 +105,30 @@ test("Energiefluss kehrt sich mit der Richtung um", () => {
   const auf = bild({ ...beispiele.system, richtung: "aufnahme" }, 1).formen;
   expect(auf).not.toEqual(ab);
 });
+
+test("Systemgrenze liegt im Glas um das Salz; die Pfeile verbinden Wasser und Salz", () => {
+  const formen = bild({ ...beispiele.system, richtung: "aufnahme" }, 1).formen;
+  const grenze = formen.find((f) => f.klasse === "grenze");
+  if (grenze?.typ !== "rechteck") throw new Error("keine Grenze");
+  const innen = (x: number, y: number) =>
+    x >= grenze.x && x <= grenze.x + grenze.b && y >= grenze.y && y <= grenze.y + grenze.h;
+  // Glas: x 100–260, Wasser y 90–212. Die Grenze ist deutlich kleiner als das Wasser.
+  expect(grenze.x).toBeGreaterThan(100);
+  expect(grenze.x + grenze.b).toBeLessThan(260);
+  expect(grenze.y).toBeGreaterThan(150);
+  const salz = formen.filter((f) => f.klasse === "salz");
+  expect(salz.length).toBeGreaterThan(0);
+  for (const s of salz) if (s.typ === "kreis") expect(innen(s.x, s.y)).toBe(true);
+  const linien = formen.filter((f) => f.teil === "fluss" && f.klasse === "fluss");
+  const spitzen = formen.filter((f) => f.teil === "fluss" && f.klasse === "spitze");
+  expect(linien).toHaveLength(2);
+  linien.forEach((linie, i) => {
+    const spitze = spitzen[i]!;
+    if (linie.typ !== "pfad" || spitze.typ !== "pfad") throw new Error("kein Pfad");
+    const punkt = (d: string) => d.match(/[\d.]+/g)!.map(Number) as [number, number];
+    const [x1, y1] = punkt(linie.d); // Anfang im Wasser
+    expect(innen(x1, y1)).toBe(false);
+    expect(x1 > 100 && x1 < 260 && y1 > 90).toBe(true);
+    expect(innen(...punkt(spitze.d))).toBe(true); // Spitze beim Salz
+  });
+});

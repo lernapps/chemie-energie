@@ -280,6 +280,14 @@ blocks:
               - { de: bei A und bei B, en: for both A and B }
               - { de: weder bei A noch bei B, en: for neither A nor B }
         mistakes:
+          - value: m.teil1
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
+          - value: m.teil2
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
           - value: m.vertauscht
             message:
               de: "Genau umgedreht. Frag bei jedem Gemisch: Geht die Energie an die Umgebung oder kommt sie von dort?"

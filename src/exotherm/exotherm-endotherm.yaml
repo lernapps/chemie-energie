@@ -65,7 +65,7 @@ blocks:
         props:
           gefaess: reagenzglas
           geraete: [thermometer]
-          sicherheit: [schutzbrille, ghs02]
+          sicherheit: [schutzbrille, handschuhe, ghs02, ghs07]
           skala: { von: 0, bis: 40 }
           texte:
             bild:
@@ -78,7 +78,13 @@ blocks:
             sicherheit:
               schutzbrille:
                 { de: "Schutzbrille tragen: Säure kann die Augen schädigen", en: "Wear goggles: acid can harm eyes" }
-              ghs02: { de: "Magnesium und entstehendes Gas: entzündbar", en: "Magnesium and the gas formed: flammable" }
+              handschuhe: { de: "Schutzhandschuhe tragen", en: "Wear protective gloves" }
+              ghs02: { de: "Magnesium und Wasserstoff: entzündbar", en: "Magnesium and hydrogen: flammable" }
+              ghs07:
+                {
+                  de: "Salzsäure: reizt Haut, Augen und Atemwege",
+                  en: "Hydrochloric acid: irritates skin, eyes and airways",
+                }
             thermometer: { de: "Thermometer: {t} °C", en: "Thermometer: {t} °C" }
           schritte:
             - satz:
@@ -87,26 +93,22 @@ blocks:
               inhalt: { fluessig: 0.6, farbe: farblos }
               stand: { thermometer: 20 }
             - satz:
-                de: "Magnesium kommt dazu. Gasblasen steigen auf, das Thermometer steigt auf 31 °C."
-                en: "Magnesium is added. Gas bubbles rise, the thermometer climbs to 31 °C."
+                de: "Magnesium kommt dazu. Gasblasen (Wasserstoff) steigen auf, das Thermometer steigt auf 31 °C."
+                en: "Magnesium is added. Bubbles of gas (hydrogen) rise, the thermometer climbs to 31 °C."
               inhalt: { fluessig: 0.6, farbe: farblos, feststoff: grau, blasen: true }
               stand: { thermometer: 31 }
         nojs:
-          de: "Versuch (Stoffe), nur zum Ansehen: Magnesium kommt in verdünnte Salzsäure. Gasblasen steigen auf, die Temperatur steigt (Beispielwerte: 20 °C auf 31 °C). Schutzbrille tragen, entzündbar."
-          en: "Experiment (substance level), watch only: magnesium is added to dilute hydrochloric acid. Gas bubbles rise, the temperature rises (example values: 20 °C to 31 °C). Wear safety goggles, flammable."
+          de: "Versuch (Stoffe), nur zum Ansehen: Magnesium kommt in verdünnte Salzsäure. Gasblasen (Wasserstoff) steigen auf, die Temperatur steigt (Beispielwerte: 20 °C auf 31 °C). Schutzbrille und Handschuhe tragen. Magnesium und Wasserstoff sind entzündbar, Salzsäure reizt Haut, Augen und Atemwege."
+          en: "Experiment (substance level), watch only: magnesium is added to dilute hydrochloric acid. Bubbles of gas (hydrogen) rise, the temperature rises (example values: 20 °C to 31 °C). Wear goggles and gloves. Magnesium and hydrogen are flammable, hydrochloric acid irritates skin, eyes and airways."
       - type: text
         text:
           de: |
-            **Zu Hause** geht das harmlos so: Gib Brausepulver in ein Glas Wasser und fühle am Glas.
-
             Quellen (in Deutsch): [Magnesium und Säure](https://www.seilnacht.com/versuche/ch_verd.pdf),
             [exotherm (Tafelbild)](https://www.lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2004/fb2/modul3/2/23_ta/23_tafelbild_li.pdf),
             [Brausepulver](https://de.wikipedia.org/wiki/Brausepulver).
 
             **Versuch 2:** Natron und Citronensäure in Wasser.
           en: |
-            **At home** you can do this safely: put sherbet powder into a glass of water and feel the glass.
-
             Sources (in German): [magnesium and acid](https://www.seilnacht.com/versuche/ch_verd.pdf),
             [exothermic (board notes)](https://www.lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2004/fb2/modul3/2/23_ta/23_tafelbild_li.pdf),
             [sherbet powder](https://de.wikipedia.org/wiki/Brausepulver).
@@ -172,12 +174,18 @@ blocks:
 
             **Sinkt** die Temperatur, braucht die Reaktion Energie. Sie holt sie aus dem Wasser und dem Glas, deshalb
             werden diese kälter. „Kälte“ entsteht dabei nicht: Es fehlt Wärme. Die Reaktion ist endotherm.
+
+            **Eine harmlose Version von Versuch 2 für zu Hause:** Gib Brausepulver in wenig Wasser und fühle am Glas. Das Glas
+            wird etwas kühler.
           en: |
             In the glass the thermometer measures the mixture. If the temperature **rises**, the reaction has released
             heat. This heat then goes to the surroundings: the reaction is exothermic.
 
             If the temperature **drops**, the reaction needs energy. It takes it from the water and the glass, so they
             get colder. No “coldness” is made: heat is missing. The reaction is endothermic.
+
+            **A safe version of experiment 2 for home:** put sherbet powder into a little water and feel the glass. The
+            glass gets a little cooler.
   - type: section
     id: uebung
     title: { de: Üben, en: Practise }
@@ -237,6 +245,14 @@ blocks:
               - { de: bei A und bei B, en: for both A and B }
               - { de: weder bei A noch bei B, en: for neither A nor B }
         mistakes:
+          - value: m.teil1
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
+          - value: m.teil2
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
           - value: m.vertauscht
             message:
               de: "Genau umgedreht. Wer gibt bei exotherm Energie ab, und wird die Umgebung dann wärmer oder kälter?"

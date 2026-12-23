@@ -40,3 +40,8 @@ Fachlich:
 - Glimmspanprobe weist Sauerstoff nach: de.wikipedia.org/wiki/Glimmspanprobe
 - Katalysator, MnO2 mit H2O2, Fahrzeugkatalysator, Systembegriff: Plan „Geprüfte Aussagen“
 - Übungswerte in `loesungen.yaml` und die Temperaturen der Versuchsbilder sind ausgedacht.
+
+# Nachtrag nach der Schlussprüfung
+
+- Konzentrationen: H₂O₂ ist mit einem 30-%-Datenblatt belegt; GHS05 (H318) gilt ab 8 %. Salzsäure mit einem 10-%-Datenblatt.
+  Die App nennt keine Konzentrationen und zeigt die Versuche nur; die Zeichen setzen diese Bereiche voraus.

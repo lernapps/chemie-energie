@@ -27,6 +27,7 @@ export type Props = {
   nachher?: Anteil[] | undefined;
   summe?: string | undefined; // Name des Zählers
   einheit?: string | undefined; // Einheit der Werte, z. B. „Teile“
+  einzahl?: string | undefined; // Einheit beim Wert 1, z. B. „Teil“
   zurueck: string; // Beschriftung der Knöpfe
   weiter: string;
   achse?: string | undefined;
@@ -140,7 +141,16 @@ function kette(p: Props): Bild {
       const y = 40 + ((n - a.length) * 66) / 2 + i * 66;
       formen.push({ typ: "rechteck", x, y, b: 136, h: 58, klasse: "kasten", teil });
       formen.push(zeichen(t.form, x + 16, y + 18, teil));
-      formen.push(text(x + 76, y + 23, `${t.wert} ${p.einheit}`, "schrift fett", "middle", teil));
+      formen.push(
+        text(
+          x + 76,
+          y + 23,
+          `${t.wert} ${t.wert === 1 ? (p.einzahl ?? p.einheit) : p.einheit}`,
+          "schrift fett",
+          "middle",
+          teil,
+        ),
+      );
       formen.push(text(x + 68, y + 46, t.name, "schrift klein", "middle", teil));
     });
     formen.push(
@@ -173,7 +183,15 @@ function diagramm(p: Props): Bild {
     pfad(`M50 ${h.ausgang}H${A_ENDE}`, "niveau", "ausgang"),
     text(90, h.ausgang + 22, p.ausgang!, "schrift klein", "middle", "ausgang"),
     pfad(`M${P_ANF} ${h.produkt}H${P_ENDE}`, "niveau", "produkt"),
-    text(315, h.produkt + 22, p.produkt!, "schrift klein", "middle", "produkt"),
+    // Liegen die Produkte höher, kommt der Pfeil von unten: Das Wort steht dann über der Stufe (und der Kugel).
+    text(
+      315,
+      p.lage === "hoeher" ? h.produkt - (p.art === "berg" ? 26 : 12) : h.produkt + 22,
+      p.produkt!,
+      "schrift klein",
+      "middle",
+      "produkt",
+    ),
   ];
   if (p.art !== "stufen") formen.push(pfad(kurve(h.ausgang, h.produkt, h.ohne), "linie", "berg"));
   // Energieumsatz: Hilfslinie auf Höhe der Ausgangsstoffe, Pfeil hinunter oder hinauf zu den Produkten.
@@ -211,23 +229,40 @@ function diagramm(p: Props): Bild {
   return { breite: 360, hoehe, formen };
 }
 
+// Das System ist nur das sich lösende Salz; Wasser und Glas liegen außerhalb der Grenze (Umgebung).
 function system(p: Props): Bild {
   const aus = p.richtung === "abgabe";
   const formen: Form[] = [
     text(12, 24, p.umgebung!, "schrift fett", "start"),
-    { typ: "rechteck", x: 100, y: 60, b: 160, h: 160, klasse: "grenze", teil: "grenze" },
-    text(180, 50, p.system!, "schrift fett", "middle", "grenze"),
-    pfad("M140 100V190Q140 200 150 200H210Q220 200 220 190V100", "linie"),
-    pfad("M141 140H219", "hilfe"),
+    pfad("M100 50V200Q100 212 112 212H248Q260 212 260 200V50", "linie"),
+    pfad("M101 90H259", "hilfe"),
   ];
-  for (const [innen, aussen] of [
-    [132, 50],
-    [228, 310],
+  for (const [x, y] of [
+    [150, 204],
+    [164, 204],
+    [178, 204],
+    [192, 204],
+    [206, 204],
+    [157, 193],
+    [171, 193],
+    [185, 193],
+    [199, 193],
+    [178, 182],
+  ] as const)
+    formen.push({ typ: "kreis", x, y, r: 6, klasse: "salz" });
+  formen.push(
+    { typ: "rechteck", x: 138, y: 170, b: 80, h: 40, klasse: "grenze", teil: "grenze" },
+    pfad("M178 210V226", "hilfe", "grenze"),
+    text(180, 242, p.system!, "schrift fett", "middle", "grenze"),
+  );
+  for (const [aussen, innen] of [
+    [112, 150],
+    [248, 206],
   ] as const)
     formen.push(
-      ...(aus ? pfeil(innen, 150, aussen, 150, "fluss", "fluss") : pfeil(aussen, 150, innen, 150, "fluss", "fluss")),
+      ...(aus ? pfeil(innen, 176, aussen, 128, "fluss", "fluss") : pfeil(aussen, 128, innen, 176, "fluss", "fluss")),
     );
-  return { breite: 360, hoehe: 240, formen };
+  return { breite: 360, hoehe: 254, formen };
 }
 
 /** Alle sichtbaren Formen im Schritt i. Formen ohne `teil` (Achse, Gefäß) sind immer da. */
