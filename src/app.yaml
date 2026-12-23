@@ -3,7 +3,11 @@ format: 2
 strand: chemie/energie
 title: { de: Energie bei chemischen Reaktionen, en: Energy in chemical reactions }
 intro:
-  de: Wohin geht die Energie, wenn Stoffe reagieren?
-  en: Where does the energy go when substances react?
+  de: >-
+    Wohin geht die Energie, wenn Stoffe reagieren? Du schaust bei Versuchen zu und liest Energiediagramme.
+    Dann ordnest du Fälle zu und rechnest kleine Aufgaben.
+  en: >-
+    Where does the energy go when substances react? You watch experiments and read energy diagrams.
+    Then you sort cases and do small calculations.
 languages: [de, en]
 chapters: [umwandeln, exotherm, system]

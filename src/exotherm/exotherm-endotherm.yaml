@@ -12,11 +12,13 @@ blocks:
       - type: text
         text:
           de: |
-            Auf einem Ausflug hast du einen warmen Handwärmer und ein kaltes Kältepack dabei.
-            Ins Notizheft „Wohin geht die Energie?“ kommt, in welche Richtung die Energie jeweils geht.
+            Im Rucksack liegen ein Handwärmer und ein Kältepack.
+            Benutzt du sie, wird der eine warm und das andere kalt.
+            In welche Richtung geht dabei jeweils die Energie?
           en: |
-            On a trip you have a warm hand warmer and a cold pack with you.
-            Into the notebook “Where does the energy go?” goes which way the energy goes in each case.
+            A hand warmer and a cold pack lie in your rucksack.
+            When you use them, one gets warm and the other cold.
+            Which way does the energy go in each case?
       - type: single-choice
         id: geraet-waehlen
         text:

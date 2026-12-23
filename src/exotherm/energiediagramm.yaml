@@ -12,15 +12,17 @@ blocks:
       - type: text
         text:
           de: |
-            Auf einem Ausflug wärmt ein Handwärmer in deiner Jacke deine Finger.
-            Ins Notizheft „Wohin geht die Energie?“ kommt dazu ein Energiediagramm.
-            Diese Zeichnung zeigt, ob Stoffe Energie abgeben oder aufnehmen.
+            In deiner Jackentasche wärmt ein Handwärmer die kalten Finger.
+            Wie zeichnet man, wohin seine Energie geht?
+            Dafür gibt es das Energiediagramm.
+            Es zeigt, ob Stoffe Energie abgeben oder aufnehmen.
 
             Danach kannst du ein Energiediagramm lesen und seine Schritte planen.
           en: |
-            On a trip, a hand warmer in your jacket warms your fingers.
-            Into the notebook “Where does the energy go?” goes an energy diagram of it.
-            This drawing shows whether substances give off or take up energy.
+            In your jacket pocket a hand warmer warms your cold fingers.
+            How can you draw where its energy goes?
+            An energy diagram does this.
+            It shows whether substances give off or take up energy.
 
             Afterwards you can read an energy diagram and plan its steps.
       - type: single-choice

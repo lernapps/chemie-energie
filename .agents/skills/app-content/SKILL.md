@@ -64,8 +64,11 @@ Welt, Rolle, Ding, Frage, in kleinen Schritten vom Bekannten zum Neuen; geschrie
 zufällig öffnet. Die Geschichte: ein Ausflug mit Zelt am Sportplatz, du führst das Notizheft „Wohin geht die Energie?“.
 
 - Erste Lernseite (`energieformen`): führt Ausflug und Notizheft ein, drei bis fünf kurze Sätze.
-- Folgeseiten: möglichst ein bis zwei Sätze, „Auf einem Ausflug …“ (kein Vorwissen voraussetzen), dann „Ins Notizheft
-  „Wohin geht die Energie?“ kommt …“. „Stell dir vor“ / „Imagine“ steht nur auf der ersten Lernseite.
+- Kein Kehrvers: Keine zwei Lernseiten beginnen mit demselben Satz oder Muster. Jede beginnt mit ihrem eigenen Ding
+  oder Vorgang (Kerze, Batterielampe, Streichhölzer …) und stellt ihre Frage direkt, ohne „Auf einem Ausflug …“ und
+  ohne „Ins Notizheft kommt …“. Ausflug und Notizheft höchstens auf zwei Seiten, die erste eingeschlossen.
+- Folgeseiten: kurz, ohne Vorwissen verständlich. „Stell dir vor“ / „Imagine“ steht nur auf der ersten Lernseite.
+- `intro` in `src/app.yaml`: zwei, drei kurze Sätze, auch dazu, was man in der App tut.
 - Satzbau: ein Gedanke je Satz, höchstens etwa 15 Wörter; ein neues Wort bekommt einen eigenen Satz, keinen Einschub;
   höchstens zwei neue Wörter. Gestrichene Erklärungen wandern dorthin, wo sie gebraucht werden.
 - Überschriften des Einstiegs fragen und verraten nichts.
