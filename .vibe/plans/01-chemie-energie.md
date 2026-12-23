@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 6 }
+failedChecks: { checks-pass: 7 }
 ---
 
 # Plan: chemie-energie, first version
@@ -75,6 +75,11 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - `ordering`: höchstens etwa vier kurze Wörter je Eintrag (bei 360 px schmale Spalte, Fund an die Vorlage, in den PR).
 - Offen: Lerner- und Fachprüfung der Musterseite; Hinweis `prerequisites-in-order` verschwindet mit
   `exotherm-endotherm`; Kapitel `exotherm` hat erst diese Seite.
+
+- Lehre aus der Lernerprüfung: `ordering` darf nur eine sinnvolle Reihenfolge haben (kein Schritt, der auch früher geht).
+  Nie „wird warm, also weniger Energie“ ohne Zwischenschritt: erst Umgebung benennen, Gemisch wird warm, gibt Wärme ab;
+  Temperatur ist nicht chemische Energie. Befunde: `.vibe/pruefung-muster.md`. Belege: `.vibe/belege.md`.
+- Kapitel `exotherm` gebaut (3 Seiten); ungeprüft durch Lernende/Fach außer der Musterseite (vor den Fixes).
 
 ### Für den PR
 

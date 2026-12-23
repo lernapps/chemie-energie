@@ -13,10 +13,10 @@ blocks:
         text:
           de: |
             Zeltabend. Der Handwärmer in deiner Jacke wird warm. Ins Notizheft „Wohin geht die Energie?“ kommt heute
-            eine Zeichnung. Du lernst, sie zu lesen und selbst zu planen.
+            eine Zeichnung. Du lernst, sie zu lesen und ihre Schritte zu planen.
           en: |
             Camping night. The hand warmer in your jacket gets warm. Today a drawing goes into your notebook “Where
-            does the energy go?”. You will learn to read it and to plan your own.
+            does the energy go?”. You will learn to read it and to plan its steps.
       - type: single-choice
         id: woher-warm
         text:
@@ -34,7 +34,7 @@ blocks:
             correct: false
             info:
               { de: "Dann würde sich deine Hand eher kälter anfühlen.", en: Then your hand would rather feel colder. }
-          - text: { de: "Die reagierenden Stoffe geben Energie ab.", en: The reacting substances give off energy. }
+          - text: { de: "Energie geht vom Gemisch zur Hand.", en: Energy goes from the mixture to your hand. }
             correct: true
             info:
               {
@@ -52,12 +52,12 @@ blocks:
         text:
           de: |
             Im Handwärmer reagiert Eisenpulver mit Sauerstoff und Wasser. Aktivkohle und etwas Kochsalz sind
-            beigemischt. Schau nur zu und mache den Versuch nicht nach. Das Bild zeigt ihn vereinfacht: In der Quelle
-            steckt das Gemisch in einem Beutel aus Serviette, nicht im Becherglas.
+            beigemischt. Dabei entsteht Rost (Eisenoxid). Schau nur zu und mache den Versuch nicht nach. Das Bild ist
+            vereinfacht: Im Originalversuch (Quelle unten) steckt das Gemisch in einem Beutel aus Serviette.
           en: |
             In the hand warmer, iron powder reacts with oxygen and water. Activated carbon and a little table salt are
-            mixed in. Only watch, do not copy the experiment. The picture is simplified: in the source, the mixture is
-            in a pouch made of a napkin, not in a beaker.
+            mixed in. Rust (iron oxide) forms. Only watch, do not copy the experiment. The picture is simplified: in
+            the original experiment (source below), the mixture is in a pouch made of a napkin.
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -69,7 +69,7 @@ blocks:
             bild:
               de: "Versuch im Becherglas mit Thermometer. Was man sieht, steht im Satz darunter."
               en: "Experiment in a beaker with a thermometer. The sentence below says what you see."
-            ebene: { de: Stoff, en: Substance }
+            ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
             schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
             zurueck: { de: Zurück, en: Back }
             weiter: { de: Nächster Schritt, en: Next step }
@@ -102,26 +102,34 @@ blocks:
       - type: definition
         term: { de: Energiediagramm, en: Energy diagram }
         explanation:
-          de: "Es zeigt als Stufen, wie viel Energie die Stoffe vor und nach der Reaktion haben. Weiter oben heißt: mehr Energie. Links stehen die **Ausgangsstoffe** (vorher), rechts die **Produkte** (nachher)."
-          en: "It shows as levels how much energy the substances have before and after the reaction. Higher up means more energy. On the left are the **reactants** (before), on the right the **products** (after)."
+          de: "Seine Stufen zeigen, wie viel Energie die Stoffe vor und nach der Reaktion haben. Weiter oben heißt: mehr Energie. Links stehen die **Ausgangsstoffe** (vorher), rechts die **Produkte** (nachher). Der Pfeil zeigt den Unterschied zwischen den Stufen. Die gestrichelte Linie hilft beim Vergleichen."
+          en: "Its levels show how much energy the substances have before and after the reaction. Higher up means more energy. On the left are the **reactants** (before), on the right the **products** (after). The arrow shows the difference between the levels. The dashed line helps you compare."
       - type: text
         text:
           de: |
-            Der Versuch wird warm. Also geben die Stoffe Energie an die Umgebung ab. Deshalb haben Eisenoxide und
-            andere Produkte danach weniger chemische Energie als Eisen, Sauerstoff und Wasser zusammen.
+            **Umgebung** ist alles, was nicht selbst reagiert: das Glas, das Thermometer, die Luft, deine Hand.
+
+            Zuerst wird das Gemisch selbst warm, weil bei der Reaktion chemische Energie zu Wärme wird. Dann geht
+            diese Wärme an die Umgebung. Am Ende, wieder bei Raumtemperatur, haben die Stoffe weniger Energie als
+            vorher. Die Temperatur sagt also nicht, wie viel chemische Energie in den Stoffen steckt.
+
+            Deshalb haben Rost und die anderen Produkte weniger chemische Energie als Eisen, Sauerstoff und Wasser
+            zusammen. Eine solche Reaktion heißt **exotherm**.
           en: |
-            The experiment gets warm. So the substances give energy to the surroundings. That is why the iron oxides
-            and other products have less chemical energy afterwards than iron, oxygen and water together.
-      - type: definition
-        term: { de: exotherm, en: exothermic }
-        explanation:
-          de: "Eine Reaktion, bei der die Stoffe Energie an die Umgebung abgeben."
-          en: "A reaction in which the substances give energy to the surroundings."
+            The **surroundings** are everything that does not react itself: the glass, the thermometer, the air, your
+            hand.
+
+            First the mixture itself gets warm, because the reaction turns chemical energy into heat. Then this heat
+            goes to the surroundings. In the end, back at room temperature, the substances have less energy than
+            before. So the temperature does not tell you how much chemical energy the substances hold.
+
+            That is why rust and the other products have less chemical energy than iron, oxygen and water together.
+            Such a reaction is called **exothermic**.
       - type: vue-component
         component: EnergieAnzeige
         props:
           art: stufen
-          ebene: { de: Stoff, en: Substance }
+          ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
           achse: { de: Energie, en: Energy }
           ausgang: { de: Ausgangsstoffe, en: Reactants }
           produkt: { de: Produkte, en: Products }
@@ -147,19 +155,14 @@ blocks:
       - type: text
         text:
           de: |
-            Und wenn ein Gemisch beim Reagieren kälter wird? Dann nehmen die Stoffe Energie aus der Umgebung auf. Ihre Produkte liegen höher.
+            Und wenn ein Gemisch beim Reagieren kälter wird? Dann nehmen die Stoffe Energie aus der Umgebung auf. Ihre Produkte liegen höher. Die Reaktion ist **endotherm**.
           en: |
-            What if a mixture gets colder while reacting? Then the substances take up energy from the surroundings. Its products are higher.
-      - type: definition
-        term: { de: endotherm, en: endothermic }
-        explanation:
-          de: "Eine Reaktion, bei der die Stoffe Energie aus der Umgebung aufnehmen."
-          en: "A reaction in which the substances take up energy from the surroundings."
+            What if a mixture gets colder while reacting? Then the substances take up energy from the surroundings. Its products are higher. The reaction is **endothermic**.
       - type: vue-component
         component: EnergieAnzeige
         props:
           art: stufen
-          ebene: { de: Stoff, en: Substance }
+          ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
           achse: { de: Energie, en: Energy }
           ausgang: { de: Ausgangsstoffe, en: Reactants }
           produkt: { de: Produkte, en: Products }
@@ -193,7 +196,11 @@ blocks:
             alt:
               de: "Energiediagramm ohne Wörter: Stufe 1 links liegt tief, Stufe 2 rechts liegt höher, ein Pfeil zeigt von der Höhe von Stufe 1 nach oben zu Stufe 2."
               en: "Energy diagram without words: level 1 on the left is low, level 2 on the right is higher, an arrow points from the height of level 1 up to level 2."
-            caption: { de: "Stoff: 1 ist vorher, 2 nachher.", en: "Substance level: 1 is before, 2 is after." }
+            caption:
+              {
+                de: "Die Achse zeigt Energie. 1 ist vorher, 2 nachher.",
+                en: "The axis shows energy. 1 is before, 2 is after.",
+              }
             source: { de: eigene Zeichnung, en: own drawing }
             licence: CC-BY-4.0
         options:
@@ -278,8 +285,8 @@ blocks:
               de: "Genau umgedreht. Frag bei jedem Gemisch: Geht die Energie an die Umgebung oder kommt sie von dort?"
               en: "Exactly the wrong way round. Ask for each mixture: does the energy go to the surroundings or come from there?"
         hint:
-          de: Wird das Gemisch wärmer, haben die Stoffe danach weniger Energie.
-          en: If the mixture gets warmer, the substances have less energy afterwards.
+          de: "Prüfe A und B einzeln. Wärmer: Energie geht an die Umgebung. Kälter: Energie kommt aus der Umgebung."
+          en: "Check A and B one by one. Warmer: energy goes to the surroundings. Colder: energy comes from them."
       - type: ordering
         id: zeichnen-schritte
         text:
@@ -288,10 +295,9 @@ blocks:
         items:
           - { de: "Vorher und nachher messen", en: "Measure before and after" }
           - { de: "Energie: raus oder rein?", en: "Energy: out or in?" }
-          - { de: "Achse und erste Stufe", en: "Axis and first level" }
-          - { de: "Zweite Stufe zeichnen", en: "Draw the second level" }
-          - { de: "Pfeil zeichnen", en: "Draw the arrow" }
+          - { de: "Produkte höher oder tiefer?", en: "Products higher or lower?" }
+          - { de: "Pfeil zwischen Stufen zeichnen", en: "Draw arrow between levels" }
         explanation:
-          de: Erst messen, dann deuten, dann zeichnen. Der Pfeil kommt zuletzt, weil er beide Stufen braucht.
-          en: First measure, then interpret, then draw. The arrow comes last because it needs both levels.
-        hint: { de: "Was brauchst du, bevor du zeichnen kannst?", en: What do you need before you can draw? }
+          de: Erst messen, dann die Richtung deuten, daraus folgt die Höhe. Der Pfeil braucht beide Stufen.
+          en: First measure, then read the direction, which gives the height. The arrow needs both levels.
+        hint: { de: "Welcher Schritt braucht das Ergebnis eines anderen?", en: Which step needs the result of another? }

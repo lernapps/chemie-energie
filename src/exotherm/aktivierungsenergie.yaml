@@ -1,0 +1,222 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Die Aktivierungsenergie, en: Activation energy }
+description:
+  de: Warum viele Reaktionen erst einen Anstoß brauchen, als Berg im Energiediagramm.
+  en: Why many reactions first need a push, shown as a hill in the energy diagram.
+competencies: [aktivierungsenergie]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ohne Anstoß passiert nichts, en: Without a push nothing happens }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Zeltabend. Die Streichhölzer liegen seit Wochen in der Schachtel, Luft ist genug da. Trotzdem brennt
+            keines. Ins Notizheft kommt die Frage: Warum brennt nichts von selbst?
+          en: |
+            Camping night. The matches have been in the box for weeks, and there is plenty of air. Yet none is
+            burning. The question for your notebook: why does nothing light by itself?
+      - type: single-choice
+        id: anstoss
+        text:
+          de: Ein brennendes Streichholz gibt Energie ab. Warum muss man es trotzdem erst reiben?
+          en: A burning match gives off energy. Why do you still have to strike it first?
+        options:
+          - text: { de: "Weil die Verbrennung endotherm ist.", en: Because burning is endothermic. }
+            correct: false
+            info:
+              de: Die Flamme wärmt die Umgebung, also wird insgesamt Energie abgegeben. Ein Anstoß ändert das nicht.
+              en: The flame warms the surroundings, so energy is given off overall. A push does not change that.
+          - text:
+              {
+                de: "Weil das Reiben alle Energie für die Flamme liefert.",
+                en: Because rubbing supplies all the energy of the flame.,
+              }
+            correct: false
+            info:
+              de: Die Flamme brennt weiter, wenn du längst nicht mehr reibst. Ihre Energie kommt aus den Stoffen.
+              en: The flame keeps burning long after you stop rubbing. Its energy comes from the substances.
+          - text:
+              {
+                de: "Weil die Reaktion zuerst Energie braucht, um zu starten.",
+                en: Because the reaction first needs energy to start.,
+              }
+            correct: true
+            info:
+              de: Erst der Anstoß, dann läuft die Reaktion und gibt mehr Energie ab, als der Anstoß gebracht hat.
+              en: First the push, then the reaction runs and gives off more energy than the push supplied.
+          - text:
+              { de: "Weil vorher keine Luft an das Streichholz kommt.", en: Because no air reaches the match before. }
+            correct: false
+            info:
+              de: In der Schachtel ist auch Luft. Daran liegt es nicht.
+              en: There is air in the box too. That is not the reason.
+        explanation:
+          de: Viele Reaktionen brauchen einen Anstoß, auch exotherme.
+          en: Many reactions need a push, exothermic ones too.
+  - type: section
+    id: beobachten
+    title: { de: Zwei Beobachtungen, en: Two observations }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Streichholz:** Beim Reiben entsteht an der Reibfläche eine sehr empfindliche Mischung. Sie reagiert
+            sofort und entzündet den Kopf.
+
+            **Methan:** Ein Gemisch aus Methan und Luft kann sehr lange unverändert bleiben, obwohl beim Verbrennen
+            Energie frei würde. Mache mit Gas keine Versuche.
+
+            Quellen: [Streichholz](https://de.wikipedia.org/wiki/Streichholz),
+            [Aktivierungsenergie](https://de.wikipedia.org/wiki/Aktivierungsenergie) (Wikipedia).
+          en: |
+            **Match:** striking it makes a very sensitive mixture on the striking surface. It reacts at once and
+            lights the head.
+
+            **Methane:** a mixture of methane and air can stay unchanged for a very long time, although burning it
+            would release energy. Do not experiment with gas.
+
+            Sources (in German): [match](https://de.wikipedia.org/wiki/Streichholz),
+            [activation energy](https://de.wikipedia.org/wiki/Aktivierungsenergie) (Wikipedia).
+  - type: section
+    id: erklaeren
+    title: { de: Der Berg im Diagramm, en: The hill in the diagram }
+    blocks:
+      - type: definition
+        term: { de: Aktivierungsenergie, en: Activation energy }
+        explanation:
+          de: "Die Energie, die die **Ausgangsstoffe** (vorher) zuerst bekommen müssen, damit die Reaktion zu den **Produkten** (nachher) starten kann."
+          en: "The energy the **reactants** (before) must first receive so that the reaction to the **products** (after) can start."
+      - type: text
+        text:
+          de: |
+            Stell dir eine Kugel vor einem Berg vor. Rechts liegt das Tal tiefer, aber von allein rollt sie nicht
+            hinüber. Erst musst du sie auf den Gipfel schieben. Danach rollt sie selbst.
+
+            So ist es bei einer **exothermen** Reaktion (sie gibt Energie an die Umgebung ab): Der Anstoß hebt die
+            Stoffe auf den Berg. Läuft die Reaktion, liefert sie oft selbst die Energie für die nächsten Teile.
+          en: |
+            Picture a ball in front of a hill. The valley on the right is lower, but the ball does not roll over by
+            itself. First you push it to the top. Then it rolls on its own.
+
+            An **exothermic** reaction (it gives energy to the surroundings) is like that: the push lifts the
+            substances up the hill. Once running, it often supplies the energy for the next portions itself.
+      - type: vue-component
+        component: EnergieAnzeige
+        props:
+          art: berg
+          ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+          achse: { de: Energie, en: Energy }
+          ausgang: { de: Ausgangsstoffe, en: Reactants }
+          produkt: { de: Produkte, en: Products }
+          aktivierung: { de: Aktivierungsenergie, en: Activation energy }
+          lage: tiefer
+          zurueck: { de: Zurück, en: Back }
+          weiter: { de: Nächster Schritt, en: Next step }
+          schritte:
+            - satz: { de: "Die Kugel liegt bei den Ausgangsstoffen.", en: "The ball rests at the reactants." }
+              zeigt: [ausgang, kugel-start]
+            - satz: { de: "Zwischen Start und Ziel liegt ein Berg.", en: "A hill lies between start and finish." }
+              zeigt: [berg]
+            - satz:
+                de: "Der Anstoß hebt die Kugel hinauf. Diese Höhe ab dem Start ist die Aktivierungsenergie."
+                en: "The push lifts the ball up. This height from the start is the activation energy."
+              zeigt: [aktivierung, kugel-oben]
+            - satz:
+                de: "Die Kugel rollt tiefer als der Start. Insgesamt wird Energie frei."
+                en: "The ball rolls down below the start. Overall, energy is released."
+              zeigt: [produkt, pfeil, kugel-ziel]
+        nojs:
+          de: "Diagramm (Stoffe): Von der Stufe der Ausgangsstoffe geht es über einen Berg zur tieferen Stufe der Produkte. Die Höhe vom Start bis zum Gipfel ist die Aktivierungsenergie."
+          en: "Diagram (substance level): from the level of the reactants over a hill down to the lower level of the products. The height from the start to the top is the activation energy."
+  - type: section
+    id: uebung
+    title: { de: Üben, en: Practise }
+    blocks:
+      - type: matching
+        id: berg-markieren
+        text: { de: Was bedeuten die Buchstaben?, en: What do the letters stand for? }
+        material:
+          - type: labelled-figure
+            image: images/berg-leer.svg
+            legend: false
+            alt:
+              de: "Energiediagramm mit Berg. A an der Stufe links, B am Pfeil von dieser Höhe zum Gipfel, C an der tiefen Stufe rechts, D am Pfeil von der Höhe links hinunter nach rechts."
+              en: "Energy diagram with a hill. A at the level on the left, B at the arrow from that height to the top, C at the low level on the right, D at the arrow from the left height down on the right."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC-BY-4.0
+            labels:
+              - { marker: A, x: 22, y: 58, text: { de: Ausgangsstoffe, en: Reactants } }
+              - { marker: B, x: 50, y: 37, text: { de: Aktivierungsenergie, en: activation energy } }
+              - { marker: C, x: 79, y: 81, text: { de: Produkte, en: Products } }
+              - { marker: D, x: 84, y: 62, text: { de: insgesamt frei, en: released overall } }
+        pairsFrom: material
+        hint:
+          {
+            de: "Wo beginnt jeder Pfeil, und wohin zeigt er?",
+            en: "Where does each arrow start, and where does it point?",
+          }
+        explanation:
+          de: Die Aktivierungsenergie führt hinauf, die insgesamt freie Energie ist der Unterschied der beiden Stufen.
+          en: The activation energy leads up, the energy released overall is the difference between the two levels.
+      - type: number
+        id: ea-ablesen
+        text:
+          de: Wie groß ist die Aktivierungsenergie in diesem Diagramm (in Teilen)?
+          en: How large is the activation energy in this diagram (in parts)?
+        material:
+          - type: figure
+            image: images/berg-skala.svg
+            alt:
+              de: "Energiediagramm mit Skala von 0 bis 7. Die linke Stufe liegt bei 4, der Gipfel bei 7, die rechte Stufe bei 1."
+              en: "Energy diagram with a scale from 0 to 7. The left level is at 4, the top at 7, the right level at 1."
+            caption: { de: "Energie in Teilen (Beispielzahlen).", en: "Energy in parts (example numbers)." }
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC-BY-4.0
+        answer: 3
+        tolerance: 0
+        unit: { de: Teile, en: parts }
+        mistakes:
+          - answer: 7
+            message:
+              de: "Du hast ab null gemessen. Wo startet die Kugel?"
+              en: "You measured from zero. Where does the ball start?"
+          - answer: 6
+            message:
+              de: "Du hast ab den Produkten gemessen. Wo startet die Kugel?"
+              en: "You measured from the products. Where does the ball start?"
+        hint: { de: "Vergleiche den Start mit dem Gipfel.", en: Compare the start with the top. }
+        explanation:
+          de: "Gipfel minus Start: 7 − 4 = 3 Teile."
+          en: "Top minus start: 7 − 4 = 3 parts."
+      - type: ordering
+        id: ablauf
+        text: { de: Ein Streichholz wird angezündet. Ordne., en: A match is lit. Put in order. }
+        items:
+          - { de: "Du reibst den Kopf", en: "You strike the head" }
+          - { de: "Stoffe oben am Berg", en: "Substances atop the hill" }
+          - { de: "Es geht bergab", en: "It goes downhill" }
+          - { de: "Produkte liegen unten", en: "Products lie below" }
+        hint: { de: "Folge der Kugel.", en: Follow the ball. }
+        explanation:
+          de: Anstoß, Gipfel, bergab, Produkte. Unten ist weniger Energie als am Start.
+          en: Push, top, downhill, products. At the bottom there is less energy than at the start.
+  - type: section
+    id: rueckblick
+    title: { de: Rückblick, en: Looking back }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ins Notizheft kommt:
+
+            - **Exotherm:** Energie geht an die Umgebung, die Produkte liegen tiefer.
+            - **Endotherm:** Energie kommt aus der Umgebung, die Produkte liegen höher.
+            - **Aktivierungsenergie:** der Berg vom Start bis zum Gipfel. Auch exotherme Reaktionen haben ihn oft.
+          en: |
+            For your notebook:
+
+            - **Exothermic:** energy goes to the surroundings, the products are lower.
+            - **Endothermic:** energy comes from the surroundings, the products are higher.
+            - **Activation energy:** the hill from the start to the top. Exothermic reactions often have it too.
