@@ -43,9 +43,11 @@ Bei Reaktionen und Geräten wechselt Energie ihre Form.
 
 ### Eine Kerze brennt
 
-Auf deinem Ausflug brennt am Abend im Zelt eine Laterne mit einer Kerze. Du siehst Licht und spürst Wärme. Die Kerze wird dabei kürzer: Wachs und Sauerstoff reagieren zu neuen Stoffen. In dein Notizheft „Wohin geht die Energie?“ kommt eine Kette: vorher und nachher.
+Auf einem Ausflug brennt abends vor dem Zelt eine Kerze in einer Laterne. Du siehst Licht und spürst Wärme. Die Kerze wird dabei kürzer. Wachs und Sauerstoff reagieren zu neuen Stoffen.
 
-Danach kannst du sagen, welche Energieform bei einer Reaktion in welche übergeht.
+Ins Notizheft „Wohin geht die Energie?“ kommt: Welche Energieform ist vorher da, welche nachher?
+
+Danach kannst du sagen, wie sich die Energieform bei einer Reaktion ändert.
 
 Interaktiv: Kette mit ausgedachten Zahlen: vorher 10 Teile chemische Energie (Wachs und Sauerstoff zusammen), nachher 3 Teile chemisch (Produkte), 6 Teile thermisch, 1 Teil Strahlung.
 

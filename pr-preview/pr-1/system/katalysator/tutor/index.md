@@ -41,11 +41,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein kleinerer Berg, dieselben Stufen.
 
-### Schneller ohne Hitze
+### Geht es schneller?
 
-Dein Ausflug ist vorbei, ihr fahrt im Auto nach Hause. Das Auto hat einen Abgaskatalysator, ein Bauteil, in dem
-Reaktionen Abgase reinigen. In dein Notizheft „Wohin geht die Energie?“ kommt eine Frage: Höhere Temperatur macht
-Reaktionen schneller, aber geht es auch ohne stärkeres Erhitzen?
+Nach einem Ausflug fahrt ihr im Auto nach Hause. Das Auto hat einen Abgaskatalysator.
+In diesem Bauteil reinigen Reaktionen die Abgase.
+
+Viele Reaktionen brauchen Energie zum Start. Im Diagramm ist das der Energieberg.
+
+Ins Notizheft „Wohin geht die Energie?“ kommt: Geht eine Reaktion auch ohne mehr Hitze schneller?
 
 Danach kannst du erklären, warum ein Katalysator eine Reaktion schneller macht.
 

@@ -43,14 +43,17 @@ Why some salts dissolve warm and others cold.
 
 ### Cold or warm?
 
-On your trip you find two packs at the sports field: a cold pack, which gets cold by itself, and a heat pack,
-which gets warm. For your notebook “Where does the energy go?” you want to know why. Our model: the salt ammonium
-chloride dissolves in the cold pack, the salt calcium chloride (anhydrous) in the heat pack. Bought cold packs
-often contain other substances such as ammonium nitrate or urea. Dissolving is a **process**, not a reaction.
+On a trip you find two packs: one gets cold by itself, the other warm.
+Into the notebook “Where does the energy go?” goes: why?
 
 - Exercise `vorhersage-salz` (below)
 
 ### What the experiment showed
+
+The cold one is called a cold pack, the warm one a heat pack. Our model for them is two salts.
+In the cold pack, ammonium chloride dissolves. In the heat pack, calcium chloride (anhydrous) dissolves.
+Bought cold packs often contain other substances, such as ammonium nitrate or urea.
+Dissolving is a **process**, not a reaction.
 
 In the experiment before (example values) the temperature dropped from 20 °C to 15 °C with ammonium
 chloride. With calcium chloride it rose from 20 °C to 33 °C.

@@ -43,7 +43,9 @@ Vier Energieformen an dem erkennen, was man merkt und misst.
 
 ### Erst messen
 
-Stell dir vor, du machst einen Ausflug und schläfst im Zelt, gleich neben einem Sportplatz. Abends wird es kühl, und du wärmst deine Finger an einem Handwärmer, einem kleinen Beutel, der warm wird. Woher kommt die Wärme? Solche Fragen sammelst du in einem Notizheft: „Wohin geht die Energie?“ Dein erster Eintrag ist eine Messung am Handwärmer. Schau nur zu und mache den Versuch nicht nach. Das Bild ist vereinfacht.
+Stell dir vor, du zeltest auf einem Ausflug neben einem Sportplatz. Am kühlen Abend wärmst du deine Finger an einem Handwärmer. Das ist ein kleiner Beutel, der warm wird. Woher kommt seine Wärme? Solche Fragen sammelst du in deinem Notizheft „Wohin geht die Energie?“.
+
+Dein erster Eintrag ist eine Messung am Handwärmer. Schau nur zu und mache den Versuch nicht nach. Das Bild ist vereinfacht.
 
 Interaktiv: Versuch (Stoffe), nur zum Ansehen: Das Gemisch aus einem Handwärmer (Eisenpulver, Aktivkohle, Kochsalz, Wasser) startet bei 20 °C. Innerhalb von fünf Minuten steigt die Temperatur auf etwa 40 °C. Eisenpulver ist entzündbar, Schutzbrille tragen.
 

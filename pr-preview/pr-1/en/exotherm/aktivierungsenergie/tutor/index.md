@@ -41,11 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Why many reactions first need a push, shown as a hill in the energy diagram.
 
-### Without a push nothing happens
+### Why is nothing burning?
 
-On your trip you sit in front of the tent in the evening. Your matches have been in the box for weeks, there is
-plenty of air, yet none is burning. A question goes into your notebook “Where does the energy go?”: why does
-nothing light by itself?
+On a trip your matches are in their box. There is plenty of air. Yet none of them is burning.
+Into the notebook “Where does the energy go?” goes: why does nothing light by itself?
 
 - Exercise `anstoss` (below)
 

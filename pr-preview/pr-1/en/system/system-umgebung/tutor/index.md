@@ -43,8 +43,10 @@ Set the boundary and show where the energy flows.
 
 ### What belongs to it?
 
-On your trip you stop at a sports field. An experiment goes into your notebook “Where does the energy go?”: two
-salts dissolve in water. First you watch, then you set what exactly you are looking at.
+On a trip you watch two salts dissolve in water.
+Into the notebook “Where does the energy go?” goes: why does the water get colder or warmer?
+
+To find out, you set what exactly you are looking at. This part is called the system.
 
 - Exercise `vorhersage` (below)
 

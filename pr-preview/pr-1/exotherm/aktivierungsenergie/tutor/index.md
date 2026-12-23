@@ -41,11 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Warum viele Reaktionen erst einen Anstoß brauchen, als Berg im Energiediagramm.
 
-### Ohne Anstoß passiert nichts
+### Warum brennt nichts?
 
-Auf deinem Ausflug sitzt du abends vor dem Zelt. Deine Streichhölzer liegen seit Wochen in der Schachtel, Luft
-ist genug da, trotzdem brennt keines. In dein Notizheft „Wohin geht die Energie?“ kommt die Frage: Warum brennt
-nichts von selbst?
+Auf einem Ausflug liegen deine Streichhölzer in der Schachtel. Luft ist genug da. Trotzdem brennt keines.
+Ins Notizheft „Wohin geht die Energie?“ kommt: Warum brennt nichts von selbst?
 
 - Aufgabe `anstoss` (unten)
 
@@ -68,7 +67,7 @@ Quellen: [Streichholz](https://de.wikipedia.org/wiki/Streichholz),
 
 - **Aktivierungsenergie**: Die Energie, die die **Ausgangsstoffe** (vorher) zuerst bekommen müssen, damit die Reaktion zu den **Produkten** (nachher) starten kann.
 
-Stell dir eine Kugel vor einem Berg vor. Rechts liegt das Tal tiefer, aber von allein rollt sie nicht
+Denk an eine Kugel vor einem Berg. Rechts liegt das Tal tiefer, aber von allein rollt sie nicht
 hinüber. Erst musst du sie auf den Gipfel schieben. Danach rollt sie selbst.
 
 Die Kugel ist nur ein Bild für die Energie der Stoffe. Im Glas rollt nichts.

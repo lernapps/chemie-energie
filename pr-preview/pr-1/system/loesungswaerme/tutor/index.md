@@ -43,15 +43,17 @@ Warum sich Salze warm oder kalt lösen.
 
 ### Kalt oder warm?
 
-Auf deinem Ausflug findest du am Sportplatz zwei Beutel: ein Kältepack, der von selbst kalt wird, und einen
-Wärmebeutel, der warm wird. Für dein Notizheft „Wohin geht die Energie?“ willst du wissen, warum. Unser Modell:
-Im Kältepack löst sich das Salz Ammoniumchlorid, im Wärmebeutel das Salz Calciumchlorid (wasserfrei). Gekaufte
-Kältepacks enthalten oft andere Stoffe wie Ammoniumnitrat oder Harnstoff. Das Lösen ist ein **Vorgang**, keine
-Reaktion.
+Auf einem Ausflug findest du zwei Beutel: Einer wird von selbst kalt, der andere warm.
+Ins Notizheft „Wohin geht die Energie?“ kommt: Warum?
 
 - Aufgabe `vorhersage-salz` (unten)
 
 ### Was der Versuch zeigte
+
+Der kalte Beutel heißt Kältepack, der warme Wärmebeutel. Unser Modell dafür sind zwei Salze.
+Im Kältepack löst sich Ammoniumchlorid. Im Wärmebeutel löst sich Calciumchlorid (wasserfrei).
+Gekaufte Kältepacks enthalten oft andere Stoffe, etwa Ammoniumnitrat oder Harnstoff.
+Das Lösen ist ein **Vorgang**, keine Reaktion.
 
 Im Versuch von vorhin (Beispielwerte) sank die Temperatur mit Ammoniumchlorid von 20 °C auf 15 °C. Mit
 Calciumchlorid stieg sie von 20 °C auf 33 °C.

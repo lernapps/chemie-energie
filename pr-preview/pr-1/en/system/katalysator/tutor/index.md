@@ -41,11 +41,14 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 A smaller hill, the same levels.
 
-### Faster without heat
+### Can it go faster?
 
-Your trip is over and you are driving home by car. The car has a catalytic converter, a part in which reactions
-clean the exhaust gases. A question goes into your notebook “Where does the energy go?”: a higher temperature
-speeds reactions up, but can it also be done without heating more?
+After a trip you are driving home by car. The car has a catalytic converter.
+In this part, reactions clean the exhaust gases.
+
+Many reactions need energy to start. In the diagram this is the energy hill.
+
+Into the notebook “Where does the energy go?” goes: can a reaction speed up without more heat?
 
 Afterwards you can explain why a catalyst makes a reaction faster.
 

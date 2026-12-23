@@ -43,9 +43,11 @@ Exotherme und endotherme Reaktionen als zwei Stufen zeichnen und lesen.
 
 ### Ein Bild für die Energie
 
-Auf deinem Ausflug sitzt du abends vor dem Zelt. In deiner Jacke wird ein Handwärmer warm, ein kleiner Beutel
-zum Fingerwärmen. In dein Notizheft „Wohin geht die Energie?“ kommt heute eine besondere Zeichnung: ein
-Energiediagramm. Du lernst, es zu lesen und seine Schritte zu planen.
+Auf einem Ausflug wärmt ein Handwärmer in deiner Jacke deine Finger.
+Ins Notizheft „Wohin geht die Energie?“ kommt dazu ein Energiediagramm.
+Diese Zeichnung zeigt, ob Stoffe Energie abgeben oder aufnehmen.
+
+Danach kannst du ein Energiediagramm lesen und seine Schritte planen.
 
 - Aufgabe `woher-warm` (unten)
 
@@ -95,8 +97,8 @@ Interaktiv: Diagramm (Stoff): Links die tiefe Stufe der Ausgangsstoffe, rechts d
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Stoffe erzeugen neue Energie. – Energie entsteht nicht neu. Sie wird nur weitergegeben oder umgewandelt.
   - ✗ Die Hand gibt Energie an den Handwärmer ab. – Dann würde sich deine Hand eher kälter anfühlen.
-  - ✓ Energie geht vom Gemisch zur Hand. – Die Energie geht von den Stoffen an deine Hand.
-- Lösung: Energie geht vom Gemisch zur Hand.
+  - ✓ Energie geht von den Stoffen zur Hand. – Die Energie geht von den Stoffen an deine Hand.
+- Lösung: Energie geht von den Stoffen zur Hand.
 - Erklärung: Wird die Umgebung wärmer, haben die reagierenden Stoffe Energie an sie abgegeben.
 - Link: [../?via=tutor#woher-warm](../?via=tutor#woher-warm)
 

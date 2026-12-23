@@ -43,9 +43,11 @@ Draw and read exothermic and endothermic reactions as two levels.
 
 ### A picture for energy
 
-On your trip you sit in front of the tent in the evening. A hand warmer, a small pouch for warming your fingers,
-gets warm in your jacket. Today a special drawing goes into your notebook “Where does the energy go?”: an energy
-diagram. You will learn to read it and to plan its steps.
+On a trip, a hand warmer in your jacket warms your fingers.
+Into the notebook “Where does the energy go?” goes an energy diagram of it.
+This drawing shows whether substances give off or take up energy.
+
+Afterwards you can read an energy diagram and plan its steps.
 
 - Exercise `woher-warm` (below)
 
@@ -96,8 +98,8 @@ Interactive: Diagram (substance level): on the left the low level of the reactan
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The substances create new energy. – Energy is not created. It is only passed on or converted.
   - ✗ Your hand gives energy to the hand warmer. – Then your hand would rather feel colder.
-  - ✓ Energy goes from the mixture to your hand. – The energy goes from the substances to your hand.
-- Solution: Energy goes from the mixture to your hand.
+  - ✓ Energy goes from the substances to your hand. – The energy goes from the substances to your hand.
+- Solution: Energy goes from the substances to your hand.
 - Explanation: If the surroundings get warmer, the reacting substances have given energy to them.
 - Link: [../?via=tutor#woher-warm](../?via=tutor#woher-warm)
 

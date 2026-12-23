@@ -43,8 +43,10 @@ Die Grenze festlegen und zeigen, wohin die Energie fließt.
 
 ### Was gehört dazu?
 
-Auf deinem Ausflug machst du am Sportplatz Halt. In dein Notizheft „Wohin geht die Energie?“ kommt ein Versuch:
-Zwei Salze lösen sich in Wasser. Erst schaust du zu, dann legst du fest, was genau du beobachtest.
+Auf einem Ausflug schaust du zu, wie sich zwei Salze in Wasser lösen.
+Ins Notizheft „Wohin geht die Energie?“ kommt: Warum wird Wasser dabei kälter oder wärmer?
+
+Dafür legst du fest, was genau du beobachtest. Diesen Teil nennt man System.
 
 - Aufgabe `vorhersage` (unten)
 
