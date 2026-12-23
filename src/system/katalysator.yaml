@@ -254,48 +254,56 @@ blocks:
       - type: single-choice
         id: warum-schneller
         text:
-          de: Warum läuft die Reaktion mit Katalysator bei gleicher Temperatur schneller?
-          en: Why does the reaction run faster with a catalyst at the same temperature?
+          de: "Neuer Fall mit ausgedachten Werten: Die Aktivierungsenergie einer Reaktion ist 8 Teile, mit dem Katalysator X 5 Teile. Ein Zusammenstoß bringt 6 Teile Energie mit. Was gilt?"
+          en: "New case with made-up values: a reaction has an activation energy of 8 parts, with the catalyst X 5 parts. One collision brings 6 parts of energy. What is true?"
         options:
           - text:
               {
-                de: "Er macht die Teilchen schneller, wie beim Erhitzen.",
-                en: "It makes the particles faster, as heating does.",
+                de: "Mit X klappt es, weil X die fehlenden 2 Teile dazugibt.",
+                en: "With X it works, because X adds the missing 2 parts.",
               }
             correct: false
             info:
               {
-                de: "Die Temperatur ist gleich. Was ändert sich im Diagramm?",
-                en: "The temperature is the same. What changes in the diagram?",
+                de: "Ein Katalysator liefert keine Energie. Vergleiche die 6 Teile mit jedem der beiden Berge.",
+                en: "A catalyst supplies no energy. Compare the 6 parts with each of the two hills.",
               }
           - text:
               {
-                de: "Er liefert den Teilchen die Energie, um über den Berg zu kommen.",
-                en: "It supplies the particles with the energy to get over the hill.",
+                de: "Er führt mit und ohne X zum Ziel, mit X nur schneller.",
+                en: "It gets there with and without X, only faster with X.",
               }
             correct: false
             info:
               {
-                de: "Dann wäre er danach verbraucht. Was sagt die Definition?",
-                en: "Then it would be used up. What does the definition say?",
+                de: "Nicht jeder Zusammenstoß kommt über den Berg. Vergleiche die 6 Teile zuerst mit 8, dann mit 5.",
+                en: "Not every collision gets over the hill. Compare the 6 parts first with 8, then with 5.",
               }
           - text:
               {
-                de: "Er senkt die Stufe der Produkte, deshalb geht es steiler bergab.",
-                en: "It lowers the level of the products, so the way down is steeper.",
+                de: "Er führt in beiden Fällen nicht zum Ziel, weil X nur die Produkte tiefer legt.",
+                en: "It does not get there in either case, because X only lowers the products.",
               }
             correct: false
-            info: { de: "Vergleiche die Stufen der beiden Kurven.", en: "Compare the levels of the two curves." }
+            info:
+              {
+                de: "Ein Katalysator ändert die Stufe der Produkte nicht. Prüfe, welche Zahl sich mit X ändert.",
+                en: "A catalyst does not change the level of the products. Check which number changes with X.",
+              }
           - text:
               {
-                de: "Mehr Teilchen haben genug Energie für den niedrigeren Berg.",
-                en: "More particles have enough energy for the lower hill.",
+                de: "Nur mit X reicht seine Energie, um über den Berg zu kommen.",
+                en: "Only with X is its energy enough to get over the hill.",
               }
             correct: true
-            info: { de: "Mehr Zusammenstöße führen zum Ziel.", en: "More collisions get there." }
+            info:
+              {
+                de: "Du hast die Energie mit beiden Bergen verglichen.",
+                en: "You compared the energy with both hills.",
+              }
         explanation:
-          de: Der Berg ist niedriger, also reicht die Energie bei mehr Zusammenstößen.
-          en: The hill is lower, so the energy is enough in more collisions.
+          de: Ein Zusammenstoß führt nur zum Ziel, wenn seine Energie für den Berg reicht. Der Katalysator ändert den Berg, nicht die Teilchen.
+          en: A collision only gets there if its energy is enough for the hill. The catalyst changes the hill, not the particles.
       - type: number
         id: ea-mit-kat
         text:
