@@ -1,0 +1,271 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Energie wird umgewandelt", "en": "Energy is converted" },
+  "description":
+    {
+      "de": "Bei Reaktionen und Geräten wechselt Energie ihre Form.",
+      "en": "In reactions and devices, energy changes its form.",
+    },
+  "competencies": ["energieumwandlung-bei-reaktionen"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "beobachten",
+        "title": { "de": "Eine Kerze brennt", "en": "A candle burns" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Am Abend brennt im Zelt eine Laterne mit einer Kerze. Du siehst Licht und spürst Wärme. Die Kerze wird dabei kürzer. Wachs und Sauerstoff reagieren zu neuen Stoffen. Ins Heft kommt eine Kette: vorher und nachher.",
+                  "en": "In the evening a lantern with a candle burns in the tent. You see light and feel warmth. The candle gets shorter. Wax and oxygen react to form new substances. Into the notebook goes a chain: before and after.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "EnergieAnzeige",
+              "props":
+                {
+                  "art": "kette",
+                  "ebene": { "de": "Ebene: Stoffe", "en": "Level: substances" },
+                  "vorher": [{ "form": "chemisch", "name": { "de": "chemisch", "en": "chemical" }, "wert": 10 }],
+                  "nachher":
+                    [
+                      { "form": "chemisch", "name": { "de": "chemisch", "en": "chemical" }, "wert": 3 },
+                      { "form": "thermisch", "name": { "de": "thermisch", "en": "thermal" }, "wert": 6 },
+                      { "form": "strahlung", "name": { "de": "Strahlung", "en": "radiation" }, "wert": 1 },
+                    ],
+                  "summe": { "de": "Summe", "en": "Total" },
+                  "einheit": { "de": "Teile", "en": "parts" },
+                  "zurueck": { "de": "Zurück", "en": "Back" },
+                  "weiter": { "de": "Nächster Schritt", "en": "Next step" },
+                  "schritte":
+                    [
+                      {
+                        "satz":
+                          {
+                            "de": "Vorher: Wachs und Sauerstoff zusammen haben chemische Energie. Die Zahlen sind ausgedacht.",
+                            "en": "Before: wax and oxygen together have chemical energy. The numbers are made up.",
+                          },
+                        "zeigt": ["ausgang"],
+                      },
+                      { "satz": { "de": "Sie reagieren.", "en": "They react." }, "zeigt": ["pfeil"] },
+                      {
+                        "satz":
+                          {
+                            "de": "Nachher: Die Produkte haben noch etwas chemische Energie. Der Rest ist jetzt thermische Energie und Strahlung.",
+                            "en": "After: the products still have some chemical energy. The rest is now thermal energy and radiation.",
+                          },
+                        "zeigt": ["produkt"],
+                      },
+                    ],
+                },
+              "nojs":
+                {
+                  "de": "Kette mit ausgedachten Zahlen: vorher 10 Teile chemische Energie (Wachs und Sauerstoff zusammen), nachher 3 Teile chemisch (Produkte), 6 Teile thermisch, 1 Teil Strahlung.",
+                  "en": "Chain with made-up numbers: before, 10 parts chemical energy (wax and oxygen together), after, 3 parts chemical (products), 6 parts thermal, 1 part radiation.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaeren",
+        "title": { "de": "Von einer Form in die andere", "en": "From one form into another" },
+        "blocks":
+          [
+            {
+              "type": "definition",
+              "term": { "de": "Energieumwandlung", "en": "energy conversion" },
+              "explanation":
+                {
+                  "de": "Energie wechselt von einer Form in eine andere. Sie wird dabei nicht verbraucht.",
+                  "en": "Energy changes from one form into another. It is not used up.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Das passiert nicht nur bei Flammen:\n\n- Batterie in Gebrauch: chemisch → elektrisch\n- Solarzelle: Strahlung → elektrisch\n- Wasserkocher: elektrisch → thermisch\n- Pflanze bei der Fotosynthese: Strahlung → chemisch\n\nQuellen (Wikipedia): [Kerze](https://de.wikipedia.org/wiki/Kerze), [Verbrennung](https://de.wikipedia.org/wiki/Verbrennung_(Chemie)), [Batterie](https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)), [Solarzelle](https://de.wikipedia.org/wiki/Solarzelle), [Wasserkocher](https://de.wikipedia.org/wiki/Wasserkocher), [Photosynthese](https://de.wikipedia.org/wiki/Photosynthese).",
+                  "en": "This does not only happen with flames:\n\n- Battery in use: chemical → electrical\n- Solar cell: radiation → electrical\n- Kettle: electrical → thermal\n- Plant doing photosynthesis: radiation → chemical\n\nRead more (Wikipedia): [candle](https://en.wikipedia.org/wiki/Candle), [combustion](https://en.wikipedia.org/wiki/Combustion), [battery](https://en.wikipedia.org/wiki/Electric_battery), [solar cell](https://en.wikipedia.org/wiki/Solar_cell), [kettle](https://en.wikipedia.org/wiki/Kettle), [photosynthesis](https://en.wikipedia.org/wiki/Photosynthesis).",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Üben", "en": "Practise" },
+        "blocks":
+          [
+            {
+              "type": "matching",
+              "id": "umwandlung-zuordnen",
+              "text": { "de": "Welche Umwandlung passt?", "en": "Which conversion fits?" },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Batterie betreibt einen Motor", "en": "a battery drives a motor" },
+                    "right": { "de": "chemisch → elektrisch", "en": "chemical → electrical" },
+                  },
+                  {
+                    "left": { "de": "Solarzelle auf dem Dach", "en": "solar cell on the roof" },
+                    "right": { "de": "Strahlung → elektrisch", "en": "radiation → electrical" },
+                  },
+                  {
+                    "left": { "de": "Wasserkocher", "en": "kettle" },
+                    "right": { "de": "elektrisch → thermisch", "en": "electrical → thermal" },
+                  },
+                  {
+                    "left": { "de": "Blatt in der Sonne", "en": "leaf in the sun" },
+                    "right": { "de": "Strahlung → chemisch", "en": "radiation → chemical" },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Links steht die Form vorher, rechts die Form nachher.",
+                  "en": "The form before comes first, the form after comes last.",
+                },
+              "hint": { "de": "Frag: Was geht hinein, was kommt heraus?", "en": "Ask: what goes in, what comes out?" },
+            },
+            {
+              "type": "ordering",
+              "id": "gartenlampe",
+              "text":
+                {
+                  "de": "Eine Gartenlampe lädt am Tag mit einer Solarzelle einen Akku. Abends leuchtet sie. Ordne die Energieformen.",
+                  "en": "A garden lamp charges a battery with a solar cell by day. In the evening it shines. Put the forms of energy in order.",
+                },
+              "items":
+                [
+                  { "de": "Sonnenlicht", "en": "sunlight" },
+                  { "de": "Strom zum Akku", "en": "current to battery" },
+                  { "de": "Energie im Akku", "en": "energy in battery" },
+                  { "de": "Lampenlicht", "en": "lamp light" },
+                ],
+              "explanation":
+                {
+                  "de": "Sonnenlicht wird zu elektrischer Energie, im Akku zu chemischer Energie, abends wieder zu Licht.",
+                  "en": "Sunlight becomes electrical energy, chemical energy in the battery, and light again in the evening.",
+                },
+              "hint":
+                {
+                  "de": "Beginne bei dem, was am Tag auf die Lampe trifft.",
+                  "en": "Start with what hits the lamp by day.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "kerze-kuerzer",
+              "text":
+                {
+                  "de": "Die Kerze ist abgebrannt. Was ist mit der chemischen Energie von Wachs und Sauerstoff passiert?",
+                  "en": "The candle has burnt down. What happened to the chemical energy of wax and oxygen?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Sie ist verbraucht und weg.", "en": "It is used up and gone." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Energie verschwindet nicht. Such sie in einer anderen Form.",
+                        "en": "Energy does not vanish. Look for it in another form.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Sie ist jetzt ganz zu Licht geworden.", "en": "All of it has become light." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Du hast auch Wärme gespürt, und die Produkte behalten einen Teil.",
+                        "en": "You felt warmth too, and the products keep a part.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Sie ist umgewandelt oder steckt noch in den Produkten.",
+                        "en": "It was converted or is still in the products.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Alle Teile der Kette zählen.", "en": "All parts of the chain count." },
+                  },
+                  {
+                    "text":
+                      { "de": "Die Flamme hat zusätzliche Energie erzeugt.", "en": "The flame created extra energy." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die Flamme erzeugt keine Energie. Sie kommt aus den reagierenden Stoffen.",
+                        "en": "The flame creates no energy. It comes from the reacting substances.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Ein Teil steckt in den Produkten, der Rest ist als Wärme und Strahlung in die Umgebung gegangen.",
+                  "en": "Part of it is in the products, the rest went to the surroundings as heat and radiation.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "handwaermer-kette",
+              "text": { "de": "Was stimmt für den Handwärmer?", "en": "What is true for the hand warmer?" },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Chemische Energie wird zu thermischer Energie.",
+                        "en": "Chemical energy becomes thermal energy.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Deshalb steigt die Temperatur.", "en": "That is why the temperature rises." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Thermische Energie wird zu chemischer Energie.",
+                        "en": "Thermal energy becomes chemical energy.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Dann würde das Gemisch eher kälter. Was zeigt das Thermometer?",
+                        "en": "Then the mixture would rather get colder. What does the thermometer show?",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Produkte haben noch chemische Energie.",
+                        "en": "The products still have chemical energy.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Nicht alles wird zu Wärme.", "en": "Not all of it becomes heat." },
+                  },
+                  {
+                    "text": { "de": "Beim Wärmen wird Energie verbraucht.", "en": "Warming uses energy up." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Sie geht an deine Hand und ist dort noch da.",
+                        "en": "It goes to your hand and is still there.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Chemische Energie von Eisen, Sauerstoff und Wasser wird teilweise zu thermischer Energie.",
+                  "en": "Chemical energy of iron, oxygen and water partly becomes thermal energy.",
+                },
+              "hint": { "de": "Vergleiche mit der Kette der Kerze.", "en": "Compare with the candle's chain." },
+            },
+          ],
+      },
+    ],
+}

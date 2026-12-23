@@ -1,3 +1,3 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Energie wandelt sich um, en: Energy changes form }
-pages: [energieformen]
+pages: [energieformen, das-brauchst-du, umwandlung, erhaltung]

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 7 }
+failedChecks: { checks-pass: 8 }
 ---
 
 # Plan: chemie-energie, first version
@@ -80,6 +80,8 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
   Nie „wird warm, also weniger Energie“ ohne Zwischenschritt: erst Umgebung benennen, Gemisch wird warm, gibt Wärme ab;
   Temperatur ist nicht chemische Energie. Befunde: `.vibe/pruefung-muster.md`. Belege: `.vibe/belege.md`.
 - Kapitel `exotherm` gebaut (3 Seiten); ungeprüft durch Lernende/Fach außer der Musterseite (vor den Fixes).
+- Kapitel `umwandeln` gebaut (4 Seiten; `das-brauchst-du` steht nach der Messung, vor `umwandlung`); Lerner- und
+  Fachprüfung offen, Content-Guide offen.
 
 ### Für den PR
 
