@@ -43,8 +43,9 @@ Draw and read exothermic and endothermic reactions as two levels.
 
 ### A picture for energy
 
-Camping night. The hand warmer in your jacket gets warm. Today a drawing goes into your notebook “Where
-does the energy go?”. You will learn to read it and to plan its steps.
+On your trip you sit in front of the tent in the evening. A hand warmer, a small pouch for warming your fingers,
+gets warm in your jacket. Today a special drawing goes into your notebook “Where does the energy go?”: an energy
+diagram. You will learn to read it and to plan its steps.
 
 - Exercise `woher-warm` (below)
 

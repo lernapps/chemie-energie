@@ -43,8 +43,9 @@ Use a thermometer to decide whether substances give off or take up energy.
 
 ### Warm or cold?
 
-Two cases from the sports field go into your notebook “Where does the energy go?”: a hand warmer gets
-warm, a cold pack gets cold. You find out which way the energy goes.
+Imagine you are on a trip, next to a sports field. In your bag are a hand warmer, which gets warm, and a cold
+pack, which gets cold. Both cases go into your notebook “Where does the energy go?”: you find out which way the
+energy goes.
 
 - Exercise `geraet-waehlen` (below)
 

@@ -43,9 +43,9 @@ The total energy is the same before and after.
 
 ### Count
 
-Afterwards you can use the total to work out where the energy is after a conversion.
+On your trip a battery lamp gives you light in the evening. In it energy is converted, which means it changes its form. A question goes into your notebook “Where does the energy go?”: does anything get lost on the way? Count the energy before and after running the lamp in equal “parts”. The numbers are made up.
 
-In the evening you check your notebook: does anything get lost in a conversion? Count the parts before and after running a battery lamp. The numbers are made up.
+Afterwards you can use the total to work out where the energy is after a conversion.
 
 Interactive: Chain with made-up numbers: before 10 parts chemical, after 2 parts chemical, 5 thermal, 3 radiation. Both totals are 10.
 

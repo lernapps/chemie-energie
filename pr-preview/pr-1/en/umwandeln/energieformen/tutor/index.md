@@ -43,7 +43,7 @@ Recognise four forms of energy by what you notice and measure.
 
 ### Measure first
 
-You are on a trip with a tent, right next to a sports field. You start a notebook: “Where does the energy go?” The first entry is a measurement on a hand warmer. Only watch, do not copy the experiment. The picture is simplified.
+Imagine you are on a trip and sleep in a tent, right next to a sports field. In the evening it gets chilly, and you warm your fingers on a hand warmer, a small pouch that gets warm. Where does the warmth come from? You collect questions like this in a notebook: “Where does the energy go?” Your first entry is a measurement on a hand warmer. Only watch, do not copy the experiment. The picture is simplified.
 
 Interactive: Experiment (substance level), watch only: the mixture of a hand warmer (iron powder, activated carbon, table salt, water) starts at 20 °C. Within five minutes the temperature rises to about 40 °C. Iron powder is flammable, wear safety goggles.
 

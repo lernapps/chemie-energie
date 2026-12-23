@@ -43,8 +43,9 @@ Warum viele Reaktionen erst einen Anstoß brauchen, als Berg im Energiediagramm.
 
 ### Ohne Anstoß passiert nichts
 
-Zeltabend. Die Streichhölzer liegen seit Wochen in der Schachtel, Luft ist genug da. Trotzdem brennt
-keines. Ins Notizheft kommt die Frage: Warum brennt nichts von selbst?
+Auf deinem Ausflug sitzt du abends vor dem Zelt. Deine Streichhölzer liegen seit Wochen in der Schachtel, Luft
+ist genug da, trotzdem brennt keines. In dein Notizheft „Wohin geht die Energie?“ kommt die Frage: Warum brennt
+nichts von selbst?
 
 - Aufgabe `anstoss` (unten)
 

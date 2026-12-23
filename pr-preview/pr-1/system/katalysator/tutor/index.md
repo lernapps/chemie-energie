@@ -43,10 +43,11 @@ Ein kleinerer Berg, dieselben Stufen.
 
 ### Schneller ohne Hitze
 
-Danach kannst du erklären, warum ein Katalysator eine Reaktion schneller macht.
+Dein Ausflug ist vorbei, ihr fahrt im Auto nach Hause. Das Auto hat einen Abgaskatalysator, ein Bauteil, in dem
+Reaktionen Abgase reinigen. In dein Notizheft „Wohin geht die Energie?“ kommt eine Frage: Höhere Temperatur macht
+Reaktionen schneller, aber geht es auch ohne stärkeres Erhitzen?
 
-Heimfahrt. Im Auto sitzt ein Abgaskatalysator. Höhere Temperatur macht Reaktionen schneller. Geht es auch
-ohne stärkeres Erhitzen?
+Danach kannst du erklären, warum ein Katalysator eine Reaktion schneller macht.
 
 - Aufgabe `kat-frage` (unten)
 

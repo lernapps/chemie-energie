@@ -43,8 +43,8 @@ Die Grenze festlegen und zeigen, wohin die Energie fließt.
 
 ### Was gehört dazu?
 
-Sportplatz. In dein Notizheft „Wohin geht die Energie?“ kommt ein Versuch: Zwei Salze lösen sich in Wasser.
-Erst schaust du zu, dann legst du fest, was du beobachtest.
+Auf deinem Ausflug machst du am Sportplatz Halt. In dein Notizheft „Wohin geht die Energie?“ kommt ein Versuch:
+Zwei Salze lösen sich in Wasser. Erst schaust du zu, dann legst du fest, was genau du beobachtest.
 
 - Aufgabe `vorhersage` (unten)
 

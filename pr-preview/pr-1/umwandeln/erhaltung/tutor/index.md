@@ -43,9 +43,9 @@ Vorher und nachher ist die Summe der Energie gleich.
 
 ### Zähl nach
 
-Danach kannst du mit der Summe ausrechnen, wo die Energie nach einer Umwandlung steckt.
+Auf deinem Ausflug leuchtet dir abends eine Lampe mit Batterie. Dabei wird Energie umgewandelt, sie wechselt also ihre Form. In dein Notizheft „Wohin geht die Energie?“ kommt die Frage: Geht dabei etwas verloren? Zähle die Energie vor und nach dem Betrieb der Lampe in gleich großen „Teilen“. Die Zahlen sind ausgedacht.
 
-Abends prüfst du dein Notizheft: Geht bei einer Umwandlung etwas verloren? Zähle die Teile vor und nach dem Betrieb einer Batterielampe. Die Zahlen sind ausgedacht.
+Danach kannst du mit der Summe ausrechnen, wo die Energie nach einer Umwandlung steckt.
 
 Interaktiv: Kette mit ausgedachten Zahlen: vorher 10 Teile chemisch, nachher 2 Teile chemisch, 5 Teile thermisch, 3 Teile Strahlung. Beide Summen sind 10.
 

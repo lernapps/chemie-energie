@@ -43,8 +43,9 @@ Why many reactions first need a push, shown as a hill in the energy diagram.
 
 ### Without a push nothing happens
 
-Camping night. The matches have been in the box for weeks, and there is plenty of air. Yet none is
-burning. The question for your notebook: why does nothing light by itself?
+On your trip you sit in front of the tent in the evening. Your matches have been in the box for weeks, there is
+plenty of air, yet none is burning. A question goes into your notebook “Where does the energy go?”: why does
+nothing light by itself?
 
 - Exercise `anstoss` (below)
 

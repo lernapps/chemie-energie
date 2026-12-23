@@ -43,10 +43,11 @@ A smaller hill, the same levels.
 
 ### Faster without heat
 
-Afterwards you can explain why a catalyst makes a reaction faster.
+Your trip is over and you are driving home by car. The car has a catalytic converter, a part in which reactions
+clean the exhaust gases. A question goes into your notebook “Where does the energy go?”: a higher temperature
+speeds reactions up, but can it also be done without heating more?
 
-On the way home. The car has a catalytic converter. A higher temperature speeds reactions up. Can it be done
-without heating more?
+Afterwards you can explain why a catalyst makes a reaction faster.
 
 - Exercise `kat-frage` (below)
 

@@ -43,8 +43,9 @@ Exotherme und endotherme Reaktionen als zwei Stufen zeichnen und lesen.
 
 ### Ein Bild für die Energie
 
-Zeltabend. Der Handwärmer in deiner Jacke wird warm. Ins Notizheft „Wohin geht die Energie?“ kommt heute
-eine Zeichnung. Du lernst, sie zu lesen und ihre Schritte zu planen.
+Auf deinem Ausflug sitzt du abends vor dem Zelt. In deiner Jacke wird ein Handwärmer warm, ein kleiner Beutel
+zum Fingerwärmen. In dein Notizheft „Wohin geht die Energie?“ kommt heute eine besondere Zeichnung: ein
+Energiediagramm. Du lernst, es zu lesen und seine Schritte zu planen.
 
 - Aufgabe `woher-warm` (unten)
 

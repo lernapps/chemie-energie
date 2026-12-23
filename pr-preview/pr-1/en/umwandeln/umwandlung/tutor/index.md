@@ -43,9 +43,9 @@ In reactions and devices, energy changes its form.
 
 ### A candle burns
 
-Afterwards you can say which form of energy turns into which in a reaction.
+On your trip a lantern with a candle burns in the tent in the evening. You see light and feel warmth. The candle gets shorter: wax and oxygen react to form new substances. Into your notebook “Where does the energy go?” goes a chain: before and after.
 
-In the evening a lantern with a candle burns in the tent. You see light and feel warmth. The candle gets shorter. Wax and oxygen react to form new substances. Into the notebook goes a chain: before and after.
+Afterwards you can say which form of energy turns into which in a reaction.
 
 Interactive: Chain with made-up numbers: before, 10 parts chemical energy (wax and oxygen together), after, 3 parts chemical (products), 6 parts thermal, 1 part radiation.
 
