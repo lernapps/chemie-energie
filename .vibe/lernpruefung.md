@@ -331,3 +331,30 @@ Netzabruf nach außen, `gestis-api.dguv.de` und fremde Zugangsdaten nicht berüh
 
 F4: eigene Bildfolge `src/images/streichholz-folge.svg`. N1: Satz in der Definition, eigene Rückmeldung für „thermisch“
 (beim Zuordnen im Hinweistext). N2: Rechenweg (`steps`) und Fehlerfall. N3, N4, N5: wie vorgeschlagen.
+
+### Zweite Nachprüfung (Commit aa791f7)
+
+Geprüft nur die neuen Korrekturen: im Browser bei 360 px, deutsch und englisch, die neuen Rückmeldungen geklickt, danach
+der Diff zu 2fad715. Kein waagerechtes Scrollen. Der einmalige 404 der deutschen Konsole kam nicht wieder: Startseite
+und die vier betroffenen Seiten je Sprache geladen, keine Antwort ab Status 400, kein Konsolen- oder Seitenfehler.
+
+| Fund | behoben | Beleg |
+|---|---|---|
+| N1 | **ja** | Definition: „Auch die Wärme, die du von der Sonne oder einem heißen Ofen aus der Entfernung spürst, kommt als Strahlung an. Diese Strahlung siehst du nicht.“ Herdplatte, Antwort „thermisch“: „Thermisch ist die Energie in der heißen Platte selbst. Gefragt ist, was ohne Berührung bei dir ankommt: Das ist Strahlung, die du nicht siehst.“ Englisch gleich. |
+| F4 | **ja** | Bildfolge `streichholz-folge.svg` (1 liegen, 2 reiben, 3 der Kopf brennt, 4 das Holz brennt weiter) vor dem Satz „Reiben macht warm“; bei 360 px 320 × 240, lesbar, Alttext und Bildunterschrift passen zum Bild. |
+| N2 | **ja** | „Rest : k“ wird erkannt, ganzzahlig und mit Komma (6 bei 20/8/2; 7,5 bei 35/5/4; englisch 4.5): „Du hast den Rest durch den Faktor geteilt. Licht ist selbst auch eine Portion …“. Nach der Lösung steht der Rechenweg in zwei Schritten. |
+| N3 | **ja** | `kat-energie`: 1 → „… was insgesamt frei wird.“; 4 → „Das ist eine Höhe oder der Weg vom Gipfel. Gefragt ist der Unterschied zwischen Start und Ziel.“ |
+| N4 | **ja** | „Denk daran, wie sich eine Lampe nach dem Leuchten anfühlt.“ |
+| N5 | **ja** | „in ihren Nährstoffen und dem Sauerstoff, den du atmest“ |
+
+Neue fachliche Fehler: keine gefunden. Muss vor dem Merge: nichts.
+
+Kann später:
+- `formen-zuordnen`: Wer den Kachelofen „thermisch“ zuordnet, bekommt weiter nur „3 von 4“; der neue Satz zum
+  Kachelofen steht erst in der Erklärung nach der Lösung. Die Definition darüber trägt die Aufgabe jetzt.
+- `streichholz-folge.svg`, Bild 4: Die Flamme sitzt noch am Kopf, die Unterschrift sagt „das Holz brennt weiter“; das
+  Lizenzschild liegt über der Ecke von Bild 4 (verdeckt nichts Wichtiges).
+- `licht-anteil`, Rechenweg: „Umgewandelt wurden 20 − 8 Teile“ nennt das Zwischenergebnis (12) nicht.
+
+Nicht geprüft: alles außerhalb dieser Korrekturen, `lernapps check`, Tests, `.agents/skills/app-content/SKILL.md`.
+Gesperrte Aktionen: keine; kein Netzabruf nach außen.

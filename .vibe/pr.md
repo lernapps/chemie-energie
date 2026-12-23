@@ -22,7 +22,7 @@ Komponenten:
 
 Zwei frische Agenten ohne Vorwissen; Berichte: `.vibe/pruefung-kind.md`, `.vibe/pruefung-fach.md`. Die Korrekturen sind mit
 Tests, `lernapps check` und im Browser (360 px, de/en, betroffene Übungen geklickt) geprüft, aber **von keinem frischen
-Agenten erneut gegengeprüft** (auch nicht fachlich).
+Agenten erneut gegengeprüft**. Danach hat der Orchestrator den Stand 3a982fd fachlich abgenommen (Funde unten).
 
 ### Fachprüfung (Chemie, Sicherheit, Bildrechte)
 
@@ -54,9 +54,12 @@ Agenten erneut gegengeprüft** (auch nicht fachlich).
 ## Prüfung der Lernbarkeit
 
 Neuer Agent (`fable`), Bericht: `.vibe/lernpruefung.md` (Stand 3a982fd). Behoben, mit Tests, `lernapps check` und im
-Browser (360 px, de/en, geänderte Übungen richtig und falsch geklickt). Nachprüfung (Stand 2fad715): F1–F3 und F5–F8 behoben, F4 teils. Danach
-behoben, aber **nicht noch einmal nachgeprüft**: F4 (Bildfolge), N1 (Wärmestrahlung erklärt, eigene Rückmeldung bei
-„thermisch“), N2 (Rechenweg), N3–N5.
+Browser (360 px, de/en, geänderte Übungen richtig und falsch geklickt). Zwei Nachprüfungen derselben Art (Stand 2fad715 und aa791f7): F1–F8 und N1–N5 sind behoben, keine neuen fachlichen Fehler,
+vor dem Merge bleibt aus der Lernprüfung nichts offen. Die Änderungen zur Fachabnahme (`pages.yml`, C-02, Gefahrzeichen,
+„endotherm“) hat kein frischer Agent gesondert nachgeprüft.
+
+Kann später: `formen-zuordnen` sagt beim Kachelofen als „thermisch“ nur „3 von 4“; in Bild 4 der Streichholzfolge sitzt die
+Flamme noch am Kopf; der Rechenweg in `licht-anteil` nennt das Zwischenergebnis nicht.
 
 | Fund | Änderung |
 |---|---|
