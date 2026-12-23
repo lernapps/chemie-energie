@@ -31,10 +31,17 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - Eigene Komponente `EnergieAnzeige` (nur Anzeige): kein Block zeigt ein Diagramm, das schrittweise wächst.
 - Musterseite `exotherm/energiediagramm`: nutzt die eigene Komponente und wartet nicht auf C-02.
 - Kein `scope`, kein `open-task` (guess).
+- Energiezähler: die Summe hat **immer auch die chemische Energie der Produkte**: chemisch (vorher) = chemisch
+  (Produkte) + thermisch + Strahlung. Ohne den Rest-Balken entstünde die Fehlvorstellung „alles wird Wärme“.
+- System = die Stoffe, die reagieren oder sich lösen; Umgebung = alles andere, auch Wasser, Gefäß und Thermometer
+  (guess: Schulfestlegung; das Issue schreibt „System (Reaktionsgefäß)“).
+- „Zu Hause“ nur: Brausepulver in Wasser. Reine Citronensäure nicht (GHS07, H319 und H335).
+- Kältepack: die App zeigt ein Modell mit Ammoniumchlorid und sagt, dass gekaufte Packs oft Ammoniumnitrat oder
+  Harnstoff enthalten (guess).
 - „Wärmekissen“: in Kapitel 1 und 2 ist es der Eisenpulver-Handwärmer (chemische Reaktion). In Kapitel 3 ist es ein
   Beutel, in dem sich Calciumchlorid löst. Das Knick-Kissen mit Natriumacetat ist Kristallisation, keine Reaktion und
-  kein Lösen; höchstens als Gegenbeispiel (guess, fachlich prüfen).
-- Das Lösen eines Salzes heißt „Vorgang“, nicht „Reaktion“ (guess, fachlich prüfen).
+  kein Lösen; höchstens als Gegenbeispiel (Quellen: Notes „Geprüfte Aussagen“).
+- Das Lösen eines Salzes heißt „Vorgang“, nicht „Reaktion“ (guess; die Karte nennt es „Lösen eines Salzes“).
 
 ## Notes
 
@@ -44,8 +51,9 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - **Offen: `create`.** Es gibt noch kein `src/`. `create` verweigerte mit: „the plan … is in the phase explore: the
   creator must confirm the plan first. Work through Explore and Plan with the creator; the Plan phase ends with phase:
   code, then create the app“. Die zwei Checkpoints (research, Plan) brauchen eine Antwort des Menschen oder eine
-  ausdrückliche Freigabe des Auftraggebers. Keine Antwort erfinden. Die übrigen Aufgaben in Explore und Plan sind
-  nicht abgehakt: mit `plan next` / `plan done` / `plan skip` abarbeiten, die Inhalte stehen hier schon.
+  ausdrückliche Freigabe des Auftraggebers. Keine Antwort erfinden. Explore ist bis auf den Checkpoint abgehakt; die
+  Arbeit der Phase Plan steht (Content method, Code-Aufgaben, Skizzen), ihre Häkchen gehen erst nach dem ersten
+  Checkpoint. Vorlage für den Menschen: `.vibe/freigabe.md` (die zwei Sätze zur App stehen dort).
 - Darum meldet `lernapps check` jetzt „cannot run vp“ (die Laufzeit kommt erst mit `create` und `npm install`).
 - Danach: `create`, `npm install`, in `src/app.yaml` Format 2, `strand: chemie/energie`, `[de, en]` setzen, den
   Platzhalter ersetzen. `create` legt `.agents/skills/app-content/SKILL.md` an und verweigert, wenn es schon da ist
@@ -105,6 +113,70 @@ höchstens zwei Übungen (`self-test` geht).
   Temperatur sind dasselbe; Anstoß nötig heißt endotherm; Aktivierungsenergie ist die freigesetzte Energie; der
   Katalysator wird verbraucht oder ändert die Höhe der Produkte; Bindungen brechen setzt Energie frei.
 
+### Voraussetzungen je Seite, die die App nicht übt
+
+`umwandeln/das-brauchst-du` wiederholt `kennzeichen-chemischer-reaktionen` (für `umwandlung`); `system/das-brauchst-du`
+wiederholt `salze-loesen` (für `loesungswaerme`) und `temperatur-und-reaktionsgeschwindigkeit` (für `katalysator`).
+Alle anderen `requires` der Karte übt die App auf einer früheren Seite; `ahead` braucht es nicht.
+
+### Wie Lernende hinkommen (je Baustein: Weg · Fehlvorstellung, die die Rückmeldung fängt)
+
+- `energieformen-unterscheiden`: Alltagsfälle nach „woran merkst du sie?“ sortieren · Wärme und Temperatur seien dasselbe.
+- `energieumwandlung-bei-reaktionen`: Kette aus vorher und nachher selbst legen · Energie werde verbraucht.
+- `energieerhaltung`: fehlenden Balken aus der Summe berechnen · Energie entstehe beim Verbrennen neu.
+- `exotherm-und-endotherm`: Temperatur vorher und nachher ablesen, dann einordnen · bei endotherm entstehe „Kälte“.
+- `energieschema-lesen`: aus der Messung die Lage der Produkte ableiten, dann Diagramm wählen und Schritte ordnen ·
+  die höhere Stufe sei die wärmere Lösung.
+- `aktivierungsenergie`: Berg ab den Ausgangsstoffen abmessen · Anstoß heiße endotherm; Ea sei die freigesetzte Energie.
+- `energieaustausch-mit-der-umgebung`: erst System festlegen, dann Pfeil aus der Temperatur der Umgebung schließen ·
+  das Gefäß sei das System; Kälte fließe hinein.
+- `energie-beim-loesen-von-salzen`: Temperaturänderung messen, Energieabgabe oder -aufnahme folgern; Ionenmodell:
+  Ionen aus dem Kristall lösen kostet Energie, Wasser-Moleküle um die Ionen setzen Energie frei; die Bilanz
+  entscheidet · Bindungen brechen setze Energie frei.
+- `katalysator`: zwei Kurven vergleichen (was ändert sich, was bleibt) · er werde verbraucht oder ändere die Produkte.
+
+### Üben (Muster aus lernapps-exercise-patterns, references/chemistry.md)
+
+Zuordnen (`matching`), aus Messwerten einordnen (`generated` aus Daten), ablesen (`number` mit `figure`), Schritte
+ordnen (`ordering`), Aussagen beurteilen (`true-false`, `multiple-choice`), Erklärung wählen (`single-choice`).
+
+### Datenbereich und Sprachen
+
+Vier Energieformen; je Datei etwa 8 bis 12 Fälle (guess). `salze.yaml`: nur Salze mit belegtem Vorzeichen, mindestens
+Ammoniumchlorid (kälter), Calciumchlorid wasserfrei (wärmer), Natriumchlorid (kaum); weitere nur mit Quelle. Das
+Hexahydrat von Calciumchlorid kühlt: in Daten und Texten immer „wasserfrei“. Deutsch und Englisch vollständig.
+
+### Geprüfte Aussagen (am 2026-12-23 geöffnet)
+
+Karte: https://lernapps.net/apps/map/chemie.json (alle 9 Bausteine, `requires`, Sätze; Status der Karte: draft).
+Lehrpläne: nicht nötig (Strang-App). Wikipedia-Seiten (de, CC BY-SA 4.0, nur Fakten):
+
+| Baustein | Quelle (Titel · Adresse unter https://de.wikipedia.org/wiki/) | belegt |
+|---|---|---|
+| Energieformen | „Energieform“ · Energieform (ersten 100 000 Zeichen) | alle vier Formen stehen in der Tabelle |
+| Umwandlung, exotherm | „Exotherme Reaktion“ · Exotherme_Reaktion | gibt Wärme ab; ΔH negativ, endotherm positiv |
+| Erhaltung | „Energieerhaltungssatz“ · Energieerhaltungssatz | Gesamtenergie im abgeschlossenen System konstant |
+| Diagramm, Aktivierung | „Aktivierungsenergie“ · Aktivierungsenergie | Barriere; Methan/Sauerstoff reagiert erst nach Anstoß |
+| System | „Thermodynamisches System“ · Thermodynamisches_System | offen, geschlossen, abgeschlossen |
+| Lösungswärme | „Lösungsenthalpie“ · L%C3%B6sungsw%C3%A4rme | Gitterenergie gegen Solvatationsenergie |
+| Katalysator | „Katalysator“ · Katalysator | senkt Ea, anderer Weg, nicht verbraucht, ΔH gleich |
+
+Weitere:
+- CaCl₂ wasserfrei löst sich exotherm, Hexahydrat kühlt: „Calciumchlorid“ (Wikipedia).
+- Temperaturversuch mit Salzen, Gefahren NH₄Cl (H302, H319) und CaCl₂ (H319): IQB, „Temperaturveränderung beim Lösen
+  von Salzen“ (Gefährdungsbeurteilung, iqb.hu-berlin.de, Lernaufgaben_Chemie). Vorzeichen auch in `daten/stoffe.yaml`.
+  Zahlenwerte für Temperaturen und Lösungsenthalpien: **nicht geprüft**.
+- Eisen-Wärmepflaster = Oxidation (Rosten) von Eisen: GDCh, Nachrichten aus der Chemie, Experimentiervorschriften zu
+  „Wärmepflaster, im Chemieunterricht nachgebaut“ (archiv.gdch.de/…/waermepflaster.pdf).
+- Knick-Wärmekissen = Kristallisation von Natriumacetat: „Wärmekissen“ (Wikipedia).
+- MnO₂ als Katalysator, 2 H₂O₂ → 2 H₂O + O₂: „Mangan(IV)-oxid“ (Wikipedia).
+- Autoabgaskatalysator: CO und Kohlenwasserstoffe → CO₂ (und H₂O), Stickoxide → N₂; Pt, Pd, Rh: „Fahrzeugkatalysator“.
+- Gefahren laut Wikipedia (dort mit GESTIS zitiert): Citronensäure H319, H335; MnO₂ GHS07/08; Salzsäure GHS05/07
+  (**Einstufung je Konzentration nicht geprüft**); Magnesiumpulver und -späne entzündlich.
+- **Nicht geprüft:** GESTIS selbst; Sofort-Kältepack-Inhalt (nur Suchtreffer: Ammoniumnitrat, Harnstoff);
+  Abkühlung bei Natron + Citronensäure (nur Suchtreffer); Wunderkerze; H₂O₂-Konzentration im Versuch.
+- serlo.org und Videos: nicht gesucht; die App verlinkt keine Videos.
+
 ## Explore
 
 <!--
@@ -114,30 +186,30 @@ höchstens zwei Übungen (`self-test` geht).
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -152,13 +224,15 @@ höchstens zwei Übungen (`self-test` geht).
 - Learners: Chemie, Stufen 7-8 und 9-10 (Issue). Die Stufe steht in keinem Text der App.
 - Model and focus: Energiediagramm, das von Kapitel zu Kapitel genauer wird (Issue).
 - Hurdles: regeln.md Abschnitt 3; Liste unter Notes „Umfang“.
-- Content: du, aus Karte, Lehrplänen und Fachliteratur (regeln.md Abschnitt 5).
+- Content: Karte, Lehrpläne und Fachliteratur (regeln.md Abschnitt 5); die App schreibt der Assistent.
 - Amount: alle 3 Kapitel, 9 Bausteine.
 - Languages: Deutsch (Ausgang) und Englisch.
 - Look and feel: fixed by the archetype.
 - Terms: Schreibweisen aus regeln.md Abschnitt 2; zusätzlich Ausgangsstoffe, Produkte, Aktivierungsenergie,
   System, Umgebung, Katalysator.
-- Finding the app: Energie chemische Reaktion, exotherm endotherm, Energiediagramm, Aktivierungsenergie, Katalysator.
+- Finding the app: Energie chemische Reaktion, exotherm endotherm, Energiediagramm, Aktivierungsenergie, Katalysator (guess).
+
+Quelle der Antworten ist der Auftrag (Issue #427, regeln.md); nachgefragt wurde nichts.
 
 ## Plan
 
@@ -207,11 +281,12 @@ Taschenlampe; Sportplatz: Kältepack; Auto: Abgaskatalysator), erzählt als kurz
 
 `umwandeln/erhaltung` — `EnergieAnzeige art="kette"` mit Energiezähler; Versuch Handwärmer mit Thermometer
 (**Stelle offen: C-02**).
-- `rest-berechnen` generated (chemisch vorher = thermisch + Strahlung; einen Anteil berechnen, kJ, gerundet auf ganze);
+- `rest-berechnen` generated (chemisch vorher = chemisch in den Produkten + thermisch + Strahlung; einen Anteil
+  berechnen, kJ, ganze Zahlen);
   `summe-lesen` number mit figure; `verbraucht` single-choice; `erhaltung-wahr` true-false.
 
 `exotherm/exotherm-endotherm` — Versuch mit Thermometer: Magnesium in verdünnter Salzsäure (wird warm), Natron und
-Zitronensäure in Wasser (wird kalt; harmlos, darf als „zu Hause“ genannt werden). **Stelle offen: C-02**
+Citronensäure in Wasser (wird kalt); „zu Hause“ nur Brausepulver in Wasser. **Stelle offen: C-02**
 (`gefaess` reagenzglas/becherglas, `geraete: [thermometer]`; Sicherheit schutzbrille, Gefahren nach GESTIS).
 - `geraet-waehlen` single-choice (vor dem Versuch: womit prüfst du?); `thermometer-ablesen` number mit figure
   (Temperatur vorher/nachher); `einordnen` generated aus `src/data/messungen.yaml`; `beobachtung` multiple-choice.
@@ -232,7 +307,7 @@ Zitronensäure in Wasser (wird kalt; harmlos, darf als „zu Hause“ genannt we
 - `system-oder-umgebung` matching; `fluss-richtung` generated aus `messungen.yaml` (Richtung des Pfeils);
   `grenze` single-choice; `aussagen` multiple-choice.
 
-`system/loesungswaerme` — Kältepack und Wärmebeutel; Recap Ionen; Diagramm aus `art="stufen"`
+`system/loesungswaerme` — Kältepack (Modell) und Wärmebeutel; Recap Ionen; Diagramm aus `art="stufen"`
 (Salz + Wasser → Salzlösung).
 - `waerme-oder-kalt` generated aus `src/data/salze.yaml` (Temperatur vorher/nachher → Vorzeichen, Pfeil);
   `temperaturaenderung` number; `erklaerung` single-choice; `pack-waehlen` multiple-choice.
@@ -246,6 +321,38 @@ Stoffwerte vor Nutzung an der Quelle prüfen; Gefahren aus GESTIS; Temperaturen 
 plausible Schulwerte mit Quelle. Feedback nennt Fehler und Weg, nie das Ergebnis. Für jedes `generated` den naiven
 Löser über 67 Seeds prüfen (falsch ≥70 %, feste Antwort ≤30 %); Ergebnis in den PR. Zahlenfelder und Rest siehe
 regeln.md Abschnitt 4.
+
+#### Muster je Baustein (richtig · typisch falsch · Rückmeldung nennt)
+
+| Baustein | Muster, fest / variiert, Daten | richtig · typisch falsch → Rückmeldung |
+|---|---|---|
+| Energieformen | Fall → Form; fest: vier Formen; variiert: Fall (`energiefaelle.yaml`), z. B. „Kerzenflamme leuchtet“ | Strahlung · thermisch → „Frag: Was macht hell, was macht warm?“ |
+| Umwandlung | Kette vorher → nachher; variiert: Vorgang | chemisch → elektrisch (Batterie) · umgekehrt → „Was war vor dem Einschalten schon da?“ |
+| Erhaltung | Balkenrechnung; variiert: Werte | fehlender Anteil · alle addiert / chemisch der Produkte vergessen → „Vergleiche die Summen“ |
+| Exotherm/endotherm | zwei Temperaturen → Einordnung (`messungen.yaml`) | steigt = exotherm · vertauscht → „Wohin ging die Energie: in die Umgebung oder aus ihr?“ |
+| Diagramm | Messung → Diagramm; variiert: Fall, Reihenfolge | Produkte tiefer bei Erwärmung · höher → „Wer Energie abgibt, hat danach weniger“ |
+| Aktivierungsenergie | Höhe ablesen; variiert: Skala | Gipfel − Ausgang · Gipfel − Produkt, Gipfel − 0 → „Wo startet die Kugel?“ |
+| System/Umgebung | Gegenstand zuordnen, Pfeil bestimmen | Wasser = Umgebung · System → „Was reagiert oder löst sich?“ |
+| Lösungswärme | Temperaturen → Abgabe/Aufnahme (`salze.yaml`) | wärmer = Abgabe · Aufnahme → „Wer wird warm, System oder Umgebung?“ |
+| Katalysator | zwei Kurven vergleichen | Berg niedriger, Stufen gleich · Produkte tiefer, Katalysator weg → „Vergleiche Anfang und Ende beider Kurven“ |
+
+#### Engagement je Seite (Einstieg · Wechsel · Lohn · Geschichte → weiter)
+
+Recap-Seiten: Selbsttest · lesen, antworten · „bereit“ · Notizheft wird aufgeschlagen.
+
+| Seite | Einstieg | Wechsel | Lohn | Geschichte → weiter |
+|---|---|---|---|---|
+| energieformen | Zeltdinge sortieren | Bild, zuordnen, lesen | du benennst vier Formen | Nachricht vom Zeltabend → was wird aus was? |
+| umwandlung | Kette für die Kerze raten | Kette schalten, ordnen | erste eigene Kette | Kerze, Handwärmer, Taschenlampe → geht etwas verloren? |
+| erhaltung | „Ist die Energie weg?“ | Zähler, rechnen, urteilen | Bilanz geht auf; Rückblick Kapitel 1 | Kerze abgebrannt → warm oder kalt? |
+| exotherm-endotherm | Messgerät wählen | Versuch, ablesen, einordnen | du entscheidest aus Messwerten | Handwärmer und Kältepack → wie zeichnet man das? |
+| energiediagramm | zwei Stufen deuten | schalten, beschriften, ordnen | eigenes Diagramm in Schritten | Skizze ins Notizheft → warum brennt nichts von selbst? |
+| aktivierungsenergie | „Warum brennt das Streichholz nicht?“ | Berg schalten, markieren, ablesen | Diagramm mit Berg; Rückblick Kapitel 2 | Zeltabend: Kerze anzünden → wo fließt die Energie hin? |
+| system-umgebung | Was gehört zum System? | zuordnen, Pfeil, urteilen | Grenze selbst gezogen | Sportplatz: Kältepack → warum wird er kalt? |
+| loesungswaerme | Vorhersage wärmer/kälter | messen, rechnen, erklären | zwei Salze gedeutet | Kältepack und Wärmebeutel → geht es auch leichter über den Berg? |
+| katalysator | zwei Kurven vergleichen | Versuch ansehen, ablesen, ordnen | das Diagramm ist vollständig; Rückblick | Auto auf der Heimfahrt → Notizheft zugeklappt |
+
+Skizzen: `.vibe/sketches/`.
 
 #### Daten und Bilder
 
