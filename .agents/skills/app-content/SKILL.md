@@ -89,6 +89,8 @@ Kapitel `system`:
 
 - `EnergieAnzeige` (`src/components/`): `art` kette, stufen, berg, katalysator, system; Beispielzahlen, keine
   Messwerte. `VersuchAnzeige` (aus `chemie-stoffe`, nicht nachbauen oder ändern): Versuche, „nur zusehen“.
+- `aktivierungsenergie` zeigt unter „Zwei Beobachtungen“ die Bildfolge `streichholz-folge.svg` (nur Ansehen).
+- Wärme, die man aus der Entfernung spürt, ist Strahlung (in der Definition `Strahlungsenergie` erklärt).
 - Eigene SVG in `src/images/`, `licence: CC-BY-4.0`; Übungen zeigen Bilder, keine Komponenten. Jedes Bild hat einen
   Alttext; `EnergieAnzeige` trägt die Ebene als Wort.
 - Magnesium mit Salzsäure und Wasserstoffperoxid mit Braunstein nur zeigen: keine Mengen, keine Anleitung.

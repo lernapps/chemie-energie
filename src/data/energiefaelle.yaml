@@ -94,8 +94,8 @@
     "w2": { "de": "thermisch", "en": "thermal" },
     "t2":
       {
-        "de": "Thermische Energie erkennst du an der Temperatur eines Körpers. Ist nach diesem Körper gefragt? Lies nach dem Doppelpunkt.",
-        "en": "You recognise thermal energy by the temperature of an object. Is that object asked about? Read after the colon.",
+        "de": "Thermisch ist die Energie in der heißen Platte selbst. Gefragt ist, was ohne Berührung bei dir ankommt: Das ist Strahlung, die du nicht siehst.",
+        "en": "Thermal is the energy inside the hot plate itself. The question asks what reaches you without touch: that is radiation you cannot see.",
       },
     "w3": { "de": "elektrisch", "en": "electrical" },
     "t3":
@@ -237,8 +237,8 @@
 - {
     "fall":
       {
-        "de": "Die Suppe ist noch warm: das, was in ihren Nährstoffen steckt und dein Körper später nutzt",
-        "en": "The soup is still warm: what is held in its nutrients for your body to use later",
+        "de": "Die Suppe ist noch warm: das, was in ihren Nährstoffen und dem Sauerstoff, den du atmest, steckt und dein Körper später nutzt",
+        "en": "The soup is still warm: what is held in its nutrients and the oxygen you breathe, for your body to use later",
       },
     "form": { "de": "chemisch", "en": "chemical" },
     "w1": { "de": "thermisch", "en": "thermal" },

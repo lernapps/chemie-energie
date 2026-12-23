@@ -184,8 +184,8 @@
               "term": { "de": "Strahlungsenergie", "en": "radiant energy" },
               "explanation":
                 {
-                  "de": "Energie, die als Strahlung unterwegs ist, zum Beispiel als Licht der Sonne oder einer Flamme. Kurz: **Strahlung**.",
-                  "en": "Energy travelling as radiation, for example as light from the sun or a flame. In short: **radiation**.",
+                  "de": "Energie, die als Strahlung unterwegs ist, zum Beispiel als Licht der Sonne oder einer Flamme. Auch die Wärme, die du von der Sonne oder einem heißen Ofen aus der Entfernung spürst, kommt als Strahlung an. Diese Strahlung siehst du nicht. Kurz: **Strahlung**.",
+                  "en": "Energy travelling as radiation, for example as light from the sun or a flame. The warmth you feel from a distance from the sun or a hot stove also arrives as radiation. You cannot see this radiation. In short: **radiation**.",
                 },
             },
             {
@@ -254,8 +254,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Frag: Steckt die Energie in Stoffen, in der Wärme eines Körpers, im Licht oder im Strom?",
-                  "en": "Ask: is the energy held in substances, in the warmth of an object, in light or in a current?",
+                  "de": "Frag: Steckt die Energie in Stoffen, in der Wärme eines Körpers, in Strahlung oder im Strom? Beim Kachelofen ist sie nicht thermisch gefragt: Was ohne Berührung und Luftzug ankommt, ist unsichtbare Strahlung.",
+                  "en": "Ask: is the energy held in substances, in the warmth of an object, in radiation or in a current? For the tiled stove the answer is not thermal: what arrives without touch or draught is invisible radiation.",
                 },
               "hint":
                 {

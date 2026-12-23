@@ -265,3 +265,69 @@ Sonst entspricht die englische Fassung der deutschen, Satz für Satz.
   angesehen, die übrigen über ihre Alttexte und Bildsätze.
 - Gesperrte Aktionen: keine. `gestis-api.dguv.de` und fremde Zugangsdaten nicht berührt; einziger Netzabruf war
   `https://lernapps.net/apps/map/chemie.json` (200).
+
+## Nachprüfung
+
+Stand: Branch `work`, Commit 2fad715. Geprüft wurden nur F1–F8: die fünf betroffenen Seiten im Browser bei 360 px,
+deutsch und englisch, jede geänderte oder neue Übung richtig und mehrfach falsch gelöst, die Generatoren mit 8 bis 14
+gezogenen Aufgaben je Sprache; danach die Quellen und der Diff zu 3a982fd. `NaiverLoeser.test.ts` läuft durch (8 Tests).
+Kein waagerechtes Scrollen, keine Fehler in der Konsole.
+
+| Fund | behoben | Beleg |
+|---|---|---|
+| F1 | **ja**, mit neuem Fund N1 | `formen-zuordnen` und alle 12 Fälle von `form-erkennen` fragen nach dem Teil hinter dem Doppelpunkt; das Schlagwort davor führt in die Irre („Ein Toaster läuft mit Strom: das, was der heiße Draht selbst in sich hat“). Schlagwort-Löser `naivForm` im Test, mindestens 70 % falsch. Englisch trägt dieselbe Falle. |
+| F2 | **ja** | Übung: Knicklicht, Akku am Ladegerät, Gaskocher, LED-Lampe; keiner der vier Fälle und keine der vier Antworten steht in der Liste darüber. |
+| F3 | **ja** | Schluss: `wohin-die-sieben` (Erklärung wählen, jede falsche Option mit eigenem Satz) und `licht-anteil` (zwei Schritte, 15 Datensätze nachgerechnet, alle stimmen); Rückblick mit drei Zeilen. |
+| F4 | **teils** | „Reiben macht warm. Diese Wärme ist der Anstoß …“ und „Die Kugel ist nur ein Bild … Im Glas rollt nichts.“ stehen da, der Satz zur empfindlichen Mischung ist weg. Der Abschnitt „Zwei Beobachtungen“ bleibt reiner Text ohne Versuch oder Bildfolge; `.vibe/pr.md` Z. 65 nennt das als offen. |
+| F5 | **ja** | `ablauf` entfernt. Nach der Erklärung: `ea-endotherm` (Start 2, Gipfel 6, Ziel 4; 2 und 6 werden erkannt), `holzstoss`, `methan` (zwei richtige Aussagen). Selbsteinschätzung zeigt auf `holzstoss`. |
+| F6 | **ja** | Zwei Sätze nach dem Bild („Nur Teilchen, die heftig genug zusammenstoßen …“), Übung `warum-schneller` mit den drei vorgeschlagenen Ablenkern. |
+| F7 | **ja** | `kat-ablauf` entfernt. `diagramm-vergleichen`: beide Kurven durchgezogen, Optionen mit Begründung, dritte Option ist die Fehlvorstellung „Produkte tiefer“. Neu `kat-energie` (Start 4, Ziel 1, Antwort 3) und als Schluss `kalter-katalysator` zum Abgaskatalysator. |
+| F8 | **ja** | `s` wird ab 2 gezogen (`erhaltung.yaml` Z. 107); in 16 gezogenen Aufgaben kein „1 Teile“ / „1 parts“. |
+
+Neue fachliche Fehler durch die Korrekturen: **keine gefunden.** Streichholz, Lagerfeuer, Methan-Luft-Gemisch,
+Abgaskatalysator (kalt/warm, nicht verbraucht) und die drei Diagramme (`berg-endotherm`, `zwei-kurven`, `kat-schluss`:
+Zahlen in Bild, Alttext, Lösung und Fehlermeldungen stimmen überein) sind richtig.
+
+### Neue Funde: muss vor dem Merge
+
+**N1 · Wärmestrahlung wird verlangt, aber nie erklärt** · `src/umwandeln/energieformen.yaml` Z. 233 (`formen-zuordnen`),
+`src/data/energiefaelle.yaml` Z. 84 (`form-erkennen`)
+Beleg: „was vom Kachelofen ohne Berührung und Luftzug ins Gesicht kommt“ und „Die Herdplatte glüht: das, was du aus
+der Entfernung im Gesicht spürst“ haben die Lösung Strahlung. Die Seite erklärt Strahlungsenergie nur mit „Licht der
+Sonne oder einer Flamme“; „Wärmestrahlung“, „unsichtbar“ oder „Infrarot“ kommt in `src/` nicht vor. Ein Kachelofen
+leuchtet nicht: Als Kind wähle ich „thermisch“, die Seite gibt mir recht („Geht sie von warm nach kalt, heißt das
+Wärme“). Die Rückmeldung („Ist nach diesem Körper gefragt?“, beim Zuordnen nur „3 von 4“) sagt nicht, warum es
+Strahlung ist. Es ist der zweite Eintrag der ersten Übung der App.
+Vorschlag: ein Satz in der Definition („Auch die Wärme, die du von der Sonne oder einem heißen Ofen aus der Entfernung
+spürst, kommt als Strahlung an. Diese Strahlung siehst du nicht.“) und eine eigene Rückmeldung für „thermisch“ bei
+diesen zwei Fällen. Sonst die beiden Fälle durch solche mit Licht ersetzen.
+
+### Neue Funde: kann später
+
+- **N2 · `licht-anteil` ohne Lösungsweg** · `src/umwandeln/erhaltung.yaml`: kein `explanation`; der naheliegende Fehler
+  „Rest geteilt durch k“ (15 : 4 = 3,75) bekommt „Lies dazu noch einmal auf dieser Seite nach“, die Seite sagt zum
+  Aufteilen aber nichts. Vorschlag: Rechenweg als Erklärung („20 − 8 = 12; 1 Portion Licht und 2 Portionen Wärme sind
+  3 Portionen; 12 : 3 = 4“) und ein `mistake` für `(a.v - a.c) / a.k`, wo es ganzzahlig ist.
+- **N3 · `kat-energie`, Rückmeldungen** · `src/system/katalysator.yaml`: bei 1 steht „Gefragt ist, was insgesamt übrig
+  ist“, die Aufgabe fragt „insgesamt frei“. Bei 4 steht „Du hast vom Gipfel aus gemessen“; 4 ist auch die abgelesene
+  Stufe der Ausgangsstoffe. Vorschlag: „frei wird“ und „Das ist eine Höhe oder der Weg vom Gipfel. Gefragt ist der
+  Unterschied zwischen Start und Ziel.“
+- **N4 · „Fass eine Lampe nach dem Leuchten an.“** · `erhaltung.yaml`, `wohin-die-sieben`: Aufforderung, eine
+  möglicherweise heiße Lampe anzufassen; englisch steht „Think of how a lamp feels after shining“. Vorschlag: deutsch
+  ebenso („Denk daran, wie sich eine Lampe nach dem Leuchten anfühlt.“).
+- **N5 · „das, was in ihren Nährstoffen steckt“** · `energiefaelle.yaml` (Suppe): Die App ordnet chemische Energie
+  sonst immer Stoff und Sauerstoff zusammen zu (Wachs, Holz, Benzin). Vorschlag: „in ihren Nährstoffen und dem
+  Sauerstoff, den du atmest“ oder den Fall tauschen.
+- **N6 · `anstoss` steht weiter vor der Erklärung** (F4/F5): als Vorhersage in Ordnung, das Erklären wird jetzt danach
+  geübt. Kein Handlungsbedarf, nur vermerkt.
+
+### In der Nachprüfung nicht geprüft
+
+Alles außerhalb von F1–F8 (F9–F18, die übrigen Seiten, `VersuchAnzeige`, Sicherheitsangaben, Quellen und Links),
+`lernapps check`, Desktop, Vorlesen, Dunkelmodus, Selbsteinschätzung als Lauf. Gesperrte Aktionen: keine; kein
+Netzabruf nach außen, `gestis-api.dguv.de` und fremde Zugangsdaten nicht berührt.
+
+### Nach der Nachprüfung behoben (nicht erneut geprüft)
+
+F4: eigene Bildfolge `src/images/streichholz-folge.svg`. N1: Satz in der Definition, eigene Rückmeldung für „thermisch“
+(beim Zuordnen im Hinweistext). N2: Rechenweg (`steps`) und Fehlerfall. N3, N4, N5: wie vorgeschlagen.

@@ -61,9 +61,23 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "**Streichholz:** Sieh dir die vier Bilder der Reihe nach an. Sie sind nur zum Ansehen."
+          en: "**Match:** look at the four pictures in order. They are only for looking."
+      - type: figure
+        image: images/streichholz-folge.svg
+        alt:
+          de: "Vier Bilder. 1: Ein Streichholz liegt neben der Reibfläche, nichts brennt. 2: Der Kopf wird über die Reibfläche gerieben, dort wird es warm. 3: Der Kopf brennt. 4: Die Reibfläche ist weg, die Flamme brennt am Holz weiter."
+          en: "Four pictures. 1: a match lies next to the striking surface, nothing burns. 2: the head is rubbed across the striking surface, which gets warm there. 3: the head burns. 4: the striking surface is gone, the flame keeps burning on the wood."
+        caption:
+          de: "1 liegen · 2 reiben · 3 der Kopf brennt · 4 das Holz brennt weiter"
+          en: "1 lying · 2 striking · 3 the head burns · 4 the wood burns on"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC-BY-4.0
+      - type: text
+        text:
           de: |
-            **Streichholz:** Reiben macht warm. Diese Wärme ist der Anstoß, mit dem die Stoffe an der Reibfläche und
-            im Kopf zu reagieren beginnen. Danach brennt das Holz weiter, auch ohne Reiben.
+            Reiben macht warm. Diese Wärme ist der Anstoß, mit dem die Stoffe an der Reibfläche und im Kopf zu
+            reagieren beginnen. Danach brennt das Holz weiter, auch ohne Reiben.
 
             **Methan:** Ein Gemisch aus Methan und Luft kann sehr lange unverändert bleiben, obwohl beim Verbrennen
             Energie frei würde. Mache mit Gas keine Versuche.
@@ -71,8 +85,8 @@ blocks:
             Quellen: [Streichholz](https://de.wikipedia.org/wiki/Streichholz),
             [Aktivierungsenergie](https://de.wikipedia.org/wiki/Aktivierungsenergie) (Wikipedia).
           en: |
-            **Match:** rubbing makes things warm. This warmth is the push that lets the substances on the striking
-            surface and in the head start to react. Then the wood burns on without rubbing.
+            Rubbing makes things warm. This warmth is the push that lets the substances on the striking surface and
+            in the head start to react. Then the wood burns on without rubbing.
 
             **Methane:** a mixture of methane and air can stay unchanged for a very long time, although burning it
             would release energy. Do not experiment with gas.

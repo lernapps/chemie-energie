@@ -355,14 +355,14 @@ blocks:
           - answer: 1
             message:
               {
-                de: "Das ist die Aktivierungsenergie mit Katalysator. Gefragt ist, was insgesamt übrig ist.",
-                en: "That is the activation energy with catalyst. The question asks what is left over overall.",
+                de: "Das ist die Aktivierungsenergie mit Katalysator. Gefragt ist, was insgesamt frei wird.",
+                en: "That is the activation energy with catalyst. The question asks what is released overall.",
               }
           - answer: 4
             message:
               {
-                de: "Du hast vom Gipfel aus gemessen. Ein Teil davon ging vorher als Anstoß hinein.",
-                en: "You measured from the peak. Part of that went in first as the push.",
+                de: "Das ist eine Höhe oder der Weg vom Gipfel. Gefragt ist der Unterschied zwischen Start und Ziel.",
+                en: "That is a height or the way down from the peak. The question asks for the difference between start and finish.",
               }
           - answer: 2
             message:

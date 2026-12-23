@@ -340,7 +340,7 @@
                     "correct": false,
                     "info":
                       {
-                        "de": "Energie verschwindet nicht. Fass eine Lampe nach dem Leuchten an.",
+                        "de": "Energie verschwindet nicht. Denk daran, wie sich eine Lampe nach dem Leuchten anfühlt.",
                         "en": "Energy does not vanish. Think of how a lamp feels after shining.",
                       },
                   },
@@ -379,6 +379,14 @@
                       },
                   },
                   {
+                    "value": "(a.v - a.c) / a.k",
+                    "message":
+                      {
+                        "de": "Du hast den Rest durch den Faktor geteilt. Licht ist selbst auch eine Portion: Wie viele Portionen sind es zusammen?",
+                        "en": "You divided the rest by the factor. Light is a portion too: how many portions are there altogether?",
+                      },
+                  },
+                  {
                     "value": "a.l * a.k",
                     "message":
                       {
@@ -400,6 +408,17 @@
                   "de": "Zuerst: Wie viel wurde umgewandelt? Dann: in wie viele gleiche Portionen teilst du das?",
                   "en": "First: how much was converted? Then: into how many equal portions do you split it?",
                 },
+              "steps":
+                [
+                  {
+                    "de": "Umgewandelt wurden {{a.v}} − {{a.c}} Teile. Licht ist 1 Portion, Wärme sind {{a.k}} Portionen.",
+                    "en": "{{a.v}} − {{a.c}} parts were converted. Light is 1 portion, heat is {{a.k}} portions.",
+                  },
+                  {
+                    "de": "Teile den Rest durch die Zahl aller Portionen, also durch {{a.k}} + 1. Licht: {{answer}}.",
+                    "en": "Divide the rest by the number of all portions, that is by {{a.k}} + 1. Light: {{answer}}.",
+                  },
+                ],
             },
           ],
       },

@@ -54,15 +54,16 @@ Agenten erneut gegengeprüft** (auch nicht fachlich).
 ## Prüfung der Lernbarkeit
 
 Neuer Agent (`fable`), Bericht: `.vibe/lernpruefung.md` (Stand 3a982fd). Behoben, mit Tests, `lernapps check` und im
-Browser (360 px, de/en, geänderte Übungen richtig und falsch geklickt). Die Nachprüfung der behobenen Stellen steht
-**noch aus**.
+Browser (360 px, de/en, geänderte Übungen richtig und falsch geklickt). Nachprüfung (Stand 2fad715): F1–F3 und F5–F8 behoben, F4 teils. Danach
+behoben, aber **nicht noch einmal nachgeprüft**: F4 (Bildfolge), N1 (Wärmestrahlung erklärt, eigene Rückmeldung bei
+„thermisch“), N2 (Rechenweg), N3–N5.
 
 | Fund | Änderung |
 |---|---|
 | F1 Schlagwort-Übungen | neue Fälle: Das erste Schlagwort führt zur falschen Form; Schlagwort-Löser im Test |
 | F2 Abschreiben | vier neue Fälle, die nicht im Text stehen |
 | F3 Kapitel 1 ohne Schluss | zwei schwierigere Übungen (`wohin-die-sieben`, `licht-anteil`) und Rückblick |
-| F4 Reiben, Grenze des Kugelbilds | Reiben liefert Wärme als Anstoß; Kugel ist nur ein Bild. **Offen:** Bildfolge zum Streichholz (C-02 zeigt kein Streichholz) |
+| F4 Reiben, Grenze des Kugelbilds | Reiben liefert Wärme als Anstoß; Kugel ist nur ein Bild. eigene Bildfolge zum Streichholz (`streichholz-folge.svg`, nur zum Ansehen; C-02 zeigt kein Streichholz) |
 | F5 Kapitel 2 endet trivial | `ablauf` ersetzt durch `ea-endotherm`, `holzstoss`, `methan` |
 | F6 Warum schneller | zwei Sätze und `warum-schneller` |
 | F7 Merk-Aufgabe am Ende | `diagramm-vergleichen` mit Begründung, `kat-energie`, `kalter-katalysator` statt `kat-ablauf` |
