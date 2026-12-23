@@ -12,11 +12,11 @@ blocks:
       - type: text
         text:
           de: |
-            Sportplatz. In dein Notizheft „Wohin geht die Energie?“ kommt ein Versuch: Zwei Salze lösen sich in Wasser.
-            Erst schaust du zu, dann legst du fest, was du beobachtest.
+            Auf deinem Ausflug machst du am Sportplatz Halt. In dein Notizheft „Wohin geht die Energie?“ kommt ein Versuch:
+            Zwei Salze lösen sich in Wasser. Erst schaust du zu, dann legst du fest, was genau du beobachtest.
           en: |
-            Sports field. An experiment goes into your notebook “Where does the energy go?”: two salts dissolve in
-            water. First you watch, then you set what you are looking at.
+            On your trip you stop at a sports field. An experiment goes into your notebook “Where does the energy go?”: two
+            salts dissolve in water. First you watch, then you set what exactly you are looking at.
       - type: single-choice
         id: vorhersage
         text:

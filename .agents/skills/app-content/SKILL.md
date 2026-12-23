@@ -49,7 +49,7 @@ Kapitel `system`:
 
 ## Content structure
 
-- Lernseite: Einstieg (kurze Notizheft-Szene „Wohin geht die Energie?“, meist mit erster Aufgabe), Beobachten (Versuch),
+- Lernseite: Einstieg (holt ab, siehe „Einstiege“; meist mit erster Aufgabe), Beobachten (Versuch),
   Erklären (`definition`, `EnergieAnzeige`), Üben (mindestens vier Übungen, gemischt). Abschnitts-ids `einstieg`,
   `beobachten`, `erklaeren`, `uebung`; `energieformen` nutzt `messen`, `formen`, `uebung`, `umwandlung` und
   `erhaltung` beginnen bei `beobachten`.
@@ -57,6 +57,18 @@ Kapitel `system`:
 - Recap-Seite: `recap:` statt `competencies`, „Ich kann“-Satz, kurz, höchstens zwei `self-test`.
 - Die Dateien in `src/umwandeln/` sind im JSON-Stil geschrieben (gültiges YAML), die anderen im Blockstil.
 - Selbsteinschätzung: `selfAssessment` je `chapter.yaml`, zwei Übungen je Lernseite.
+
+## Einstiege
+
+Welt, Rolle, Ding, Frage, in kleinen Schritten vom Bekannten zum Neuen; geschrieben für jemanden, der die Seite
+zufällig öffnet. Die Geschichte: ein Ausflug mit Zelt am Sportplatz, du führst das Notizheft „Wohin geht die Energie?“.
+
+- Erste Lernseite (`energieformen`): führt Ausflug und Notizheft ein, drei bis fünf kurze Sätze.
+- Folgeseiten: ein bis zwei Sätze Anknüpfung („Auf deinem Ausflug … In dein Notizheft „Wohin geht die Energie?“
+  kommt …“), nicht als etwas Neues, aber auch ohne die anderen Seiten verständlich.
+- Neue Dinge und Wörter werden eingeführt, bevor sie benutzt werden. „Danach kannst du …“ steht nach der Welt.
+- Gefahrenhinweise bleiben beim Versuch. Der Einstieg verrät kein Ergebnis einer Vermutung.
+- Wiederholungsseiten (`recap`) bekommen keine Welt und keine Rolle.
 
 ## Terminology
 

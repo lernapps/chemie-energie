@@ -12,13 +12,16 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dem Sportplatz liegen zwei Beutel: ein Kältepack und ein Wärmebeutel. Unser Modell: Im Kältepack
-            löst sich Ammoniumchlorid, im Wärmebeutel Calciumchlorid (wasserfrei). Gekaufte Kältepacks enthalten oft
-            andere Stoffe wie Ammoniumnitrat oder Harnstoff. Das Lösen ist ein **Vorgang**, keine Reaktion.
+            Auf deinem Ausflug findest du am Sportplatz zwei Beutel: ein Kältepack, der von selbst kalt wird, und einen
+            Wärmebeutel, der warm wird. Für dein Notizheft „Wohin geht die Energie?“ willst du wissen, warum. Unser Modell:
+            Im Kältepack löst sich das Salz Ammoniumchlorid, im Wärmebeutel das Salz Calciumchlorid (wasserfrei). Gekaufte
+            Kältepacks enthalten oft andere Stoffe wie Ammoniumnitrat oder Harnstoff. Das Lösen ist ein **Vorgang**, keine
+            Reaktion.
           en: |
-            On the sports field lie two packs: a cold pack and a heat pack. Our model: ammonium chloride dissolves in the
-            cold pack, calcium chloride (anhydrous) in the heat pack. Bought cold packs often contain other substances such
-            as ammonium nitrate or urea. Dissolving is a **process**, not a reaction.
+            On your trip you find two packs at the sports field: a cold pack, which gets cold by itself, and a heat pack,
+            which gets warm. For your notebook “Where does the energy go?” you want to know why. Our model: the salt ammonium
+            chloride dissolves in the cold pack, the salt calcium chloride (anhydrous) in the heat pack. Bought cold packs
+            often contain other substances such as ammonium nitrate or urea. Dissolving is a **process**, not a reaction.
       - type: single-choice
         id: vorhersage-salz
         text:

@@ -12,11 +12,13 @@ blocks:
       - type: text
         text:
           de: |
-            Ins Notizheft „Wohin geht die Energie?“ kommen zwei Fälle vom Sportplatz: Ein Handwärmer wird warm, ein
-            Kältepack wird kalt. Du findest heraus, in welche Richtung die Energie geht.
+            Stell dir vor, du bist auf einem Ausflug am Sportplatz. In deinem Beutel liegen ein Handwärmer, der warm wird,
+            und ein Kältepack, der kalt wird. Beide Fälle kommen in dein Notizheft „Wohin geht die Energie?“: Du findest
+            heraus, in welche Richtung die Energie geht.
           en: |
-            Two cases from the sports field go into your notebook “Where does the energy go?”: a hand warmer gets
-            warm, a cold pack gets cold. You find out which way the energy goes.
+            Imagine you are on a trip, next to a sports field. In your bag are a hand warmer, which gets warm, and a cold
+            pack, which gets cold. Both cases go into your notebook “Where does the energy go?”: you find out which way the
+            energy goes.
       - type: single-choice
         id: geraet-waehlen
         text:
