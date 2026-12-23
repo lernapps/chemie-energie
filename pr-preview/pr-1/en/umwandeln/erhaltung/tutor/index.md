@@ -45,9 +45,11 @@ The total energy is the same before and after.
 
 Afterwards you can use the total to work out where the energy is after a conversion.
 
-In the evening you check your notebook: does anything get lost in a conversion? Count the parts before and after running a battery lamp. The numbers are made up. Measurements have shown again and again that the total stays the same. The picture only illustrates this rule.
+In the evening you check your notebook: does anything get lost in a conversion? Count the parts before and after running a battery lamp. The numbers are made up.
 
 Interactive: Chain with made-up numbers: before 10 parts chemical, after 2 parts chemical, 5 thermal, 3 radiation. Both totals are 10.
+
+Measurements have shown again and again that the total stays the same. The picture only illustrates this rule.
 
 ### The total stays
 

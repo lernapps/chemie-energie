@@ -133,15 +133,15 @@ Ins Notizheft kommt:
 
 ### Aufgabe warum-schneller
 
-- Aufgabe: Warum läuft die Reaktion mit Katalysator bei gleicher Temperatur schneller?
+- Aufgabe: Neuer Fall mit ausgedachten Werten: Die Aktivierungsenergie einer Reaktion ist 8 Teile, mit dem Katalysator X 5 Teile. Ein Zusammenstoß bringt 6 Teile Energie mit. Was gilt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er macht die Teilchen schneller, wie beim Erhitzen. – Die Temperatur ist gleich. Was ändert sich im Diagramm?
-  - ✗ Er liefert den Teilchen die Energie, um über den Berg zu kommen. – Dann wäre er danach verbraucht. Was sagt die Definition?
-  - ✗ Er senkt die Stufe der Produkte, deshalb geht es steiler bergab. – Vergleiche die Stufen der beiden Kurven.
-  - ✓ Mehr Teilchen haben genug Energie für den niedrigeren Berg. – Mehr Zusammenstöße führen zum Ziel.
-- Lösung: Mehr Teilchen haben genug Energie für den niedrigeren Berg.
-- Erklärung: Der Berg ist niedriger, also reicht die Energie bei mehr Zusammenstößen.
+  - ✗ Mit X klappt es, weil X die fehlenden 2 Teile dazugibt. – Ein Katalysator liefert keine Energie. Vergleiche die 6 Teile mit jedem der beiden Berge.
+  - ✗ Er führt mit und ohne X zum Ziel, mit X nur schneller. – Nicht jeder Zusammenstoß kommt über den Berg. Vergleiche die 6 Teile zuerst mit 8, dann mit 5.
+  - ✗ Er führt in beiden Fällen nicht zum Ziel, weil X nur die Produkte tiefer legt. – Ein Katalysator ändert die Stufe der Produkte nicht. Prüfe, welche Zahl sich mit X ändert.
+  - ✓ Nur mit X reicht seine Energie, um über den Berg zu kommen. – Du hast die Energie mit beiden Bergen verglichen.
+- Lösung: Nur mit X reicht seine Energie, um über den Berg zu kommen.
+- Erklärung: Ein Zusammenstoß führt nur zum Ziel, wenn seine Energie für den Berg reicht. Der Katalysator ändert den Berg, nicht die Teilchen.
 - Link: [../?via=tutor#warum-schneller](../?via=tutor#warum-schneller)
 
 ### Aufgabe ea-mit-kat

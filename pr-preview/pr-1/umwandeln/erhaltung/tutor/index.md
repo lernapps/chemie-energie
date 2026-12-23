@@ -45,9 +45,11 @@ Vorher und nachher ist die Summe der Energie gleich.
 
 Danach kannst du mit der Summe ausrechnen, wo die Energie nach einer Umwandlung steckt.
 
-Abends prüfst du dein Notizheft: Geht bei einer Umwandlung etwas verloren? Zähle die Teile vor und nach dem Betrieb einer Batterielampe. Die Zahlen sind ausgedacht. Messungen haben immer wieder ergeben, dass die Summe gleich bleibt. Das Bild zeigt diese Regel nur.
+Abends prüfst du dein Notizheft: Geht bei einer Umwandlung etwas verloren? Zähle die Teile vor und nach dem Betrieb einer Batterielampe. Die Zahlen sind ausgedacht.
 
 Interaktiv: Kette mit ausgedachten Zahlen: vorher 10 Teile chemisch, nachher 2 Teile chemisch, 5 Teile thermisch, 3 Teile Strahlung. Beide Summen sind 10.
+
+Messungen haben immer wieder ergeben, dass die Summe gleich bleibt. Das Bild zeigt diese Regel nur.
 
 ### Die Summe bleibt
 

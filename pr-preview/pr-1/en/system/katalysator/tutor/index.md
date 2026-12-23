@@ -134,15 +134,15 @@ For your notebook:
 
 ### Exercise warum-schneller
 
-- Task: Why does the reaction run faster with a catalyst at the same temperature?
+- Task: New case with made-up values: a reaction has an activation energy of 8 parts, with the catalyst X 5 parts. One collision brings 6 parts of energy. What is true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ It makes the particles faster, as heating does. – The temperature is the same. What changes in the diagram?
-  - ✗ It supplies the particles with the energy to get over the hill. – Then it would be used up. What does the definition say?
-  - ✗ It lowers the level of the products, so the way down is steeper. – Compare the levels of the two curves.
-  - ✓ More particles have enough energy for the lower hill. – More collisions get there.
-- Solution: More particles have enough energy for the lower hill.
-- Explanation: The hill is lower, so the energy is enough in more collisions.
+  - ✗ With X it works, because X adds the missing 2 parts. – A catalyst supplies no energy. Compare the 6 parts with each of the two hills.
+  - ✗ It gets there with and without X, only faster with X. – Not every collision gets over the hill. Compare the 6 parts first with 8, then with 5.
+  - ✗ It does not get there in either case, because X only lowers the products. – A catalyst does not change the level of the products. Check which number changes with X.
+  - ✓ Only with X is its energy enough to get over the hill. – You compared the energy with both hills.
+- Solution: Only with X is its energy enough to get over the hill.
+- Explanation: A collision only gets there if its energy is enough for the hill. The catalyst changes the hill, not the particles.
 - Link: [../?via=tutor#warum-schneller](../?via=tutor#warum-schneller)
 
 ### Exercise ea-mit-kat
