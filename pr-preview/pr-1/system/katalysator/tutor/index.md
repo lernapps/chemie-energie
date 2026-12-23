@@ -164,8 +164,8 @@ Ins Notizheft kommt:
 - Erklärung: Start minus Ziel: 4 − 1 = 3 Teile, mit und ohne Katalysator.
 - Tipp der App: Welche zwei Stellen sagen, was vorher und was nachher da ist?
 - Typische Fehler und was die App sagt:
-  - 1: Das ist die Aktivierungsenergie mit Katalysator. Gefragt ist, was insgesamt übrig ist.
-  - 4: Du hast vom Gipfel aus gemessen. Ein Teil davon ging vorher als Anstoß hinein.
+  - 1: Das ist die Aktivierungsenergie mit Katalysator. Gefragt ist, was insgesamt frei wird.
+  - 4: Das ist eine Höhe oder der Weg vom Gipfel. Gefragt ist der Unterschied zwischen Start und Ziel.
   - 2: Vergleiche nur die beiden Stufen, vorher und nachher.
 - Link: [../?via=tutor#kat-energie](../?via=tutor#kat-energie)
 

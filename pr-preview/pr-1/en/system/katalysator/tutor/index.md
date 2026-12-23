@@ -165,8 +165,8 @@ For your notebook:
 - Explanation: Start minus finish: 4 − 1 = 3 parts, with and without catalyst.
 - The app's hint: Which two points tell what is there before and after?
 - Typical mistakes and what the app says:
-  - 1: That is the activation energy with catalyst. The question asks what is left over overall.
-  - 4: You measured from the peak. Part of that went in first as the push.
+  - 1: That is the activation energy with catalyst. The question asks what is released overall.
+  - 4: That is a height or the way down from the peak. The question asks for the difference between start and finish.
   - 2: Compare only the two levels, before and after.
 - Link: [../?via=tutor#kat-energie](../?via=tutor#kat-energie)
 

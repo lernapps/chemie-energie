@@ -50,8 +50,12 @@ keines. Ins Notizheft kommt die Frage: Warum brennt nichts von selbst?
 
 ### Zwei Beobachtungen
 
-**Streichholz:** Reiben macht warm. Diese Wärme ist der Anstoß, mit dem die Stoffe an der Reibfläche und
-im Kopf zu reagieren beginnen. Danach brennt das Holz weiter, auch ohne Reiben.
+**Streichholz:** Sieh dir die vier Bilder der Reihe nach an. Sie sind nur zum Ansehen.
+
+Bild: Vier Bilder. 1: Ein Streichholz liegt neben der Reibfläche, nichts brennt. 2: Der Kopf wird über die Reibfläche gerieben, dort wird es warm. 3: Der Kopf brennt. 4: Die Reibfläche ist weg, die Flamme brennt am Holz weiter. Bildunterschrift: 1 liegen · 2 reiben · 3 der Kopf brennt · 4 das Holz brennt weiter
+
+Reiben macht warm. Diese Wärme ist der Anstoß, mit dem die Stoffe an der Reibfläche und im Kopf zu
+reagieren beginnen. Danach brennt das Holz weiter, auch ohne Reiben.
 
 **Methan:** Ein Gemisch aus Methan und Luft kann sehr lange unverändert bleiben, obwohl beim Verbrennen
 Energie frei würde. Mache mit Gas keine Versuche.

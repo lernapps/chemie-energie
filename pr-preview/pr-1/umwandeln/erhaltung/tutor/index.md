@@ -204,7 +204,7 @@ Nr. | v | c | s | Lösung | F1 | F2 | F3
   - ✓ Ein Teil ist noch in der Batterie, der Rest ist Wärme geworden. – So stimmt die Summe.
   - ✗ Der Strom hat 7 Teile aufgebraucht, bevor das Licht entstand. – Auch Strom verbraucht keine Energie, er überträgt sie. Wo ist sie jetzt?
   - ✗ Die 7 Teile waren nie da, die Batterie hatte nur 3 Teile. – Vorher wurden 10 Teile gezählt. Sie müssen nachher irgendwo sein.
-  - ✗ Das Licht hat die Batterie verlassen, der Rest ist verschwunden. – Energie verschwindet nicht. Fass eine Lampe nach dem Leuchten an.
+  - ✗ Das Licht hat die Batterie verlassen, der Rest ist verschwunden. – Energie verschwindet nicht. Denk daran, wie sich eine Lampe nach dem Leuchten anfühlt.
 - Lösung: Ein Teil ist noch in der Batterie, der Rest ist Wärme geworden.
 - Erklärung: Die Summe bleibt 10 Teile: Licht, Wärme und der Rest in der Batterie.
 - Link: [../?via=tutor#wohin-die-sieben](../?via=tutor#wohin-die-sieben)
@@ -214,28 +214,32 @@ Nr. | v | c | s | Lösung | F1 | F2 | F3
 - Aufgabe: „Ausgedachte Übungswerte: Die Batterie einer Lampe hat vorher {a.v} Teile Energie, nachher noch {a.c} Teile. Der Rest wird zu Licht und Wärme, und zwar {a.k}-mal so viel Wärme wie Licht. Wie viele Teile sind Licht?“
 - Antwortformat: eine Zahl eintippen (Teile)
 - Tipp der App: „Zuerst: Wie viel wurde umgewandelt? Dann: in wie viele gleiche Portionen teilst du das?“
+- Lösungsweg:
+  - Umgewandelt wurden {a.v} − {a.c} Teile. Licht ist 1 Portion, Wärme sind {a.k} Portionen.
+  - Teile den Rest durch die Zahl aller Portionen, also durch {a.k} + 1. Licht: {answer}.
 - Typische Fehler und was die App sagt:
   - F1: „Das sind Licht und Wärme zusammen. Wie teilt sich das auf?“
-  - F2: „Das ist die Wärme. Gefragt ist das Licht.“
-  - F3: „Das ist alles von vorher. Ein Teil steckt noch in der Batterie.“
+  - F2: „Du hast den Rest durch den Faktor geteilt. Licht ist selbst auch eine Portion: Wie viele Portionen sind es zusammen?“
+  - F3: „Das ist die Wärme. Gefragt ist das Licht.“
+  - F4: „Das ist alles von vorher. Ein Teil steckt noch in der Batterie.“
 - Link zu Nummer n: `../?licht-anteil=n&via=tutor#licht-anteil`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | a.v | a.c | a.k | Lösung | F1 | F2 | F3
-1 | 20 | 8 | 2 | 4 Teile | 12 | 8 | 20
-2 | 13 | 5 | 3 | 2 Teile | 8 | 6 | 13
-3 | 14 | 4 | 4 | 2 Teile | 10 | 8 | 14
-4 | 22 | 4 | 2 | 6 Teile | 18 | 12 | 22
-5 | 35 | 5 | 4 | 6 Teile | 30 | 24 | 35
-6 | 20 | 4 | 3 | 4 Teile | 16 | 12 | 20
-7 | 31 | 7 | 3 | 6 Teile | 24 | 18 | 31
-8 | 9 | 3 | 2 | 2 Teile | 6 | 4 | 9
-9 | 24 | 9 | 2 | 5 Teile | 15 | 10 | 24
-10 | 18 | 6 | 3 | 3 Teile | 12 | 9 | 18
-11 | 26 | 6 | 3 | 5 Teile | 20 | 15 | 26
-12 | 25 | 5 | 4 | 4 Teile | 20 | 16 | 25
-13 | 16 | 7 | 2 | 3 Teile | 9 | 6 | 16
-14 | 18 | 3 | 4 | 3 Teile | 15 | 12 | 18
-15 | 28 | 3 | 4 | 5 Teile | 25 | 20 | 28
+Nr. | a.v | a.c | a.k | Lösung | F1 | F2 | F3 | F4
+1 | 20 | 8 | 2 | 4 Teile | 12 | 6 | 8 | 20
+2 | 13 | 5 | 3 | 2 Teile | 8 | 2,666667 | 6 | 13
+3 | 14 | 4 | 4 | 2 Teile | 10 | 2,5 | 8 | 14
+4 | 22 | 4 | 2 | 6 Teile | 18 | 9 | 12 | 22
+5 | 35 | 5 | 4 | 6 Teile | 30 | 7,5 | 24 | 35
+6 | 20 | 4 | 3 | 4 Teile | 16 | 5,333333 | 12 | 20
+7 | 31 | 7 | 3 | 6 Teile | 24 | 8 | 18 | 31
+8 | 9 | 3 | 2 | 2 Teile | 6 | 3 | 4 | 9
+9 | 24 | 9 | 2 | 5 Teile | 15 | 7,5 | 10 | 24
+10 | 18 | 6 | 3 | 3 Teile | 12 | 4 | 9 | 18
+11 | 26 | 6 | 3 | 5 Teile | 20 | 6,666667 | 15 | 26
+12 | 25 | 5 | 4 | 4 Teile | 20 | 5 | 16 | 25
+13 | 16 | 7 | 2 | 3 Teile | 9 | 4,5 | 6 | 16
+14 | 18 | 3 | 4 | 3 Teile | 15 | 3,75 | 12 | 18
+15 | 28 | 3 | 4 | 5 Teile | 25 | 6,25 | 20 | 28
 ```

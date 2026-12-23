@@ -50,8 +50,12 @@ burning. The question for your notebook: why does nothing light by itself?
 
 ### Two observations
 
-**Match:** rubbing makes things warm. This warmth is the push that lets the substances on the striking
-surface and in the head start to react. Then the wood burns on without rubbing.
+**Match:** look at the four pictures in order. They are only for looking.
+
+Picture: Four pictures. 1: a match lies next to the striking surface, nothing burns. 2: the head is rubbed across the striking surface, which gets warm there. 3: the head burns. 4: the striking surface is gone, the flame keeps burning on the wood. Caption: 1 lying · 2 striking · 3 the head burns · 4 the wood burns on
+
+Rubbing makes things warm. This warmth is the push that lets the substances on the striking surface and
+in the head start to react. Then the wood burns on without rubbing.
 
 **Methane:** a mixture of methane and air can stay unchanged for a very long time, although burning it
 would release energy. Do not experiment with gas.

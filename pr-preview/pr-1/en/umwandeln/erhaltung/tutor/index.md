@@ -214,28 +214,32 @@ No. | v | c | s | Solution | F1 | F2 | F3
 - Task: „Made-up practice values: a lamp's battery has {a.v} parts of energy before and {a.c} parts afterwards. The rest becomes light and heat, {a.k} times as much heat as light. How many parts are light?“
 - Answer format: type a number (parts)
 - The app's hint: „First: how much was converted? Then: into how many equal portions do you split it?“
+- Steps of the solution:
+  - {a.v} − {a.c} parts were converted. Light is 1 portion, heat is {a.k} portions.
+  - Divide the rest by the number of all portions, that is by {a.k} + 1. Light: {answer}.
 - Typical mistakes and what the app says:
   - F1: „That is light and heat together. How does it split?“
-  - F2: „That is the heat. The question asks for the light.“
-  - F3: „That is everything from before. Part is still in the battery.“
+  - F2: „You divided the rest by the factor. Light is a portion too: how many portions are there altogether?“
+  - F3: „That is the heat. The question asks for the light.“
+  - F4: „That is everything from before. Part is still in the battery.“
 - Link to number n: `../?licht-anteil=n&via=tutor#licht-anteil`
-- Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
+- Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
 ```
-No. | a.v | a.c | a.k | Solution | F1 | F2 | F3
-1 | 20 | 8 | 2 | 4 parts | 12 | 8 | 20
-2 | 13 | 5 | 3 | 2 parts | 8 | 6 | 13
-3 | 14 | 4 | 4 | 2 parts | 10 | 8 | 14
-4 | 22 | 4 | 2 | 6 parts | 18 | 12 | 22
-5 | 35 | 5 | 4 | 6 parts | 30 | 24 | 35
-6 | 20 | 4 | 3 | 4 parts | 16 | 12 | 20
-7 | 31 | 7 | 3 | 6 parts | 24 | 18 | 31
-8 | 9 | 3 | 2 | 2 parts | 6 | 4 | 9
-9 | 24 | 9 | 2 | 5 parts | 15 | 10 | 24
-10 | 18 | 6 | 3 | 3 parts | 12 | 9 | 18
-11 | 26 | 6 | 3 | 5 parts | 20 | 15 | 26
-12 | 25 | 5 | 4 | 4 parts | 20 | 16 | 25
-13 | 16 | 7 | 2 | 3 parts | 9 | 6 | 16
-14 | 18 | 3 | 4 | 3 parts | 15 | 12 | 18
-15 | 28 | 3 | 4 | 5 parts | 25 | 20 | 28
+No. | a.v | a.c | a.k | Solution | F1 | F2 | F3 | F4
+1 | 20 | 8 | 2 | 4 parts | 12 | 6 | 8 | 20
+2 | 13 | 5 | 3 | 2 parts | 8 | 2.666667 | 6 | 13
+3 | 14 | 4 | 4 | 2 parts | 10 | 2.5 | 8 | 14
+4 | 22 | 4 | 2 | 6 parts | 18 | 9 | 12 | 22
+5 | 35 | 5 | 4 | 6 parts | 30 | 7.5 | 24 | 35
+6 | 20 | 4 | 3 | 4 parts | 16 | 5.333333 | 12 | 20
+7 | 31 | 7 | 3 | 6 parts | 24 | 8 | 18 | 31
+8 | 9 | 3 | 2 | 2 parts | 6 | 3 | 4 | 9
+9 | 24 | 9 | 2 | 5 parts | 15 | 7.5 | 10 | 24
+10 | 18 | 6 | 3 | 3 parts | 12 | 4 | 9 | 18
+11 | 26 | 6 | 3 | 5 parts | 20 | 6.666667 | 15 | 26
+12 | 25 | 5 | 4 | 4 parts | 20 | 5 | 16 | 25
+13 | 16 | 7 | 2 | 3 parts | 9 | 4.5 | 6 | 16
+14 | 18 | 3 | 4 | 3 parts | 15 | 3.75 | 12 | 18
+15 | 28 | 3 | 4 | 5 parts | 25 | 6.25 | 20 | 28
 ```
