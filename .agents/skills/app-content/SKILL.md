@@ -64,8 +64,11 @@ Welt, Rolle, Ding, Frage, in kleinen Schritten vom Bekannten zum Neuen; geschrie
 zufällig öffnet. Die Geschichte: ein Ausflug mit Zelt am Sportplatz, du führst das Notizheft „Wohin geht die Energie?“.
 
 - Erste Lernseite (`energieformen`): führt Ausflug und Notizheft ein, drei bis fünf kurze Sätze.
-- Folgeseiten: ein bis zwei Sätze Anknüpfung („Auf deinem Ausflug … In dein Notizheft „Wohin geht die Energie?“
-  kommt …“), nicht als etwas Neues, aber auch ohne die anderen Seiten verständlich.
+- Folgeseiten: möglichst ein bis zwei Sätze, „Auf einem Ausflug …“ (kein Vorwissen voraussetzen), dann „Ins Notizheft
+  „Wohin geht die Energie?“ kommt …“. „Stell dir vor“ / „Imagine“ steht nur auf der ersten Lernseite.
+- Satzbau: ein Gedanke je Satz, höchstens etwa 15 Wörter; ein neues Wort bekommt einen eigenen Satz, keinen Einschub;
+  höchstens zwei neue Wörter. Gestrichene Erklärungen wandern dorthin, wo sie gebraucht werden.
+- Überschriften des Einstiegs fragen und verraten nichts.
 - Neue Dinge und Wörter werden eingeführt, bevor sie benutzt werden. „Danach kannst du …“ steht nach der Welt.
 - Gefahrenhinweise bleiben beim Versuch. Der Einstieg verrät kein Ergebnis einer Vermutung.
 - Wiederholungsseiten (`recap`) bekommen keine Welt und keine Rolle.

@@ -7,18 +7,16 @@ competencies: [aktivierungsenergie]
 blocks:
   - type: section
     id: einstieg
-    title: { de: Ohne Anstoß passiert nichts, en: Without a push nothing happens }
+    title: { de: Warum brennt nichts?, en: Why is nothing burning? }
     blocks:
       - type: text
         text:
           de: |
-            Auf deinem Ausflug sitzt du abends vor dem Zelt. Deine Streichhölzer liegen seit Wochen in der Schachtel, Luft
-            ist genug da, trotzdem brennt keines. In dein Notizheft „Wohin geht die Energie?“ kommt die Frage: Warum brennt
-            nichts von selbst?
+            Auf einem Ausflug liegen deine Streichhölzer in der Schachtel. Luft ist genug da. Trotzdem brennt keines.
+            Ins Notizheft „Wohin geht die Energie?“ kommt: Warum brennt nichts von selbst?
           en: |
-            On your trip you sit in front of the tent in the evening. Your matches have been in the box for weeks, there is
-            plenty of air, yet none is burning. A question goes into your notebook “Where does the energy go?”: why does
-            nothing light by itself?
+            On a trip your matches are in their box. There is plenty of air. Yet none of them is burning.
+            Into the notebook “Where does the energy go?” goes: why does nothing light by itself?
       - type: single-choice
         id: anstoss
         text:
@@ -107,7 +105,7 @@ blocks:
       - type: text
         text:
           de: |
-            Stell dir eine Kugel vor einem Berg vor. Rechts liegt das Tal tiefer, aber von allein rollt sie nicht
+            Denk an eine Kugel vor einem Berg. Rechts liegt das Tal tiefer, aber von allein rollt sie nicht
             hinüber. Erst musst du sie auf den Gipfel schieben. Danach rollt sie selbst.
 
             Die Kugel ist nur ein Bild für die Energie der Stoffe. Im Glas rollt nichts.

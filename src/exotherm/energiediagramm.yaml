@@ -12,13 +12,17 @@ blocks:
       - type: text
         text:
           de: |
-            Auf deinem Ausflug sitzt du abends vor dem Zelt. In deiner Jacke wird ein Handwärmer warm, ein kleiner Beutel
-            zum Fingerwärmen. In dein Notizheft „Wohin geht die Energie?“ kommt heute eine besondere Zeichnung: ein
-            Energiediagramm. Du lernst, es zu lesen und seine Schritte zu planen.
+            Auf einem Ausflug wärmt ein Handwärmer in deiner Jacke deine Finger.
+            Ins Notizheft „Wohin geht die Energie?“ kommt dazu ein Energiediagramm.
+            Diese Zeichnung zeigt, ob Stoffe Energie abgeben oder aufnehmen.
+
+            Danach kannst du ein Energiediagramm lesen und seine Schritte planen.
           en: |
-            On your trip you sit in front of the tent in the evening. A hand warmer, a small pouch for warming your fingers,
-            gets warm in your jacket. Today a special drawing goes into your notebook “Where does the energy go?”: an energy
-            diagram. You will learn to read it and to plan its steps.
+            On a trip, a hand warmer in your jacket warms your fingers.
+            Into the notebook “Where does the energy go?” goes an energy diagram of it.
+            This drawing shows whether substances give off or take up energy.
+
+            Afterwards you can read an energy diagram and plan its steps.
       - type: single-choice
         id: woher-warm
         text:
@@ -36,7 +40,7 @@ blocks:
             correct: false
             info:
               { de: "Dann würde sich deine Hand eher kälter anfühlen.", en: Then your hand would rather feel colder. }
-          - text: { de: "Energie geht vom Gemisch zur Hand.", en: Energy goes from the mixture to your hand. }
+          - text: { de: "Energie geht von den Stoffen zur Hand.", en: Energy goes from the substances to your hand. }
             correct: true
             info:
               {

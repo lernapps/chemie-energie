@@ -12,16 +12,11 @@ blocks:
       - type: text
         text:
           de: |
-            Auf deinem Ausflug findest du am Sportplatz zwei Beutel: ein Kältepack, der von selbst kalt wird, und einen
-            Wärmebeutel, der warm wird. Für dein Notizheft „Wohin geht die Energie?“ willst du wissen, warum. Unser Modell:
-            Im Kältepack löst sich das Salz Ammoniumchlorid, im Wärmebeutel das Salz Calciumchlorid (wasserfrei). Gekaufte
-            Kältepacks enthalten oft andere Stoffe wie Ammoniumnitrat oder Harnstoff. Das Lösen ist ein **Vorgang**, keine
-            Reaktion.
+            Auf einem Ausflug findest du zwei Beutel: Einer wird von selbst kalt, der andere warm.
+            Ins Notizheft „Wohin geht die Energie?“ kommt: Warum?
           en: |
-            On your trip you find two packs at the sports field: a cold pack, which gets cold by itself, and a heat pack,
-            which gets warm. For your notebook “Where does the energy go?” you want to know why. Our model: the salt ammonium
-            chloride dissolves in the cold pack, the salt calcium chloride (anhydrous) in the heat pack. Bought cold packs
-            often contain other substances such as ammonium nitrate or urea. Dissolving is a **process**, not a reaction.
+            On a trip you find two packs: one gets cold by itself, the other warm.
+            Into the notebook “Where does the energy go?” goes: why?
       - type: single-choice
         id: vorhersage-salz
         text:
@@ -52,9 +47,19 @@ blocks:
       - type: text
         text:
           de: |
+            Der kalte Beutel heißt Kältepack, der warme Wärmebeutel. Unser Modell dafür sind zwei Salze.
+            Im Kältepack löst sich Ammoniumchlorid. Im Wärmebeutel löst sich Calciumchlorid (wasserfrei).
+            Gekaufte Kältepacks enthalten oft andere Stoffe, etwa Ammoniumnitrat oder Harnstoff.
+            Das Lösen ist ein **Vorgang**, keine Reaktion.
+
             Im Versuch von vorhin (Beispielwerte) sank die Temperatur mit Ammoniumchlorid von 20 °C auf 15 °C. Mit
             Calciumchlorid stieg sie von 20 °C auf 33 °C.
           en: |
+            The cold one is called a cold pack, the warm one a heat pack. Our model for them is two salts.
+            In the cold pack, ammonium chloride dissolves. In the heat pack, calcium chloride (anhydrous) dissolves.
+            Bought cold packs often contain other substances, such as ammonium nitrate or urea.
+            Dissolving is a **process**, not a reaction.
+
             In the experiment before (example values) the temperature dropped from 20 °C to 15 °C with ammonium
             chloride. With calcium chloride it rose from 20 °C to 33 °C.
   - type: section
