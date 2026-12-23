@@ -1,35 +1,47 @@
-// Entwurf der Komponente EnergieAnzeige: reines Modell ohne Abhängigkeiten.
+// Logik der Komponente EnergieAnzeige: reines Modell ohne Abhängigkeiten.
 // Aus den Props und dem Schritt entsteht eine Liste von Formen (viewBox 360 breit).
 
 export type Art = "kette" | "stufen" | "berg" | "katalysator" | "system";
 export type Energieform = "chemisch" | "thermisch" | "elektrisch" | "strahlung";
 export type Anteil = { form: Energieform; name: string; wert: number };
 export type Teil =
-  | "ausgang" | "produkt" | "pfeil" | "berg" | "aktivierung" | "kugel-start" | "kugel-oben"
-  | "kugel-ziel" | "katalysator" | "grenze" | "fluss" | "zaehler";
+  | "ausgang"
+  | "produkt"
+  | "pfeil"
+  | "berg"
+  | "aktivierung"
+  | "kugel-start"
+  | "kugel-oben"
+  | "kugel-ziel"
+  | "katalysator"
+  | "grenze"
+  | "fluss"
+  | "zaehler";
 export type Schritt = { satz: string; zeigt: Teil[] };
 
 export type Props = {
   art: Art;
   ebene: string;
   schritte: Schritt[];
-  vorher?: Anteil[];
-  nachher?: Anteil[];
-  summe?: string; // Ergänzung zum Planentwurf: Name des Zählers
-  einheit?: string; // Ergänzung zum Planentwurf: z. B. „kJ“
-  achse?: string;
-  ausgang?: string;
-  produkt?: string;
-  lage?: "tiefer" | "hoeher";
-  aktivierung?: string;
-  ohneName?: string;
-  mitName?: string;
-  system?: string;
-  umgebung?: string;
-  richtung?: "abgabe" | "aufnahme";
+  vorher?: Anteil[] | undefined;
+  nachher?: Anteil[] | undefined;
+  summe?: string | undefined; // Name des Zählers
+  einheit?: string | undefined; // Einheit der Werte, z. B. „Teile“
+  zurueck: string; // Beschriftung der Knöpfe
+  weiter: string;
+  achse?: string | undefined;
+  ausgang?: string | undefined;
+  produkt?: string | undefined;
+  lage?: "tiefer" | "hoeher" | undefined;
+  aktivierung?: string | undefined;
+  ohneName?: string | undefined;
+  mitName?: string | undefined;
+  system?: string | undefined;
+  umgebung?: string | undefined;
+  richtung?: "abgabe" | "aufnahme" | undefined;
 };
 
-export type Form = { teil?: Teil; klasse: string } & (
+export type Form = { teil?: Teil | undefined; klasse: string } & (
   | { typ: "text"; x: number; y: number; text: string; anker?: "start" | "middle" | "end"; dreh?: number }
   | { typ: "pfad"; d: string }
   | { typ: "rechteck"; x: number; y: number; b: number; h: number }
@@ -86,8 +98,14 @@ export function hoehen(lage: "tiefer" | "hoeher") {
   return { ausgang, produkt, ohne, mit };
 }
 
-const text = (x: number, y: number, t: string, klasse = "schrift", anker: "start" | "middle" | "end" = "middle", teil?: Teil): Form =>
-  ({ typ: "text", x, y, text: t, klasse, anker, teil });
+const text = (
+  x: number,
+  y: number,
+  t: string,
+  klasse = "schrift",
+  anker: "start" | "middle" | "end" = "middle",
+  teil?: Teil,
+): Form => ({ typ: "text", x, y, text: t, klasse, anker, teil });
 const pfad = (d: string, klasse: string, teil?: Teil): Form => ({ typ: "pfad", d, klasse, teil });
 
 /** Pfeil mit gefüllter Spitze, ohne <marker> (keine IDs, die sich auf einer Seite doppeln). */
@@ -106,7 +124,11 @@ function zeichen(form: Energieform, x: number, y: number, teil: Teil): Form {
   if (form === "chemisch") return { typ: "kreis", x, y, r: 6, klasse: k, teil };
   if (form === "elektrisch") return { typ: "rechteck", x: x - 6, y: y - 6, b: 12, h: 12, klasse: k, teil };
   if (form === "thermisch") return pfad(`M${x} ${y - 7}L${x + 7} ${y + 6}L${x - 7} ${y + 6}Z`, k, teil);
-  return pfad(`M${x} ${y - 8}L${x + 3} ${y - 3}L${x + 8} ${y}L${x + 3} ${y + 3}L${x} ${y + 8}L${x - 3} ${y + 3}L${x - 8} ${y}L${x - 3} ${y - 3}Z`, k, teil);
+  return pfad(
+    `M${x} ${y - 8}L${x + 3} ${y - 3}L${x + 8} ${y}L${x + 3} ${y + 3}L${x} ${y + 8}L${x - 3} ${y + 3}L${x - 8} ${y}L${x - 3} ${y - 3}Z`,
+    k,
+    teil,
+  );
 }
 
 function kette(p: Props): Bild {
@@ -121,7 +143,9 @@ function kette(p: Props): Bild {
       formen.push(text(x + 76, y + 23, `${t.wert} ${p.einheit}`, "schrift fett", "middle", teil));
       formen.push(text(x + 68, y + 46, t.name, "schrift klein", "middle", teil));
     });
-    formen.push(text(x + 68, hoehe - 14, `${p.summe}: ${summeVon(a)} ${p.einheit}`, "schrift fett", "middle", "zaehler"));
+    formen.push(
+      text(x + 68, hoehe - 14, `${p.summe}: ${summeVon(a)} ${p.einheit}`, "schrift fett", "middle", "zaehler"),
+    );
   };
   spalte(p.vorher!, 4, "ausgang");
   formen.push(...pfeil(148, 40 + (n * 66) / 2 - 4, 212, 40 + (n * 66) / 2 - 4, "pfeil"));
@@ -129,7 +153,11 @@ function kette(p: Props): Bild {
   return { breite: 360, hoehe, formen };
 }
 
-const AX = 40, A_ENDE = 130, GIPFEL = 205, P_ANF = 280, P_ENDE = 350;
+const AX = 40,
+  A_ENDE = 130,
+  GIPFEL = 205,
+  P_ANF = 280,
+  P_ENDE = 350;
 
 export function kurve(ya: number, yp: number, yg: number): string {
   return `M${A_ENDE} ${ya}C${A_ENDE + 35} ${ya} ${GIPFEL - 35} ${yg} ${GIPFEL} ${yg}C${GIPFEL + 35} ${yg} ${P_ANF - 35} ${yp} ${P_ANF} ${yp}`;
@@ -161,11 +189,25 @@ function diagramm(p: Props): Bild {
     formen.push(pfad(kurve(h.ausgang, h.produkt, h.mit), "linie mit", "katalysator"));
     formen.push(...pfeil(GIPFEL + 16, h.ausgang, GIPFEL + 16, h.mit + 2, "katalysator", "linie mit"));
     formen.push(pfad(`M50 282h34`, "linie", "berg"), text(92, 287, p.ohneName!, "schrift klein", "start", "berg"));
-    formen.push(pfad(`M50 304h34`, "linie mit", "katalysator"), text(92, 309, p.mitName!, "schrift klein", "start", "katalysator"));
+    formen.push(
+      pfad(`M50 304h34`, "linie mit", "katalysator"),
+      text(92, 309, p.mitName!, "schrift klein", "start", "katalysator"),
+    );
   }
-  const kugel = (x: number, y: number, teil: Teil): Form => ({ typ: "kreis", x, y: y - 10, r: 9, klasse: "kugel", teil });
+  const kugel = (x: number, y: number, teil: Teil): Form => ({
+    typ: "kreis",
+    x,
+    y: y - 10,
+    r: 9,
+    klasse: "kugel",
+    teil,
+  });
   if (p.art === "berg")
-    formen.push(kugel(108, h.ausgang, "kugel-start"), kugel(GIPFEL, h.ohne, "kugel-oben"), kugel(302, h.produkt, "kugel-ziel"));
+    formen.push(
+      kugel(108, h.ausgang, "kugel-start"),
+      kugel(GIPFEL, h.ohne, "kugel-oben"),
+      kugel(302, h.produkt, "kugel-ziel"),
+    );
   return { breite: 360, hoehe, formen };
 }
 
@@ -178,8 +220,13 @@ function system(p: Props): Bild {
     pfad("M140 100V190Q140 200 150 200H210Q220 200 220 190V100", "linie"),
     pfad("M141 140H219", "hilfe"),
   ];
-  for (const [innen, aussen] of [[132, 50], [228, 310]] as const)
-    formen.push(...(aus ? pfeil(innen, 150, aussen, 150, "fluss", "fluss") : pfeil(aussen, 150, innen, 150, "fluss", "fluss")));
+  for (const [innen, aussen] of [
+    [132, 50],
+    [228, 310],
+  ] as const)
+    formen.push(
+      ...(aus ? pfeil(innen, 150, aussen, 150, "fluss", "fluss") : pfeil(aussen, 150, innen, 150, "fluss", "fluss")),
+    );
   return { breite: 360, hoehe: 240, formen };
 }
 

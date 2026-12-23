@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+# Gerüst: Die Seite beginnt später mit der Messung (C-02, Handwärmer und Thermometer); Stelle offen.
+title: { de: Energieformen, en: Forms of energy }
+description: { de: Diese Seite ist noch im Aufbau., en: This page is still being built. }
+competencies: [energieformen-unterscheiden]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Im Aufbau, en: Under construction }
+    blocks:
+      - type: single-choice
+        id: platzhalter
+        text: { de: Ist diese Seite schon fertig?, en: Is this page finished? }
+        explanation: { de: Die Seite ist noch ein Platzhalter., en: The page is still a placeholder. }
+        options:
+          - text: { de: Nein, en: "No" }
+            correct: true
+            info: { de: "Richtig: Hier kommt noch der Inhalt.", en: "Right: the content is still to come." }
+          - text: { de: Ja, en: "Yes" }
+            correct: false
+            info: { de: "Lies den Titel des Abschnitts.", en: "Read the title of the section." }

@@ -2,9 +2,9 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: chemie-energie, first version
@@ -41,23 +41,27 @@ endotherm im Energiediagramm dar und erklären, warum eine Reaktion einen Ansto�
 - „Wärmekissen“: in Kapitel 1 und 2 ist es der Eisenpulver-Handwärmer (chemische Reaktion). In Kapitel 3 ist es ein
   Beutel, in dem sich Calciumchlorid löst. Das Knick-Kissen mit Natriumacetat ist Kristallisation, keine Reaktion und
   kein Lösen; höchstens als Gegenbeispiel (Quellen: Notes „Geprüfte Aussagen“).
+- Auflagen 1–5 des Orchestrators zu Recherche und Plan (Commit ad2fc16), gelten vor dem Plantext:
+  1. Regeln §6: kein Push auf `main`, kein Veröffentlichen, keine Pages, kein Katalogeintrag; Ende ist der PR
+     `work` → `main`. Die Aufgaben der Phase Commit zu Pages, Veröffentlichen, Listing und Push auf `main` werden mit
+     `plan skip "Regeln §6"` übergangen. Nach der Musterseite prüft ein frischer Agent, dann ohne Halt weiter (sein
+     Checkpoint ist durch Nachtrag 1 und diese Auflage beantwortet). Zwei frische Schlussprüfungen.
+  2. Kapitel 1 beginnt mit einer Messung (C-02: Handwärmer und Thermometer), nicht mit Sortieren.
+  3. Systemgrenze ist eine Festlegung: System = reagierende oder sich lösende Stoffe. Die Rückmeldung nennt eine
+     andere Wahl nicht physikalisch falsch, sondern „nicht die Festlegung dieser App“. Begründung in den PR.
+  4. Chemische Energie nie dem Wachs allein zuschreiben: immer „Wachs und Sauerstoff zusammen“ (ebenso bei anderen
+     Verbrennungen).
+  5. Magnesium mit Salzsäure und H₂O₂ mit Braunstein nur zeigen: keine Mengen, keine Anleitung.
 - Das Lösen eines Salzes heißt „Vorgang“, nicht „Reaktion“ (guess; die Karte nennt es „Lösen eines Salzes“).
 
 ## Notes
 
 ### Stand der Einrichtung (2026-12-23) — zuerst lesen
 
-- Erledigt: `lernapps init`, `update`, `skills --archetype explainer`, LICENSE, Branch `work`, dieser Plan.
-- **Offen: `create`.** Es gibt noch kein `src/`. `create` verweigerte mit: „the plan … is in the phase explore: the
-  creator must confirm the plan first. Work through Explore and Plan with the creator; the Plan phase ends with phase:
-  code, then create the app“. Die zwei Checkpoints (research, Plan) brauchen eine Antwort des Menschen oder eine
-  ausdrückliche Freigabe des Auftraggebers. Keine Antwort erfinden. Explore ist bis auf den Checkpoint abgehakt; die
-  Arbeit der Phase Plan steht (Content method, Code-Aufgaben, Skizzen), ihre Häkchen gehen erst nach dem ersten
-  Checkpoint. Vorlage für den Menschen: `.vibe/freigabe.md` (die zwei Sätze zur App stehen dort).
-- Darum meldet `lernapps check` jetzt „cannot run vp“ (die Laufzeit kommt erst mit `create` und `npm install`).
-- Danach: `create`, `npm install`, in `src/app.yaml` Format 2, `strand: chemie/energie`, `[de, en]` setzen, den
-  Platzhalter ersetzen. `create` legt `.agents/skills/app-content/SKILL.md` an und verweigert, wenn es schon da ist
-  (darum vorher kein `update` mehr).
+- Erledigt: Recherche und Plan genehmigt (Auflagen unter Key decisions), `create`, Grundgerüst (Format 2,
+  `chemie/energie`, de+en, ein Platzhalterkapitel `umwandeln`), Komponente `src/components/EnergieAnzeige.*`.
+- Als Nächstes: Content-Guide (`.agents/skills/app-content/SKILL.md`), dann die Musterseite.
+- C-02 fehlt noch in `vorgaben`: Stellen offen lassen.
 
 ### Befehle (in /home/user/chemie-energie)
 
@@ -211,9 +215,10 @@ Weitere:
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Genehmigt vom Orchestrator im Auftrag des Menschen (Regeln, Nachtrag 1), mit Auflagen 1–5.
 
 ### Answers
 
@@ -243,22 +248,26 @@ Quelle der Antworten ist der Auftrag (Issue #427, regeln.md); nachgefragt wurde 
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Genehmigt vom Orchestrator im Auftrag des Menschen (Regeln, Nachtrag 1), mit Auflagen 1–5.
 
 ### Content method
+
+Zahlen in `EnergieAnzeige` sind keine Messwerte: Die Seiten nennen sie „Beispielzahlen“ und rechnen in „Teilen“,
+nicht in erfundenen kJ, solange kein Wert belegt ist.
 
 #### Seitenbau
 
@@ -271,7 +280,8 @@ Taschenlampe; Sportplatz: Kältepack; Auto: Abgaskatalysator), erzählt als kurz
 
 #### Je Seite: Versuch/Bild · Komponente · Übungen (IDs)
 
-`umwandeln/energieformen` — Kapiteleinstieg Versuch Kerze/Wunderkerze (eigene SVG; C-02 hat dafür kein Teil).
+`umwandeln/energieformen` — Kapiteleinstieg ist eine Messung: Handwärmer und Thermometer (**Stelle offen: C-02**);
+erst danach Kerze/Wunderkerze (eigene SVG) und das Zuordnen.
 - `formen-zuordnen` matching Alltagsfall ↔ Energieform; `form-erkennen` generated aus `src/data/energiefaelle.yaml`;
   `gespeichert` single-choice (wo steckt die Energie vor dem Anzünden?); `formen-wahr` multiple-choice.
 
@@ -282,10 +292,10 @@ Taschenlampe; Sportplatz: Kältepack; Auto: Abgaskatalysator), erzählt als kurz
 `umwandeln/erhaltung` — `EnergieAnzeige art="kette"` mit Energiezähler; Versuch Handwärmer mit Thermometer
 (**Stelle offen: C-02**).
 - `rest-berechnen` generated (chemisch vorher = chemisch in den Produkten + thermisch + Strahlung; einen Anteil
-  berechnen, kJ, ganze Zahlen);
+  berechnen, in Teilen, ganze Zahlen);
   `summe-lesen` number mit figure; `verbraucht` single-choice; `erhaltung-wahr` true-false.
 
-`exotherm/exotherm-endotherm` — Versuch mit Thermometer: Magnesium in verdünnter Salzsäure (wird warm), Natron und
+`exotherm/exotherm-endotherm` — Versuch mit Thermometer: Magnesium in verdünnter Salzsäure (nur zeigen, keine Mengen, keine Anleitung; wird warm), Natron und
 Citronensäure in Wasser (wird kalt); „zu Hause“ nur Brausepulver in Wasser. **Stelle offen: C-02**
 (`gefaess` reagenzglas/becherglas, `geraete: [thermometer]`; Sicherheit schutzbrille, Gefahren nach GESTIS).
 - `geraet-waehlen` single-choice (vor dem Versuch: womit prüfst du?); `thermometer-ablesen` number mit figure
@@ -298,7 +308,7 @@ Citronensäure in Wasser (wird kalt); „zu Hause“ nur Brausepulver in Wasser.
   (Schritte beim Zeichnen, ohne Zahlen in den Optionen).
 
 `exotherm/aktivierungsenergie` — Streichholz reiben (SVG), Wunderkerze; `EnergieAnzeige art="berg"` mit Kugel.
-- `berg-markieren` matching mit `labelled-figure` (Pfeile A bis C); `ea-ablesen` number mit figure (Skala in kJ,
+- `berg-markieren` matching mit `labelled-figure` (Pfeile A bis C); `ea-ablesen` number mit figure (Skala in Teilen,
   Ablenker: Höhe ab Produkten oder ab null); `anstoss` single-choice (Anstoß und trotzdem exotherm);
   `ablauf` ordering.
 
@@ -313,7 +323,7 @@ Citronensäure in Wasser (wird kalt); „zu Hause“ nur Brausepulver in Wasser.
   `temperaturaenderung` number; `erklaerung` single-choice; `pack-waehlen` multiple-choice.
 
 `system/katalysator` — Wasserstoffperoxid mit Braunstein, Glimmspan (**Stelle offen: C-02**, nur zeigen, keine
-Mengen); `EnergieAnzeige art="katalysator"`; Alltagsfall Autoabgaskatalysator.
+Mengen, keine Anleitung); `EnergieAnzeige art="katalysator"`; Alltagsfall Autoabgaskatalysator.
 - `diagramm-vergleichen` single-choice mit figure; `bleibt-gleich` multiple-choice; `ea-mit-kat` number mit figure;
   `kat-oder-nicht` generated; `ablauf` ordering.
 
@@ -332,7 +342,7 @@ regeln.md Abschnitt 4.
 | Exotherm/endotherm | zwei Temperaturen → Einordnung (`messungen.yaml`) | steigt = exotherm · vertauscht → „Wohin ging die Energie: in die Umgebung oder aus ihr?“ |
 | Diagramm | Messung → Diagramm; variiert: Fall, Reihenfolge | Produkte tiefer bei Erwärmung · höher → „Wer Energie abgibt, hat danach weniger“ |
 | Aktivierungsenergie | Höhe ablesen; variiert: Skala | Gipfel − Ausgang · Gipfel − Produkt, Gipfel − 0 → „Wo startet die Kugel?“ |
-| System/Umgebung | Gegenstand zuordnen, Pfeil bestimmen | Wasser = Umgebung · System → „Was reagiert oder löst sich?“ |
+| System/Umgebung | Gegenstand zuordnen, Pfeil bestimmen | Wasser = Umgebung · System → „Festlegung: System ist, was reagiert oder sich löst“ (nicht „physikalisch falsch“) |
 | Lösungswärme | Temperaturen → Abgabe/Aufnahme (`salze.yaml`) | wärmer = Abgabe · Aufnahme → „Wer wird warm, System oder Umgebung?“ |
 | Katalysator | zwei Kurven vergleichen | Berg niedriger, Stufen gleich · Produkte tiefer, Katalysator weg → „Vergleiche Anfang und Ende beider Kurven“ |
 
@@ -342,13 +352,13 @@ Recap-Seiten: Selbsttest · lesen, antworten · „bereit“ · Notizheft wird a
 
 | Seite | Einstieg | Wechsel | Lohn | Geschichte → weiter |
 |---|---|---|---|---|
-| energieformen | Zeltdinge sortieren | Bild, zuordnen, lesen | du benennst vier Formen | Nachricht vom Zeltabend → was wird aus was? |
+| energieformen | Handwärmer messen | ablesen, Bild, zuordnen | du benennst vier Formen | Nachricht vom Zeltabend → was wird aus was? |
 | umwandlung | Kette für die Kerze raten | Kette schalten, ordnen | erste eigene Kette | Kerze, Handwärmer, Taschenlampe → geht etwas verloren? |
 | erhaltung | „Ist die Energie weg?“ | Zähler, rechnen, urteilen | Bilanz geht auf; Rückblick Kapitel 1 | Kerze abgebrannt → warm oder kalt? |
 | exotherm-endotherm | Messgerät wählen | Versuch, ablesen, einordnen | du entscheidest aus Messwerten | Handwärmer und Kältepack → wie zeichnet man das? |
 | energiediagramm | zwei Stufen deuten | schalten, beschriften, ordnen | eigenes Diagramm in Schritten | Skizze ins Notizheft → warum brennt nichts von selbst? |
 | aktivierungsenergie | „Warum brennt das Streichholz nicht?“ | Berg schalten, markieren, ablesen | Diagramm mit Berg; Rückblick Kapitel 2 | Zeltabend: Kerze anzünden → wo fließt die Energie hin? |
-| system-umgebung | Was gehört zum System? | zuordnen, Pfeil, urteilen | Grenze selbst gezogen | Sportplatz: Kältepack → warum wird er kalt? |
+| system-umgebung | Was gehört zum System? | zuordnen, Pfeil, urteilen | festgelegte Grenze angewendet | Sportplatz: Kältepack → warum wird er kalt? |
 | loesungswaerme | Vorhersage wärmer/kälter | messen, rechnen, erklären | zwei Salze gedeutet | Kältepack und Wärmebeutel → geht es auch leichter über den Berg? |
 | katalysator | zwei Kurven vergleichen | Versuch ansehen, ablesen, ordnen | das Diagramm ist vollständig; Rückblick | Auto auf der Heimfahrt → Notizheft zugeklappt |
 
@@ -359,7 +369,7 @@ Skizzen: `.vibe/sketches/`.
 `src/data/{energiefaelle,messungen,salze}.yaml`. Bilder als eigene SVG in `src/images/` (`source: eigene Zeichnung`,
 `licence: CC-BY-4.0`); Übungen können keine Komponente zeigen, sie brauchen ein `figure`/`labelled-figure`.
 
-#### Komponente `EnergieAnzeige` (Entwurf)
+#### Komponente `EnergieAnzeige` (gebaut)
 
 Dateien `src/components/EnergieAnzeige.{vue,ts,test.ts}`. Nur Anzeige (kein `answer`), Bedienung „Zurück“/„Nächster
 Schritt“ wie C-02. Block: `type: vue-component`, `component: EnergieAnzeige`, `props`, `nojs` (je Sprache).
@@ -373,6 +383,8 @@ defineProps<{
   ebene: string;                              // Marke, z. B. „Stoff“
   schritte: { satz: string; zeigt: Teil[] }[];
   vorher?: Anteil[]; nachher?: Anteil[];      // kette; Zähler = Summen, müssen gleich sein
+  summe?: string; einheit?: string;           // kette: Name des Zählers, Einheit
+  zurueck: string; weiter: string;            // Beschriftung der Knöpfe
   achse?: string;                             // „Energie“
   ausgang?: string; produkt?: string;         // Namen der Stufen
   lage?: "tiefer" | "hoeher";                 // Produkte gegenüber Ausgangsstoffen
@@ -382,8 +394,8 @@ defineProps<{
 }>();
 ```
 
-Ausbaustufen: `kette` → `stufen` → `berg` → `katalysator` → `system`; nur bauen, was die nächste Seite braucht
-(Musterseite: `stufen`). Regeln aus components.md: `string` ist Lerntext je Sprache, Typen lokal deklarieren, nur
+Alle fünf `art` sind gebaut, mit Tests der Logik; noch auf keiner Seite eingesetzt. Ungeprüft: Vorlesesoftware,
+Breite langer Beschriftungen. Zahlen sind Beispielzahlen (`einheit`: „Teile“), keine Messwerte. Regeln aus components.md: `string` ist Lerntext je Sprache, Typen lokal deklarieren, nur
 `--page-*`-Farben plus Fachfarben mit zweitem Merkmal (Form/Text), ≤20 kB gzip, Ziele ≥44 px, 360 px, Dunkelmodus,
 Satz `aria-live`, keine Überschriften, Test für die Logik (Summen, Teile je `art`).
 
@@ -406,7 +418,7 @@ Karte; Muster der Musterseite; `npx vp build`, `lernapps check`, Commit.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -425,7 +437,15 @@ Karte; Muster der Musterseite; `npx vp build`, `lernapps check`, Commit.
 - [ ] Kapitel 2: exotherm-endotherm und aktivierungsenergie; EnergieAnzeige art berg.
 - [ ] Kapitel 3 system: Recap und drei Seiten; EnergieAnzeige art system und katalysator.
 - [ ] VersuchAnzeige (C-02) aus chemie-stoffe übernehmen und offene Versuchsstellen füllen, sobald sie gemeldet ist.
-<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
+- [ ] Auflage 2: Kapitel 1 beginnt mit der Messung (C-02, Handwärmer und Thermometer), nicht mit Sortieren; Stelle offen lassen, bis C-02 in vorgaben ist.
+- [ ] Auflage 3: Systemgrenze als Festlegung bauen (System = reagierende oder sich lösende Stoffe); Rückmeldungen nennen eine andere Wahl nicht physikalisch falsch; Begründung in den PR.
+- [ ] Auflage 4: alle Seiten, Übungen, nojs und Komponententexte in de und en prüfen: chemische Energie gehört zu Wachs und Sauerstoff zusammen (ebenso andere Verbrennungen).
+- [ ] Auflage 5: Magnesium mit Salzsäure und H2O2 mit Braunstein nur zeigen: keine Mengen, keine Anleitung.
+- [ ] Vor dem PR: GESTIS-Angaben, H-Sätze und alle Zahlenwerte an der Quelle belegen oder streichen; Ergebnis im PR.
+- [ ] Schlussprüfung 1: ein frischer Agent ohne Vorwissen als Kind der Zielstufe, Deutsch und Englisch; Funde beheben.
+- [ ] Schlussprüfung 2: ein frischer Agent ohne Vorwissen fachlich (Chemie, Sicherheit, Bildrechte); Funde beheben.
+- [ ] Regeln §6: PR work → main mit allen Kapiteln, Funden und Ungeprüftem öffnen. Ende: kein Push auf main, kein Veröffentlichen, keine Pages, kein Katalogeintrag, kein Merge.
+<!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

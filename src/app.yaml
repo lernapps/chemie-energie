@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/energie
+title: { de: Energie bei chemischen Reaktionen, en: Energy in chemical reactions }
+intro:
+  de: Wohin geht die Energie, wenn Stoffe reagieren?
+  en: Where does the energy go when substances react?
+languages: [de, en]
+chapters: [umwandeln]
