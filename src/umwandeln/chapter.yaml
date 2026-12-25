@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Energie wandelt sich um, en: Energy changes form }
+pages: [energieformen, das-brauchst-du, umwandlung, erhaltung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /umwandeln/energieformen/#form-erkennen
+        - /umwandeln/energieformen/#formen-zuordnen
+    - exercises:
+        - /umwandeln/umwandlung/#umwandlung-zuordnen
+        - /umwandeln/umwandlung/#gartenlampe
+    - exercises:
+        - /umwandeln/erhaltung/#fehlender-balken
+        - /umwandeln/erhaltung/#handy-warm

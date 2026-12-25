@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Das brauchst du", "en": "What you need" },
+  "description":
+    {
+      "de": "Kurz wiederholt: Woran erkennst du eine chemische Reaktion?",
+      "en": "A short review: how do you recognise a chemical reaction?",
+    },
+  "recap": "chemie/kennzeichen-chemischer-reaktionen",
+  "blocks":
+    [
+      {
+        "type": "text",
+        "text":
+          {
+            "de": "Kannst du das schon? Ich kann an Beobachtungen erkennen, dass eine chemische Reaktion abgelaufen ist.\n\nZeichen dafür sind zum Beispiel eine neue Farbe, ein Gas, Licht oder Wärme. Sicher ist es, wenn neue Stoffe mit anderen Eigenschaften entstanden sind.",
+            "en": "Can you do this already? I can tell from observations that a chemical reaction has taken place.\n\nSigns are for example a new colour, a gas, light or heat. You can be sure when new substances with other properties have formed.",
+          },
+      },
+      {
+        "type": "self-test",
+        "question":
+          { "de": "Wo ist eine chemische Reaktion abgelaufen?", "en": "Where has a chemical reaction taken place?" },
+        "options":
+          [
+            {
+              "text": { "de": "Eis schmilzt zu Wasser.", "en": "Ice melts into water." },
+              "correct": false,
+              "info":
+                {
+                  "de": "Es bleibt derselbe Stoff, nur fest oder flüssig.",
+                  "en": "It is the same substance, only solid or liquid.",
+                },
+            },
+            {
+              "text": { "de": "Eine Kerze brennt.", "en": "A candle burns." },
+              "correct": true,
+              "info":
+                {
+                  "de": "Aus Wachs und Sauerstoff entstehen neue Stoffe.",
+                  "en": "New substances form from wax and oxygen.",
+                },
+            },
+          ],
+      },
+    ],
+}

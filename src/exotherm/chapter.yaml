@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Exotherm, endotherm und der Anstoß", en: "Exothermic, endothermic and the push" }
+pages: [exotherm-endotherm, energiediagramm, aktivierungsenergie]
+selfAssessment:
+  pages:
+    - exercises:
+        - /exotherm/exotherm-endotherm/#thermometer-ablesen
+        - /exotherm/exotherm-endotherm/#einordnen
+    - exercises:
+        - /exotherm/energiediagramm/#diagramm-waehlen
+        - /exotherm/energiediagramm/#zeichnen-schritte
+    - exercises:
+        - /exotherm/aktivierungsenergie/#ea-ablesen
+        - /exotherm/aktivierungsenergie/#holzstoss

@@ -1,0 +1,363 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Die Aktivierungsenergie, en: Activation energy }
+description:
+  de: Warum viele Reaktionen erst einen Anstoß brauchen, als Berg im Energiediagramm.
+  en: Why many reactions first need a push, shown as a hill in the energy diagram.
+competencies: [aktivierungsenergie]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Warum brennt nichts?, en: Why is nothing burning? }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Streichhölzer liegen monatelang in der Schachtel. Luft ist genug da.
+            Trotzdem brennt keines. Warum nicht?
+          en: |
+            Matches lie in their box for months. There is plenty of air.
+            Yet none of them burns. Why not?
+      - type: single-choice
+        id: anstoss
+        text:
+          de: Ein brennendes Streichholz gibt Energie ab. Warum muss man es trotzdem erst reiben?
+          en: A burning match gives off energy. Why do you still have to strike it first?
+        options:
+          - text: { de: "Weil die Verbrennung endotherm ist.", en: Because burning is endothermic. }
+            correct: false
+            info:
+              de: Die Flamme wärmt die Umgebung, also wird insgesamt Energie abgegeben. Ein Anstoß ändert das nicht.
+              en: The flame warms the surroundings, so energy is given off overall. A push does not change that.
+          - text:
+              {
+                de: "Weil das Reiben alle Energie für die Flamme liefert.",
+                en: Because rubbing supplies all the energy of the flame.,
+              }
+            correct: false
+            info:
+              de: Die Flamme brennt weiter, wenn du längst nicht mehr reibst. Ihre Energie kommt aus den Stoffen.
+              en: The flame keeps burning long after you stop rubbing. Its energy comes from the substances.
+          - text:
+              {
+                de: "Weil die Reaktion zuerst Energie braucht, um zu starten.",
+                en: Because the reaction first needs energy to start.,
+              }
+            correct: true
+            info:
+              de: Erst der Anstoß, dann läuft die Reaktion und gibt mehr Energie ab, als der Anstoß gebracht hat.
+              en: First the push, then the reaction runs and gives off more energy than the push supplied.
+          - text:
+              { de: "Weil vorher keine Luft an das Streichholz kommt.", en: Because no air reaches the match before. }
+            correct: false
+            info:
+              de: In der Schachtel ist auch Luft. Daran liegt es nicht.
+              en: There is air in the box too. That is not the reason.
+        explanation:
+          de: Viele Reaktionen brauchen einen Anstoß, auch exotherme.
+          en: Many reactions need a push, exothermic ones too.
+  - type: section
+    id: beobachten
+    title: { de: Zwei Beobachtungen, en: Two observations }
+    blocks:
+      - type: text
+        text:
+          de: "**Streichholz:** Sieh dir die vier Bilder der Reihe nach an. Sie sind nur zum Ansehen."
+          en: "**Match:** look at the four pictures in order. They are only for looking."
+      - type: figure
+        image: images/streichholz-folge.svg
+        alt:
+          de: "Vier Bilder. 1: Ein Streichholz liegt neben der Reibfläche, nichts brennt. 2: Der Kopf wird über die Reibfläche gerieben, dort wird es warm. 3: Der Kopf brennt. 4: Die Reibfläche ist weg, die Flamme brennt am Holz weiter."
+          en: "Four pictures. 1: a match lies next to the striking surface, nothing burns. 2: the head is rubbed across the striking surface, which gets warm there. 3: the head burns. 4: the striking surface is gone, the flame keeps burning on the wood."
+        caption:
+          de: "1 liegen · 2 reiben · 3 der Kopf brennt · 4 das Holz brennt weiter"
+          en: "1 lying · 2 striking · 3 the head burns · 4 the wood burns on"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |
+            Reiben macht warm. Diese Wärme ist der Anstoß, mit dem die Stoffe an der Reibfläche und im Kopf zu
+            reagieren beginnen. Danach brennt das Holz weiter, auch ohne Reiben.
+
+            **Methan:** Ein Gemisch aus Methan und Luft kann sehr lange unverändert bleiben, obwohl beim Verbrennen
+            Energie frei würde. Mache mit Gas keine Versuche.
+
+            Quellen: [Streichholz](https://de.wikipedia.org/wiki/Streichholz),
+            [Aktivierungsenergie](https://de.wikipedia.org/wiki/Aktivierungsenergie) (Wikipedia).
+          en: |
+            Rubbing makes things warm. This warmth is the push that lets the substances on the striking surface and
+            in the head start to react. Then the wood burns on without rubbing.
+
+            **Methane:** a mixture of methane and air can stay unchanged for a very long time, although burning it
+            would release energy. Do not experiment with gas.
+
+            Sources (in German): [match](https://de.wikipedia.org/wiki/Streichholz),
+            [activation energy](https://de.wikipedia.org/wiki/Aktivierungsenergie) (Wikipedia).
+  - type: section
+    id: erklaeren
+    title: { de: Der Berg im Diagramm, en: The hill in the diagram }
+    blocks:
+      - type: definition
+        term: { de: Aktivierungsenergie, en: Activation energy }
+        explanation:
+          de: "Die Energie, die die **Ausgangsstoffe** (vorher) zuerst bekommen müssen, damit die Reaktion zu den **Produkten** (nachher) starten kann."
+          en: "The energy the **reactants** (before) must first receive so that the reaction to the **products** (after) can start."
+      - type: text
+        text:
+          de: |
+            Denk an eine Kugel vor einem Berg. Rechts liegt das Tal tiefer, aber von allein rollt sie nicht
+            hinüber. Erst musst du sie auf den Gipfel schieben. Danach rollt sie selbst.
+
+            Die Kugel ist nur ein Bild für die Energie der Stoffe. Im Glas rollt nichts.
+
+            So ist es bei einer **exothermen** Reaktion (sie gibt Energie an die Umgebung ab): Der Anstoß hebt die
+            Stoffe auf den Berg. Läuft die Reaktion, liefert sie oft selbst die Energie für die nächsten Teile.
+          en: |
+            Picture a ball in front of a hill. The valley on the right is lower, but the ball does not roll over by
+            itself. First you push it to the top. Then it rolls on its own.
+
+            The ball is only a picture for the energy of the substances. Nothing rolls in the glass.
+
+            An **exothermic** reaction (it gives energy to the surroundings) is like that: the push lifts the
+            substances up the hill. Once running, it often supplies the energy for the next portions itself.
+      - type: vue-component
+        component: EnergieAnzeige
+        props:
+          art: berg
+          ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+          achse: { de: Energie, en: Energy }
+          ausgang: { de: Ausgangsstoffe, en: Reactants }
+          produkt: { de: Produkte, en: Products }
+          aktivierung: { de: Aktivierungsenergie, en: Activation energy }
+          lage: tiefer
+          zurueck: { de: Zurück, en: Back }
+          weiter: { de: Nächster Schritt, en: Next step }
+          schritte:
+            - satz: { de: "Die Kugel liegt bei den Ausgangsstoffen.", en: "The ball rests at the reactants." }
+              zeigt: [ausgang, kugel-start]
+            - satz: { de: "Zwischen Start und Ziel liegt ein Berg.", en: "A hill lies between start and finish." }
+              zeigt: [berg]
+            - satz:
+                de: "Der Anstoß hebt die Kugel hinauf. Diese Höhe ab dem Start ist die Aktivierungsenergie."
+                en: "The push lifts the ball up. This height from the start is the activation energy."
+              zeigt: [aktivierung, kugel-oben]
+            - satz:
+                de: "Die Kugel rollt tiefer als der Start. Insgesamt wird Energie frei."
+                en: "The ball rolls down below the start. Overall, energy is released."
+              zeigt: [produkt, pfeil, kugel-ziel]
+        nojs:
+          de: "Diagramm (Stoffe): Von der Stufe der Ausgangsstoffe geht es über einen Berg zur tieferen Stufe der Produkte. Die Höhe vom Start bis zum Gipfel ist die Aktivierungsenergie."
+          en: "Diagram (substance level): from the level of the reactants over a hill down to the lower level of the products. The height from the start to the top is the activation energy."
+  - type: section
+    id: uebung
+    title: { de: Üben, en: Practise }
+    blocks:
+      - type: matching
+        id: berg-markieren
+        text: { de: Was bedeuten die Buchstaben?, en: What do the letters stand for? }
+        material:
+          - type: labelled-figure
+            image: images/berg-leer.svg
+            legend: false
+            alt:
+              de: "Energiediagramm mit Berg. A an der Stufe links, B am Pfeil von dieser Höhe zum Gipfel, C an der tiefen Stufe rechts, D am Pfeil von der Höhe links hinunter nach rechts."
+              en: "Energy diagram with a hill. A at the level on the left, B at the arrow from that height to the top, C at the low level on the right, D at the arrow from the left height down on the right."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC-BY-4.0
+            labels:
+              - { marker: A, x: 22, y: 58, text: { de: Ausgangsstoffe, en: Reactants } }
+              - { marker: B, x: 50, y: 37, text: { de: Aktivierungsenergie, en: activation energy } }
+              - { marker: C, x: 79, y: 81, text: { de: Produkte, en: Products } }
+              - { marker: D, x: 84, y: 62, text: { de: insgesamt frei, en: released overall } }
+        pairsFrom: material
+        hint:
+          {
+            de: "Wo beginnt jeder Pfeil, und wohin zeigt er?",
+            en: "Where does each arrow start, and where does it point?",
+          }
+        explanation:
+          de: Die Aktivierungsenergie führt hinauf, die insgesamt freie Energie ist der Unterschied der beiden Stufen.
+          en: The activation energy leads up, the energy released overall is the difference between the two levels.
+      - type: number
+        id: ea-ablesen
+        text:
+          de: Wie groß ist die Aktivierungsenergie in diesem Diagramm (in Teilen)?
+          en: How large is the activation energy in this diagram (in parts)?
+        material:
+          - type: figure
+            image: images/berg-skala.svg
+            alt:
+              de: "Energiediagramm mit Skala von 0 bis 7. Die linke Stufe liegt bei 4, der Gipfel bei 7, die rechte Stufe bei 1."
+              en: "Energy diagram with a scale from 0 to 7. The left level is at 4, the top at 7, the right level at 1."
+            caption: { de: "Energie in Teilen (Beispielzahlen).", en: "Energy in parts (example numbers)." }
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC-BY-4.0
+        answer: 3
+        tolerance: 0
+        unit: { de: Teile, en: parts }
+        mistakes:
+          - answer: 7
+            message:
+              de: "Du hast ab null gemessen. Wo startet die Kugel?"
+              en: "You measured from zero. Where does the ball start?"
+          - answer: 6
+            message:
+              de: "Du hast ab den Produkten gemessen. Wo startet die Kugel?"
+              en: "You measured from the products. Where does the ball start?"
+        hint: { de: "Vergleiche den Start mit dem Gipfel.", en: Compare the start with the top. }
+        explanation:
+          de: "Gipfel minus Start: 7 − 4 = 3 Teile."
+          en: "Top minus start: 7 − 4 = 3 parts."
+      - type: number
+        id: ea-endotherm
+        text:
+          de: Diese Reaktion ist endotherm. Wie groß ist ihre Aktivierungsenergie (in Teilen)?
+          en: This reaction is endothermic. How large is its activation energy (in parts)?
+        material:
+          - type: figure
+            image: images/berg-endotherm.svg
+            alt:
+              de: "Energiediagramm mit Skala von 0 bis 7. Die linke Stufe liegt bei 2, der Gipfel bei 6, die rechte Stufe bei 4."
+              en: "Energy diagram with a scale from 0 to 7. The left level is at 2, the top at 6, the right level at 4."
+            caption: { de: "Energie in Teilen (Beispielzahlen).", en: "Energy in parts (example numbers)." }
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC-BY-4.0
+        answer: 4
+        tolerance: 0
+        unit: { de: Teile, en: parts }
+        mistakes:
+          - answer: 6
+            message:
+              {
+                de: "Du hast ab null gemessen. Wo startet die Reaktion?",
+                en: "You measured from zero. Where does the reaction start?",
+              }
+          - answer: 2
+            message:
+              de: "Das ist der Abstand zwischen zwei anderen Stellen. Welche Höhe muss zuerst überwunden werden?"
+              en: "That is the distance between two other points. Which height has to be overcome first?"
+        hint:
+          {
+            de: "Der Berg zählt vom Start bis zum höchsten Punkt.",
+            en: "The hill counts from the start to the highest point.",
+          }
+        explanation:
+          de: "Gipfel minus Start: 6 − 2 = 4 Teile. Auch endotherme Reaktionen haben diesen Berg."
+          en: "Top minus start: 6 − 2 = 4 parts. Endothermic reactions have this hill too."
+      - type: single-choice
+        id: holzstoss
+        text:
+          de: Ein Lagerfeuer wird nur an einer Stelle angezündet. Warum brennt später der ganze Holzstoß?
+          en: A campfire is lit in one place only. Why does the whole pile of wood burn later?
+        options:
+          - text:
+              {
+                de: "Das brennende Holz gibt genug Energie ab, um das nächste Holz über den Berg zu bringen.",
+                en: "The burning wood gives off enough energy to get the next wood over the hill.",
+              }
+            correct: true
+            info: { de: "Jede Portion ist der Anstoß für die nächste.", en: "Each portion is the push for the next." }
+          - text:
+              {
+                de: "Die Flamme des Streichholzes wandert durch den ganzen Holzstoß mit.",
+                en: "The flame of the match travels along through the whole pile.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Streichholz ist längst abgebrannt. Woher kommt die Energie jetzt?",
+                en: "The match burnt out long ago. Where does the energy come from now?",
+              }
+          - text:
+              {
+                de: "Nach dem ersten Anzünden braucht das übrige Holz keine Aktivierungsenergie mehr.",
+                en: "After the first lighting the rest of the wood needs no activation energy.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch das übrige Holz hat den Berg vor sich. Wer hebt es hinauf?",
+                en: "The rest of the wood still has the hill ahead. Who lifts it up?",
+              }
+          - text:
+              {
+                de: "Die Verbrennung nimmt Energie aus der Luft auf und wird dadurch immer schneller.",
+                en: "Burning takes up energy from the air and so gets faster and faster.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Verbrennung ist exotherm. In welche Richtung geht die Energie?",
+                en: "Burning is exothermic. Which way does the energy go?",
+              }
+        explanation:
+          de: Eine exotherme Reaktion kann selbst die Aktivierungsenergie für die nächsten Teile liefern.
+          en: An exothermic reaction can supply the activation energy for the next portions itself.
+      - type: multiple-choice
+        id: methan
+        text:
+          de: Methan und Luft sind gemischt. Lange passiert nichts, obwohl beim Verbrennen Energie frei würde. Was stimmt?
+          en: Methane and air are mixed. Nothing happens for a long time, although burning would release energy. What is true?
+        options:
+          - text:
+              {
+                de: "Den Teilchen fehlt zuerst die Aktivierungsenergie.",
+                en: "The particles first lack the activation energy.",
+              }
+            correct: true
+            info: { de: "Der Berg liegt noch vor ihnen.", en: "The hill is still ahead of them." }
+          - text:
+              {
+                de: "Ein Funke kann genügen, weil die Reaktion dann selbst weiter Energie liefert.",
+                en: "One spark can be enough, because the reaction then supplies energy itself.",
+              }
+            correct: true
+            info: { de: "Deshalb ist das Gemisch gefährlich.", en: "That is why the mixture is dangerous." }
+          - text:
+              {
+                de: "Weil nichts passiert, ist die Reaktion endotherm.",
+                en: "Since nothing happens, the reaction is endothermic.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ob etwas von allein startet, sagt nichts über die beiden Stufen.",
+                en: "Whether it starts by itself says nothing about the two levels.",
+              }
+          - text:
+              {
+                de: "Die Produkte liegen im Diagramm höher als die Ausgangsstoffe.",
+                en: "In the diagram the products are higher than the reactants.",
+              }
+            correct: false
+            info:
+              {
+                de: "Beim Verbrennen wird Energie frei. Wo liegen dann die Produkte?",
+                en: "Burning releases energy. Where are the products then?",
+              }
+        hint:
+          {
+            de: "Trenne zwei Fragen: Wie hoch ist der Berg? Wo liegt das Ziel?",
+            en: "Separate two questions: how high is the hill? Where is the finish?",
+          }
+        explanation:
+          de: Der Berg erklärt das Warten, die tiefere Stufe der Produkte die frei werdende Energie.
+          en: The hill explains the waiting, the lower level of the products the energy released.
+  - type: section
+    id: rueckblick
+    title: { de: Rückblick, en: Looking back }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ins Notizheft kommt:
+
+            - **Exotherm:** Energie geht an die Umgebung, die Produkte liegen tiefer.
+            - **Endotherm:** Energie kommt aus der Umgebung, die Produkte liegen höher. Manchmal musst du dafür dauernd heizen.
+            - **Aktivierungsenergie:** der Berg vom Start bis zum Gipfel. Auch exotherme Reaktionen haben ihn oft.
+          en: |
+            For your notebook:
+
+            - **Exothermic:** energy goes to the surroundings, the products are lower.
+            - **Endothermic:** energy comes from the surroundings, the products are higher. Sometimes you have to keep heating for it.
+            - **Activation energy:** the hill from the start to the top. Exothermic reactions often have it too.

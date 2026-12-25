@@ -1,0 +1,313 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Exotherm und endotherm, en: Exothermic and endothermic }
+description:
+  de: Mit dem Thermometer entscheiden, ob Stoffe Energie abgeben oder aufnehmen.
+  en: Use a thermometer to decide whether substances give off or take up energy.
+competencies: [exotherm-und-endotherm]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Warm oder kalt?, en: Warm or cold? }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Im Rucksack liegen ein Handwärmer und ein Kältepack.
+            Benutzt du sie, wird der eine warm und das andere kalt.
+            In welche Richtung geht dabei jeweils die Energie?
+          en: |
+            A hand warmer and a cold pack lie in your rucksack.
+            When you use them, one gets warm and the other cold.
+            Which way does the energy go in each case?
+      - type: single-choice
+        id: geraet-waehlen
+        text:
+          de: Zwei Stoffe reagieren im Glas, ohne dass du heizt. Womit prüfst du, ob dabei Wärme abgegeben oder aufgenommen wird?
+          en: Two substances react in a glass without any heating. What do you use to check whether heat is given off or taken up?
+        options:
+          - text: { de: Mit einer Waage, en: With a balance }
+            correct: false
+            info:
+              de: Eine Waage zeigt die Masse. Über Wärme sagt sie nichts.
+              en: A balance shows mass. It tells you nothing about heat.
+          - text: { de: "Mit einem Thermometer, vorher und nachher", en: "With a thermometer, before and after" }
+            correct: true
+            info:
+              de: Die Änderung der Temperatur zeigt, ob Wärme an die Umgebung ging oder von dort kam.
+              en: The change in temperature shows whether heat went to the surroundings or came from there.
+          - text: { de: "Mit einem Thermometer, nur am Ende", en: "With a thermometer, only at the end" }
+            correct: false
+            info:
+              de: Ein einzelner Wert zeigt keine Änderung. Du weißt nicht, wo du gestartet bist.
+              en: A single value shows no change. You do not know where you started.
+          - text: { de: Mit einer Stoppuhr, en: With a stopwatch }
+            correct: false
+            info:
+              de: Die Stoppuhr zeigt, wie lange etwas dauert, nicht wohin die Energie geht.
+              en: A stopwatch shows how long something takes, not where the energy goes.
+        explanation:
+          de: Miss die Temperatur vorher und nachher und vergleiche.
+          en: Measure the temperature before and after and compare.
+  - type: section
+    id: beobachten
+    title: { de: Zwei Versuche, en: Two experiments }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Schau nur zu. Die Temperaturen in den Bildern sind **Beispielwerte**, keine Messungen.
+
+            **Versuch 1:** Magnesium in verdünnter Salzsäure.
+          en: |
+            Only watch. The temperatures in the pictures are **example values**, not measurements.
+
+            **Experiment 1:** magnesium in dilute hydrochloric acid.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete: [thermometer]
+          sicherheit: [schutzbrille, handschuhe, ghs02, ghs05, ghs07]
+          skala: { von: 0, bis: 40 }
+          texte:
+            bild:
+              de: "Versuch im Reagenzglas mit Thermometer. Was man sieht, steht im Satz darunter."
+              en: "Experiment in a test tube with a thermometer. The sentence below says what you see."
+            ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              schutzbrille:
+                { de: "Schutzbrille tragen: Säure kann die Augen schädigen", en: "Wear goggles: acid can harm eyes" }
+              handschuhe: { de: "Schutzhandschuhe tragen", en: "Wear protective gloves" }
+              ghs02: { de: "Magnesium und Wasserstoff: entzündbar", en: "Magnesium and hydrogen: flammable" }
+              ghs05: { de: "Salzsäure: kann Metalle angreifen", en: "Hydrochloric acid: may corrode metals" }
+              ghs07:
+                {
+                  de: "Salzsäure: reizt Haut, Augen und Atemwege",
+                  en: "Hydrochloric acid: irritates skin, eyes and airways",
+                }
+            thermometer: { de: "Thermometer: {t} °C", en: "Thermometer: {t} °C" }
+          schritte:
+            - satz:
+                de: "Im Glas ist eine farblose Flüssigkeit. Das Thermometer zeigt 20 °C."
+                en: "There is a colourless liquid in the tube. The thermometer shows 20 °C."
+              inhalt: { fluessig: 0.6, farbe: farblos }
+              stand: { thermometer: 20 }
+            - satz:
+                de: "Magnesium kommt dazu. Gasblasen (Wasserstoff) steigen auf, das Thermometer steigt auf 31 °C."
+                en: "Magnesium is added. Bubbles of gas (hydrogen) rise, the thermometer climbs to 31 °C."
+              inhalt: { fluessig: 0.6, farbe: farblos, feststoff: grau, blasen: true }
+              stand: { thermometer: 31 }
+        nojs:
+          de: "Versuch (Stoffe), nur zum Ansehen: Magnesium kommt in verdünnte Salzsäure. Gasblasen (Wasserstoff) steigen auf, die Temperatur steigt (Beispielwerte: 20 °C auf 31 °C). Schutzbrille und Handschuhe tragen. Magnesium und Wasserstoff sind entzündbar, Salzsäure reizt Haut, Augen und Atemwege und kann Metalle angreifen."
+          en: "Experiment (substance level), watch only: magnesium is added to dilute hydrochloric acid. Bubbles of gas (hydrogen) rise, the temperature rises (example values: 20 °C to 31 °C). Wear goggles and gloves. Magnesium and hydrogen are flammable, hydrochloric acid irritates skin, eyes and airways and may corrode metals."
+      - type: text
+        text:
+          de: |
+            Quellen (in Deutsch): [Magnesium und Säure](https://www.seilnacht.com/versuche/ch_verd.pdf),
+            [exotherm (Tafelbild)](https://www.lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2004/fb2/modul3/2/23_ta/23_tafelbild_li.pdf),
+            [Brausepulver](https://de.wikipedia.org/wiki/Brausepulver).
+
+            **Versuch 2:** Natron und Citronensäure in Wasser.
+          en: |
+            Sources (in German): [magnesium and acid](https://www.seilnacht.com/versuche/ch_verd.pdf),
+            [exothermic (board notes)](https://www.lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2004/fb2/modul3/2/23_ta/23_tafelbild_li.pdf),
+            [sherbet powder](https://de.wikipedia.org/wiki/Brausepulver).
+
+            **Experiment 2:** baking soda and citric acid in water.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [thermometer]
+          sicherheit: [schutzbrille, ghs07]
+          skala: { von: 0, bis: 40 }
+          texte:
+            bild:
+              de: "Versuch im Becherglas mit Thermometer. Was man sieht, steht im Satz darunter."
+              en: "Experiment in a beaker with a thermometer. The sentence below says what you see."
+            ebene: { de: "Ebene: Stoffe", en: "Level: substances" }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs07: { de: "Citronensäure: reizt Augen und Atemwege", en: "Citric acid: irritates eyes and airways" }
+            thermometer: { de: "Thermometer: {t} °C", en: "Thermometer: {t} °C" }
+          schritte:
+            - satz:
+                de: "Im Glas ist Wasser. Das Thermometer zeigt 20 °C."
+                en: "There is water in the glass. The thermometer shows 20 °C."
+              inhalt: { fluessig: 0.6, farbe: wasser }
+              stand: { thermometer: 20 }
+            - satz:
+                de: "Natron und Citronensäure kommen dazu. Es sprudelt, das Thermometer sinkt auf 14 °C."
+                en: "Baking soda and citric acid are added. It fizzes, the thermometer drops to 14 °C."
+              inhalt: { fluessig: 0.7, farbe: wasser, feststoff: weiss, blasen: true }
+              stand: { thermometer: 14 }
+        nojs:
+          de: "Versuch (Stoffe): Natron und Citronensäure kommen in Wasser. Es sprudelt, die Temperatur sinkt (Beispielwerte: 20 °C auf 14 °C). Citronensäure reizt Augen und Atemwege, Schutzbrille tragen."
+          en: "Experiment (substance level): baking soda and citric acid are added to water. It fizzes, the temperature drops (example values: 20 °C to 14 °C). Citric acid irritates eyes and airways, wear safety goggles."
+  - type: section
+    id: erklaeren
+    title: { de: Wohin geht die Energie?, en: Where does the energy go? }
+    blocks:
+      - type: definition
+        term: { de: Umgebung, en: Surroundings }
+        explanation:
+          de: "Alles, was nicht selbst reagiert, zum Beispiel Wasser, Glas, Thermometer, Luft und deine Hand."
+          en: "Everything that does not react itself, for example water, glass, thermometer, air and your hand."
+      - type: definition
+        term: { de: exotherm, en: exothermic }
+        explanation:
+          de: "Eine Reaktion, bei der die Stoffe Energie an die Umgebung abgeben. Die Umgebung wird wärmer."
+          en: "A reaction in which the substances give energy to the surroundings. The surroundings get warmer."
+      - type: definition
+        term: { de: endotherm, en: endothermic }
+        explanation:
+          de: "Eine Reaktion, bei der die Stoffe Energie aus der Umgebung aufnehmen. Ohne Heizen wird die Umgebung dabei kälter. Manche laufen nur, solange man heizt."
+          en: "A reaction in which the substances take up energy from the surroundings. Without heating, the surroundings get colder. Some only run while they are heated."
+      - type: text
+        text:
+          de: |
+            Im Glas misst das Thermometer das Gemisch. **Steigt** die Temperatur, hat die Reaktion Wärme freigesetzt.
+            Diese Wärme geht danach an die Umgebung: Die Reaktion ist exotherm.
+
+            **Sinkt** die Temperatur, ohne dass du kühlst, braucht die Reaktion Energie. Sie holt sie aus dem Wasser und dem Glas, deshalb
+            werden diese kälter. „Kälte“ entsteht dabei nicht: Es fehlt Wärme. Die Reaktion ist endotherm.
+
+            Manche endothermen Reaktionen laufen nur, wenn du dauernd heizt. Dann wird die Umgebung nicht kälter, und
+            trotzdem nehmen die Stoffe Energie auf.
+
+            **Eine harmlose Version von Versuch 2 für zu Hause:** Gib Brausepulver in wenig Wasser und fühle am Glas. Das Glas
+            wird etwas kühler.
+          en: |
+            In the glass the thermometer measures the mixture. If the temperature **rises**, the reaction has released
+            heat. This heat then goes to the surroundings: the reaction is exothermic.
+
+            If the temperature **drops** without any cooling, the reaction needs energy. It takes it from the water and the glass, so they
+            get colder. No “coldness” is made: heat is missing. The reaction is endothermic.
+
+            Some endothermic reactions only run while you keep heating. Then the surroundings do not get colder, yet the
+            substances still take up energy.
+
+            **A safe version of experiment 2 for home:** put sherbet powder into a little water and feel the glass. The
+            glass gets a little cooler.
+  - type: section
+    id: uebung
+    title: { de: Üben, en: Practise }
+    blocks:
+      - type: number
+        id: thermometer-ablesen
+        text:
+          de: Um wie viel Grad ändert sich die Temperatur von 1 (vorher) zu 2 (nachher)? Sinkt sie, schreib ein Minus.
+          en: By how many degrees does the temperature change from 1 (before) to 2 (after)? If it drops, write a minus.
+        material:
+          - type: figure
+            image: images/thermometer-vorher-nachher.svg
+            alt:
+              de: "Zwei Thermometer mit Skala von 10 bis 30. Thermometer 1 reicht bis einen Teilstrich über 20, Thermometer 2 bis zum Strich 15."
+              en: "Two thermometers with a scale from 10 to 30. Thermometer 1 reaches one mark above 20, thermometer 2 reaches the mark 15."
+            caption: { de: "1 vorher, 2 nachher, in °C.", en: "1 before, 2 after, in °C." }
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC-BY-4.0
+        answer: -6
+        tolerance: 0
+        unit: { de: °C, en: °C }
+        mistakes:
+          - answer: 6
+            message:
+              de: "Die Zahl der Grade passt, die Richtung nicht. Ist der Wert gestiegen oder gesunken?"
+              en: "The number of degrees fits, the direction does not. Did the value rise or fall?"
+          - answer: -5
+            message:
+              {
+                de: "Ein Teilstrich daneben. Zähle die Striche an beiden Thermometern.",
+                en: "One mark off. Count the marks on both thermometers.",
+              }
+          - answer: -7
+            message:
+              {
+                de: "Ein Teilstrich daneben. Zähle die Striche an beiden Thermometern.",
+                en: "One mark off. Count the marks on both thermometers.",
+              }
+          - answer: 15
+            message:
+              de: Du hast nur den Endwert abgelesen. Gefragt ist die Änderung.
+              en: You read only the final value. The question asks for the change.
+        hint:
+          {
+            de: "Lies beide Werte ab und rechne nachher minus vorher.",
+            en: "Read both values, then after minus before.",
+          }
+        explanation:
+          de: "Nachher minus vorher: 15 °C − 21 °C = −6 °C. Die Temperatur sinkt."
+          en: "After minus before: 15 °C − 21 °C = −6 °C. The temperature drops."
+      - type: generated
+        id: einordnen
+        given:
+          m: { pick: 1, from: { data: messungen } }
+        task:
+          text:
+            de: |
+              Zwei Gemische reagieren, niemand heizt (ausgedachte Übungswerte). A: von {{m.a0}} °C auf {{m.a1}} °C. B: von {{m.b0}} °C
+              auf {{m.b1}} °C. Bei welchem Gemisch ist die Reaktion **exotherm**?
+            en: |
+              Two mixtures react, nobody heats them (made-up practice values). A: from {{m.a0}} °C to {{m.a1}} °C. B: from {{m.b0}} °C to
+              {{m.b1}} °C. For which mixture is the reaction **exothermic**?
+        answer:
+          value: m.antwort
+          compare:
+            choice:
+              - { de: nur bei A, en: only for A }
+              - { de: nur bei B, en: only for B }
+              - { de: bei A und bei B, en: for both A and B }
+              - { de: weder bei A noch bei B, en: for neither A nor B }
+        mistakes:
+          - value: m.teil1
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
+          - value: m.teil2
+            message:
+              de: "Prüfe A und B einzeln: Steigt oder sinkt die Temperatur? Was bei einem gilt, sagt nichts über das andere."
+              en: "Check A and B one at a time: does the temperature rise or fall? One tells you nothing about the other."
+          - value: m.vertauscht
+            message:
+              de: "Genau umgedreht. Wer gibt bei exotherm Energie ab, und wird die Umgebung dann wärmer oder kälter?"
+              en: "Exactly the wrong way round. Who gives off energy when exothermic, and do the surroundings get warmer or colder?"
+        hint:
+          de: Vergleiche bei jedem Gemisch den Wert vorher und nachher. Die Höhe des Startwerts ist egal.
+          en: Compare before and after for each mixture. The starting value itself does not matter.
+      - type: multiple-choice
+        id: beobachtung
+        text:
+          de: Ein Gemisch in Wasser wird beim Reagieren kälter, ohne dass jemand kühlt. Was stimmt?
+          en: A mixture in water gets colder while reacting, without any cooling. What is true?
+        options:
+          - text: { de: Die Reaktion erzeugt Kälte und gibt sie ab., en: The reaction makes coldness and gives it off. }
+            correct: false
+            info:
+              de: Kälte wird nicht erzeugt. Kälter heißt, dass Wärme weggegangen ist.
+              en: Coldness is not made. Colder means that heat has gone.
+          - text: { de: Die reagierenden Stoffe nehmen Energie auf., en: The reacting substances take up energy. }
+            correct: true
+            info: { de: "Sie holen sie aus der Umgebung.", en: They take it from the surroundings. }
+          - text:
+              {
+                de: Das Wasser gehört zur Umgebung und gibt Wärme ab.,
+                en: The water is surroundings and gives off heat.,
+              }
+            correct: true
+            info: { de: "Deshalb sinkt seine Temperatur.", en: That is why its temperature drops. }
+          - text: { de: Bei der Reaktion verschwindet Energie., en: Energy vanishes in the reaction. }
+            correct: false
+            info:
+              de: Energie verschwindet nicht. Sie ist danach in den Produkten gespeichert.
+              en: Energy does not vanish. It is then stored in the products.
+        hint: { de: "Frag: Wer gibt Wärme ab, wer bekommt sie?", en: "Ask: who gives heat, who receives it?" }
+        explanation:
+          de: Bei endothermen Reaktionen wandert Energie aus der Umgebung in die Stoffe.
+          en: In endothermic reactions energy moves from the surroundings into the substances.

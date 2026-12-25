@@ -1,0 +1,458 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Die Energie bleibt erhalten", "en": "Energy is conserved" },
+  "description":
+    {
+      "de": "Vorher und nachher ist die Summe der Energie gleich.",
+      "en": "The total energy is the same before and after.",
+    },
+  "competencies": ["energieerhaltung"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "beobachten",
+        "title": { "de": "Zähl nach", "en": "Count" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Deine Batterielampe leuchtet abends neben dem Schlafsack. Ihre Energie wechselt dabei die Form. Geht dabei etwas verloren?\n\nDanach kannst du ausrechnen, wo die Energie nach einer Umwandlung steckt.",
+                  "en": "Your battery lamp shines next to your sleeping bag in the evening. Its energy changes form as it does so. Does anything get lost on the way?\n\nAfterwards you can work out where the energy is after a conversion.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Zähle im Bild die Energie vor und nach dem Leuchten. Gezählt wird in gleich großen „Teilen“. Die Zahlen sind ausgedacht.",
+                  "en": "In the picture, count the energy before and after the lamp shines. It is counted in equal “parts”. The numbers are made up.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "EnergieAnzeige",
+              "props":
+                {
+                  "art": "kette",
+                  "ebene": { "de": "Ebene: Stoffe", "en": "Level: substances" },
+                  "vorher": [{ "form": "chemisch", "name": { "de": "chemisch", "en": "chemical" }, "wert": 10 }],
+                  "nachher":
+                    [
+                      { "form": "chemisch", "name": { "de": "chemisch", "en": "chemical" }, "wert": 2 },
+                      { "form": "thermisch", "name": { "de": "thermisch", "en": "thermal" }, "wert": 5 },
+                      { "form": "strahlung", "name": { "de": "Strahlung", "en": "radiation" }, "wert": 3 },
+                    ],
+                  "summe": { "de": "Summe", "en": "Total" },
+                  "einheit": { "de": "Teile", "en": "parts" },
+                  "zurueck": { "de": "Zurück", "en": "Back" },
+                  "weiter": { "de": "Nächster Schritt", "en": "Next step" },
+                  "schritte":
+                    [
+                      {
+                        "satz":
+                          {
+                            "de": "Vorher: Die Stoffe in der Batterie haben zusammen chemische Energie.",
+                            "en": "Before: the substances in the battery together have chemical energy.",
+                          },
+                        "zeigt": ["ausgang"],
+                      },
+                      { "satz": { "de": "Die Lampe leuchtet.", "en": "The lamp shines." }, "zeigt": ["pfeil"] },
+                      {
+                        "satz":
+                          {
+                            "de": "Nachher: Rest in den Stoffen, Wärme und Licht. Vergleiche die Summen.",
+                            "en": "After: a rest in the substances, heat and light. Compare the totals.",
+                          },
+                        "zeigt": ["produkt", "zaehler"],
+                      },
+                    ],
+                },
+              "nojs":
+                {
+                  "de": "Kette mit ausgedachten Zahlen: vorher 10 Teile chemisch, nachher 2 Teile chemisch, 5 Teile thermisch, 3 Teile Strahlung. Beide Summen sind 10.",
+                  "en": "Chain with made-up numbers: before 10 parts chemical, after 2 parts chemical, 5 thermal, 3 radiation. Both totals are 10.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Messungen haben immer wieder ergeben, dass die Summe gleich bleibt. Das Bild zeigt diese Regel nur.",
+                  "en": "Measurements have shown again and again that the total stays the same. The picture only illustrates this rule.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaeren",
+        "title": { "de": "Die Summe bleibt", "en": "The total stays" },
+        "blocks":
+          [
+            {
+              "type": "definition",
+              "term": { "de": "Energieerhaltung", "en": "conservation of energy" },
+              "explanation":
+                {
+                  "de": "Energie wird nicht erzeugt und nicht vernichtet. Sie wird nur umgewandelt oder weitergegeben. Zählst du alles mit, auch die Umgebung, ist die Summe vorher und nachher gleich.",
+                  "en": "Energy is neither created nor destroyed. It is only converted or passed on. If you count everything, including the surroundings, the total is the same before and after.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Im Alltag sagt man „Energieverbrauch“. Gemeint ist: Die Energie ist danach in einer Form, die du schlecht nutzen kannst, zum Beispiel als Wärme in der Luft. [Energieerhaltungssatz (Wikipedia)](https://de.wikipedia.org/wiki/Energieerhaltungssatz).",
+                  "en": "In everyday life people say energy is “used up”. They mean: afterwards it is in a form you can hardly use, for example as warmth in the air. [Conservation of energy (Wikipedia)](https://en.wikipedia.org/wiki/Conservation_of_energy).",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Üben", "en": "Practise" },
+        "blocks":
+          [
+            {
+              "type": "generated",
+              "id": "fehlender-balken",
+              "given": { "v": { "int": [20, 40] }, "c": { "int": [3, 9] }, "s": { "int": [2, 8] } },
+              "where": ["c != s", "v != 2 * (c + s)"],
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ausgedachte Übungswerte: Vorher haben die Ausgangsstoffe {{v}} Teile chemische Energie. Nachher haben die Produkte {{c}} Teile chemische Energie, {{s}} Teile gehen als Strahlung weg, der Rest ist thermisch. Wie viele Teile sind thermisch?",
+                      "en": "Made-up practice values: before, the reactants have {{v}} parts of chemical energy. After, the products have {{c}} parts of chemical energy, {{s}} parts leave as radiation, the rest is thermal. How many parts are thermal?",
+                    },
+                },
+              "answer":
+                {
+                  "value": "v - c - s",
+                  "compare": { "number": { "format": "integer", "unit": { "de": "Teile", "en": "parts" } } },
+                },
+              "mistakes":
+                [
+                  {
+                    "value": "v - s",
+                    "message":
+                      {
+                        "de": "Die Produkte haben auch noch chemische Energie. Nicht alles wird frei.",
+                        "en": "The products still have chemical energy too. Not all of it is released.",
+                      },
+                  },
+                  {
+                    "value": "v - c",
+                    "message":
+                      {
+                        "de": "Ein Teil geht als Strahlung weg. Den hast du noch nicht berücksichtigt.",
+                        "en": "Part of it leaves as radiation. You have not taken that into account yet.",
+                      },
+                  },
+                  {
+                    "value": "c + s",
+                    "message":
+                      {
+                        "de": "Du hast nur die bekannten Teile nachher addiert. Vergleiche mit der Summe vorher.",
+                        "en": "You only added the known parts afterwards. Compare with the total before.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Die Summe nachher ist so groß wie die Summe vorher.",
+                  "en": "The total afterwards is as large as the total before.",
+                },
+            },
+            {
+              "type": "true-false",
+              "id": "summe-gleich",
+              "text":
+                {
+                  "de": "Eine Kerze brennt. Wärme und Licht zusammen sind die ganze Energie von vorher.",
+                  "en": "A candle burns. Heat and light together are all the energy from before.",
+                },
+              "answer": false,
+              "explanation":
+                {
+                  "de": "Die Produkte haben auch chemische Energie. Sie gehört mit in die Summe.",
+                  "en": "The products have chemical energy too. It belongs in the total.",
+                },
+              "hint":
+                { "de": "Welche Balken hat die Kette nachher?", "en": "Which bars does the chain have afterwards?" },
+            },
+            {
+              "type": "single-choice",
+              "id": "lagerfeuer",
+              "text":
+                {
+                  "de": "Am Lagerfeuer sagt jemand: „Das Feuer macht neue Energie.“ Was antwortest du?",
+                  "en": "At the campfire someone says: “The fire makes new energy.” What do you answer?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      { "de": "Stimmt, vorher war dort keine Energie.", "en": "True, there was no energy before." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Überlege, was Holz und Sauerstoff zusammen haben.",
+                        "en": "Think about what wood and oxygen have together.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es wandelt chemische Energie von Holz und Sauerstoff um.",
+                        "en": "It converts chemical energy of wood and oxygen.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Neu entsteht nichts.", "en": "Nothing is newly made." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es verbraucht Energie, bis keine mehr da ist.",
+                        "en": "It uses energy up until none is left.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Energie wird nicht vernichtet. Wohin gehen Wärme und Licht?",
+                        "en": "Energy is not destroyed. Where do heat and light go?",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Nur die Flamme hat Energie, das Holz nicht.",
+                        "en": "Only the flame has energy, not the wood.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ohne Holz und Sauerstoff gäbe es keine Flamme.",
+                        "en": "Without wood and oxygen there would be no flame.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Holz und Sauerstoff zusammen hatten die Energie vorher als chemische Energie.",
+                  "en": "Wood and oxygen together had the energy before as chemical energy.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "handy-warm",
+              "text":
+                {
+                  "de": "Ein Handy wird beim Benutzen warm, der Akku wird leerer. Was stimmt?",
+                  "en": "A phone gets warm while in use and its battery runs down. What is true?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Ein Teil der Energie wird zu Wärme.", "en": "Part of the energy becomes heat." },
+                    "correct": true,
+                    "info": { "de": "Das merkst du an der Temperatur.", "en": "You notice it from the temperature." },
+                  },
+                  {
+                    "text":
+                      { "de": "Die Wärme ist zusätzliche, neue Energie.", "en": "The warmth is extra, new energy." },
+                    "correct": false,
+                    "info": { "de": "Sie stammt aus dem Akku.", "en": "It comes from the battery." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Licht und Wärme zählen beide in die Summe.",
+                        "en": "Light and heat both count in the total.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Jede Form zählt mit.", "en": "Every form counts." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Leerer Akku heißt: Energie ist vernichtet.",
+                        "en": "An empty battery means energy is destroyed.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Sie ist nur in andere Formen übergegangen.",
+                        "en": "It has only passed into other forms.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Chemische Energie wird umgewandelt, unter anderem in Licht und Wärme. Die Summe bleibt gleich.",
+                  "en": "Chemical energy is converted, into light and heat among others. The total stays the same.",
+                },
+              "hint":
+                {
+                  "de": "Frag: Wohin geht die Energie aus dem Akku?",
+                  "en": "Ask: where does the energy from the battery go?",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "wohin-die-sieben",
+              "text":
+                {
+                  "de": "Eine Taschenlampe: Vorher hat die Batterie 10 Teile. Nachher leuchten 3 Teile als Licht. Jemand sagt: „7 Teile sind verbraucht.“ Welche Erklärung stimmt?",
+                  "en": "A torch: before, the battery has 10 parts. Afterwards 3 parts leave as light. Someone says: “7 parts are used up.” Which explanation is right?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Ein Teil ist noch in der Batterie, der Rest ist Wärme geworden.",
+                        "en": "Some is still in the battery, the rest has become heat.",
+                      },
+                    "correct": true,
+                    "info": { "de": "So stimmt die Summe.", "en": "That way the total is right." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Der Strom hat 7 Teile aufgebraucht, bevor das Licht entstand.",
+                        "en": "The current used up 7 parts before the light appeared.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Auch Strom verbraucht keine Energie, er überträgt sie. Wo ist sie jetzt?",
+                        "en": "A current uses up no energy, it carries it. Where is it now?",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die 7 Teile waren nie da, die Batterie hatte nur 3 Teile.",
+                        "en": "The 7 parts were never there, the battery had only 3 parts.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Vorher wurden 10 Teile gezählt. Sie müssen nachher irgendwo sein.",
+                        "en": "10 parts were counted before. They must be somewhere afterwards.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das Licht hat die Batterie verlassen, der Rest ist verschwunden.",
+                        "en": "The light has left the battery, the rest has vanished.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Energie verschwindet nicht. Denk daran, wie sich eine Lampe nach dem Leuchten anfühlt.",
+                        "en": "Energy does not vanish. Think of how a lamp feels after shining.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Die Summe bleibt 10 Teile: Licht, Wärme und der Rest in der Batterie.",
+                  "en": "The total stays 10 parts: light, heat and the rest in the battery.",
+                },
+            },
+            {
+              "type": "generated",
+              "id": "licht-anteil",
+              "given": { "a": { "pick": 1, "from": { "data": "lichtanteile" } } },
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ausgedachte Übungswerte: Die Batterie einer Lampe hat vorher {{a.v}} Teile Energie, nachher noch {{a.c}} Teile. Der Rest wird zu Licht und Wärme, und zwar {{a.k}}-mal so viel Wärme wie Licht. Wie viele Teile sind Licht?",
+                      "en": "Made-up practice values: a lamp's battery has {{a.v}} parts of energy before and {{a.c}} parts afterwards. The rest becomes light and heat, {{a.k}} times as much heat as light. How many parts are light?",
+                    },
+                },
+              "answer":
+                {
+                  "value": "a.l",
+                  "compare": { "number": { "format": "integer", "unit": { "de": "Teile", "en": "parts" } } },
+                },
+              "mistakes":
+                [
+                  {
+                    "value": "a.v - a.c",
+                    "message":
+                      {
+                        "de": "Das sind Licht und Wärme zusammen. Wie teilt sich das auf?",
+                        "en": "That is light and heat together. How does it split?",
+                      },
+                  },
+                  {
+                    "value": "(a.v - a.c) / a.k",
+                    "message":
+                      {
+                        "de": "Du hast den Rest durch den Faktor geteilt. Licht ist selbst auch eine Portion: Wie viele Portionen sind es zusammen?",
+                        "en": "You divided the rest by the factor. Light is a portion too: how many portions are there altogether?",
+                      },
+                  },
+                  {
+                    "value": "a.l * a.k",
+                    "message":
+                      {
+                        "de": "Das ist die Wärme. Gefragt ist das Licht.",
+                        "en": "That is the heat. The question asks for the light.",
+                      },
+                  },
+                  {
+                    "value": "a.v",
+                    "message":
+                      {
+                        "de": "Das ist alles von vorher. Ein Teil steckt noch in der Batterie.",
+                        "en": "That is everything from before. Part is still in the battery.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Zuerst: Wie viel wurde umgewandelt? Dann: in wie viele gleiche Portionen teilst du das?",
+                  "en": "First: how much was converted? Then: into how many equal portions do you split it?",
+                },
+              "steps":
+                [
+                  {
+                    "de": "Umgewandelt wurden {{a.v}} − {{a.c}} Teile. Licht ist 1 Portion, Wärme sind {{a.k}} Portionen.",
+                    "en": "{{a.v}} − {{a.c}} parts were converted. Light is 1 portion, heat is {{a.k}} portions.",
+                  },
+                  {
+                    "de": "Teile den Rest durch die Zahl aller Portionen, also durch {{a.k}} + 1. Licht: {{answer}}.",
+                    "en": "Divide the rest by the number of all portions, that is by {{a.k}} + 1. Light: {{answer}}.",
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "rueckblick",
+        "title": { "de": "Rückblick", "en": "Looking back" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Ins Notizheft kommt:\n\n- **Vier Formen:** chemisch, thermisch, Strahlung, elektrisch.\n- **Umwandlung:** Bei Reaktionen wechselt Energie die Form.\n- **Erhaltung:** Die Summe vorher und nachher ist gleich.",
+                  "en": "For your notebook:\n\n- **Four forms:** chemical, thermal, radiation, electrical.\n- **Conversion:** in reactions energy changes its form.\n- **Conservation:** the total before and after is the same.",
+                },
+            },
+          ],
+      },
+    ],
+}

@@ -1,0 +1,367 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Energieformen", "en": "Forms of energy" },
+  "description":
+    {
+      "de": "Vier Energieformen an dem erkennen, was man merkt und misst.",
+      "en": "Recognise four forms of energy by what you notice and measure.",
+    },
+  "competencies": ["energieformen-unterscheiden"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "messen",
+        "title": { "de": "Erst messen", "en": "Measure first" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Stell dir vor, du zeltest auf einem Ausflug neben einem Sportplatz. Am kühlen Abend wärmst du deine Finger an einem Handwärmer. Das ist ein kleiner Beutel, der warm wird. Woher kommt seine Wärme? Solche Fragen sammelst du in deinem Notizheft „Wohin geht die Energie?“.",
+                  "en": "Imagine you go on a trip and camp next to a sports field. On a chilly evening you warm your fingers on a hand warmer. It is a small pouch that gets warm. Where does its warmth come from? You collect such questions in your notebook “Where does the energy go?”.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Dein erster Eintrag ist eine Messung am Handwärmer. Schau nur zu und mache den Versuch nicht nach. Das Bild ist vereinfacht.",
+                  "en": "Your first entry is a measurement on a hand warmer. Only watch, do not copy the experiment. The picture is simplified.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "VersuchAnzeige",
+              "props":
+                {
+                  "gefaess": "becherglas",
+                  "geraete": ["thermometer"],
+                  "sicherheit": ["schutzbrille", "ghs02"],
+                  "skala": { "von": 0, "bis": 60 },
+                  "texte":
+                    {
+                      "bild":
+                        {
+                          "de": "Versuch im Becherglas mit Thermometer. Was man sieht, steht im Satz darunter.",
+                          "en": "Experiment in a beaker with a thermometer. The sentence below says what you see.",
+                        },
+                      "ebene": { "de": "Ebene: Stoffe", "en": "Level: substances" },
+                      "schritt": { "de": "Schritt {n} von {m}:", "en": "Step {n} of {m}:" },
+                      "zurueck": { "de": "Zurück", "en": "Back" },
+                      "weiter": { "de": "Nächster Schritt", "en": "Next step" },
+                      "sicherheit":
+                        {
+                          "schutzbrille": { "de": "Schutzbrille tragen", "en": "Wear safety goggles" },
+                          "ghs02": { "de": "Eisenpulver: entzündbar", "en": "Iron powder: flammable" },
+                        },
+                      "thermometer": { "de": "Thermometer: {t} °C", "en": "Thermometer: {t} °C" },
+                    },
+                  "schritte":
+                    [
+                      {
+                        "satz":
+                          {
+                            "de": "Das graue Gemisch aus dem Handwärmer liegt im Glas. Das Thermometer zeigt 20 °C.",
+                            "en": "The grey mixture from the hand warmer is in the glass. The thermometer shows 20 °C.",
+                          },
+                        "inhalt": { "feststoff": "grau" },
+                        "stand": { "thermometer": 20 },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Nach höchstens fünf Minuten zeigt das Thermometer etwa 40 °C.",
+                            "en": "After no more than five minutes the thermometer shows about 40 °C.",
+                          },
+                        "inhalt": { "feststoff": "grau" },
+                        "stand": { "thermometer": 40 },
+                      },
+                    ],
+                },
+              "nojs":
+                {
+                  "de": "Versuch (Stoffe), nur zum Ansehen: Das Gemisch aus einem Handwärmer (Eisenpulver, Aktivkohle, Kochsalz, Wasser) startet bei 20 °C. Innerhalb von fünf Minuten steigt die Temperatur auf etwa 40 °C. Eisenpulver ist entzündbar, Schutzbrille tragen.",
+                  "en": "Experiment (substance level), watch only: the mixture of a hand warmer (iron powder, activated carbon, table salt, water) starts at 20 °C. Within five minutes the temperature rises to about 40 °C. Iron powder is flammable, wear safety goggles.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Quelle: [GDCh, Experimentiervorschriften zum Wärmepflaster](https://www.gdch.de/fileadmin/downloads/Publikationen/Nachrichten_aus_der_Chemie/PDFs/Downloads/waermepflaster.pdf).",
+                  "en": "Source (in German): [GDCh, heat patch experiments](https://www.gdch.de/fileadmin/downloads/Publikationen/Nachrichten_aus_der_Chemie/PDFs/Downloads/waermepflaster.pdf).",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "formen",
+        "title": { "de": "Vier Formen", "en": "Four forms" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Das Thermometer zeigt: Etwas ist wärmer geworden. Neue Energie ist dabei nicht entstanden. Sie war vorher schon da, nur in einer anderen Form. Energie tritt in verschiedenen Formen auf. Vier davon brauchst du.",
+                  "en": "The thermometer shows that something got warmer. No new energy was made. It was there before, just in another form. Energy comes in different forms. You need four of them.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "chemische Energie", "en": "chemical energy" },
+              "explanation":
+                {
+                  "de": "Energie, die in Stoffen steckt und bei einer Reaktion frei werden kann. Beim Handwärmer gehört sie zu **Eisen, Sauerstoff und Wasser zusammen**, bei einer Kerze zu **Wachs und Sauerstoff zusammen**. Man sieht sie den Stoffen nicht an.",
+                  "en": "Energy held in substances that can be released in a reaction. In the hand warmer it belongs to **iron, oxygen and water together**, in a candle to **wax and oxygen together**. You cannot see it by looking.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "thermische Energie", "en": "thermal energy" },
+              "explanation":
+                {
+                  "de": "Energie eines Körpers, die mit seiner Temperatur zusammenhängt, zum Beispiel in warmem Wasser. Geht sie von warm nach kalt, heißt das **Wärme**. Die Temperatur (in °C) sagt, wie warm etwas ist. Sie ist keine Energie.",
+                  "en": "Energy of an object that goes with its temperature, for example in warm water. When it passes from warm to cold, it is called **heat**. Temperature (in °C) says how warm something is. It is not energy.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "temperatur-oder-energie",
+              "text":
+                {
+                  "de": "Im Versuch steigt das Thermometer von 20 °C auf 40 °C. Welcher Satz stimmt?",
+                  "en": "In the experiment the thermometer rises from 20 °C to 40 °C. Which sentence is right?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      { "de": "Die 40 °C sind die Menge der Energie.", "en": "The 40 °C are the amount of energy." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "°C ist die Einheit der Temperatur, nicht der Energie.",
+                        "en": "°C is the unit of temperature, not of energy.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die steigende Temperatur zeigt mehr thermische Energie im Gemisch.",
+                        "en": "The rising temperature shows more thermal energy in the mixture.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Die Temperatur ist das Zeichen, an dem du es merkst.",
+                        "en": "Temperature is the sign that tells you.",
+                      },
+                  },
+                  {
+                    "text":
+                      { "de": "Der Handwärmer hat Energie neu erzeugt.", "en": "The hand warmer created new energy." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Energie entsteht nicht neu. Überlege, wo sie vorher steckte.",
+                        "en": "Energy is not created. Think about where it was before.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Temperatur und Wärme sind dasselbe.", "en": "Temperature and heat are the same." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Temperatur sagt, wie warm etwas ist. Wärme ist Energie, die übergeht.",
+                        "en": "Temperature says how warm something is. Heat is energy passing over.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Das Thermometer misst die Temperatur. Daran merkst du, dass chemische Energie zu thermischer Energie wurde.",
+                  "en": "The thermometer measures temperature. It tells you that chemical energy became thermal energy.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Strahlungsenergie", "en": "radiant energy" },
+              "explanation":
+                {
+                  "de": "Energie, die als Strahlung unterwegs ist, zum Beispiel als Licht der Sonne oder einer Flamme. Auch die Wärme, die du von der Sonne oder einem heißen Ofen aus der Entfernung spürst, kommt als Strahlung an. Diese Strahlung siehst du nicht. Kurz: **Strahlung**.",
+                  "en": "Energy travelling as radiation, for example as light from the sun or a flame. The warmth you feel from a distance from the sun or a hot stove also arrives as radiation. You cannot see this radiation. In short: **radiation**.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "elektrische Energie", "en": "electrical energy" },
+              "explanation":
+                {
+                  "de": "Energie, die mit elektrischem Strom übertragen wird, zum Beispiel durch ein Kabel.",
+                  "en": "Energy carried by an electric current, for example through a cable.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Zum Nachlesen: [Chemische Energie](https://de.wikipedia.org/wiki/Chemische_Energie), [Wärme](https://de.wikipedia.org/wiki/W%C3%A4rme) (Wikipedia).",
+                  "en": "Read more: [chemical energy](https://en.wikipedia.org/wiki/Chemical_energy), [heat](https://en.wikipedia.org/wiki/Heat) (Wikipedia).",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Üben", "en": "Practise" },
+        "blocks":
+          [
+            {
+              "type": "matching",
+              "id": "formen-zuordnen",
+              "text": { "de": "Welche Energieform ist hier gemeint?", "en": "Which form of energy is meant here?" },
+              "pairs":
+                [
+                  {
+                    "left":
+                      {
+                        "de": "was ein Stein vom Lagerfeuer in deinen Schlafsack mitbringt",
+                        "en": "what a stone from the campfire brings into your sleeping bag",
+                      },
+                    "right": { "de": "thermisch", "en": "thermal" },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "was vom Kachelofen ohne Berührung und Luftzug ins Gesicht kommt",
+                        "en": "what reaches your face from a tiled stove without touch or draught",
+                      },
+                    "right": { "de": "Strahlung", "en": "radiation" },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "was in Benzin und Sauerstoff steckt, bevor das Mofa startet",
+                        "en": "what petrol and oxygen hold before the moped starts",
+                      },
+                    "right": { "de": "chemisch", "en": "chemical" },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "was vom Windrad durch die Leitung ins Dorf geht",
+                        "en": "what goes from a wind turbine along the line to the village",
+                      },
+                    "right": { "de": "elektrisch", "en": "electrical" },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Frag: Steckt die Energie in Stoffen, in der Wärme eines Körpers, in Strahlung oder im Strom? Beim Kachelofen ist sie nicht thermisch gefragt: Was ohne Berührung und Luftzug ankommt, ist unsichtbare Strahlung.",
+                  "en": "Ask: is the energy held in substances, in the warmth of an object, in radiation or in a current? For the tiled stove the answer is not thermal: what arrives without touch or draught is invisible radiation.",
+                },
+              "hint":
+                {
+                  "de": "Was merkst oder misst du, und wo steckt die Energie?",
+                  "en": "What do you notice or measure, and where is the energy?",
+                },
+            },
+            {
+              "type": "generated",
+              "id": "form-erkennen",
+              "given": { "f": { "pick": 1, "from": { "data": "energiefaelle" } } },
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "{{f.fall}}. Welche Energieform ist gefragt?",
+                      "en": "{{f.fall}}. Which form of energy is asked for?",
+                    },
+                },
+              "answer":
+                {
+                  "value": "f.form",
+                  "compare":
+                    {
+                      "choice":
+                        [
+                          { "de": "chemisch", "en": "chemical" },
+                          { "de": "thermisch", "en": "thermal" },
+                          { "de": "Strahlung", "en": "radiation" },
+                          { "de": "elektrisch", "en": "electrical" },
+                        ],
+                    },
+                },
+              "mistakes":
+                [
+                  { "value": "f.w1", "message": { "de": "{{f.t1}}", "en": "{{f.t1}}" } },
+                  { "value": "f.w2", "message": { "de": "{{f.t2}}", "en": "{{f.t2}}" } },
+                  { "value": "f.w3", "message": { "de": "{{f.t3}}", "en": "{{f.t3}}" } },
+                ],
+              "hint":
+                {
+                  "de": "Wonach fragt der Teil nach dem Doppelpunkt? Das erste Wort kann täuschen.",
+                  "en": "What does the part after the colon ask about? The first word can mislead.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "wo-chemisch",
+              "text":
+                { "de": "Wobei geht es um chemische Energie?", "en": "Which of these are about chemical energy?" },
+              "options":
+                [
+                  {
+                    "text": { "de": "Wachs und Sauerstoff zusammen", "en": "wax and oxygen together" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Beim Brennen reagieren beide, dabei wird Energie frei.",
+                        "en": "Both react when burning, and energy is released.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Eisen, Sauerstoff und Wasser im Handwärmer",
+                        "en": "iron, oxygen and water in the hand warmer",
+                      },
+                    "correct": true,
+                    "info":
+                      { "de": "Sie reagieren, das Gemisch wird warm.", "en": "They react and the mixture gets warm." },
+                  },
+                  {
+                    "text": { "de": "Licht einer Taschenlampe", "en": "light of a torch" },
+                    "correct": false,
+                    "info": { "de": "Licht ist unterwegs als Strahlung.", "en": "Light travels as radiation." },
+                  },
+                  {
+                    "text": { "de": "warmes Wasser in der Wärmflasche", "en": "warm water in a hot-water bottle" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Hier zählt die Temperatur: thermische Energie.",
+                        "en": "Here the temperature counts: thermal energy.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Chemische Energie gehört zu Stoffen, die miteinander reagieren können.",
+                  "en": "Chemical energy belongs to substances that can react with each other.",
+                },
+              "hint":
+                {
+                  "de": "Frag bei jedem: Sind das Stoffe, die reagieren können?",
+                  "en": "Ask for each: are these substances that can react?",
+                },
+            },
+          ],
+      },
+    ],
+}

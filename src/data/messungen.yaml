@@ -1,0 +1,161 @@
+# Ausgedachte Übungswerte für anonyme Gemische, keine Messwerte zu echten Stoffen.
+- {
+    a0: 20,
+    a1: 26,
+    b0: 22,
+    b1: 26,
+    antwort: { de: bei A und bei B, en: for both A and B },
+    vertauscht: { de: weder bei A noch bei B, en: for neither A nor B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
+- {
+    a0: 20,
+    a1: 26,
+    b0: 28,
+    b1: 24,
+    antwort: { de: nur bei A, en: only for A },
+    vertauscht: { de: nur bei B, en: only for B },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 28,
+    a1: 22,
+    b0: 22,
+    b1: 26,
+    antwort: { de: nur bei B, en: only for B },
+    vertauscht: { de: nur bei A, en: only for A },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 20,
+    a1: 14,
+    b0: 22,
+    b1: 18,
+    antwort: { de: weder bei A noch bei B, en: for neither A nor B },
+    vertauscht: { de: bei A und bei B, en: for both A and B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
+- {
+    a0: 19,
+    a1: 22,
+    b0: 18,
+    b1: 25,
+    antwort: { de: bei A und bei B, en: for both A and B },
+    vertauscht: { de: weder bei A noch bei B, en: for neither A nor B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
+- {
+    a0: 19,
+    a1: 22,
+    b0: 18,
+    b1: 11,
+    antwort: { de: nur bei A, en: only for A },
+    vertauscht: { de: nur bei B, en: only for B },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 19,
+    a1: 16,
+    b0: 18,
+    b1: 25,
+    antwort: { de: nur bei B, en: only for B },
+    vertauscht: { de: nur bei A, en: only for A },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 19,
+    a1: 16,
+    b0: 18,
+    b1: 11,
+    antwort: { de: weder bei A noch bei B, en: for neither A nor B },
+    vertauscht: { de: bei A und bei B, en: for both A and B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
+- {
+    a0: 22,
+    a1: 30,
+    b0: 20,
+    b1: 25,
+    antwort: { de: bei A und bei B, en: for both A and B },
+    vertauscht: { de: weder bei A noch bei B, en: for neither A nor B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
+- {
+    a0: 22,
+    a1: 30,
+    b0: 32,
+    b1: 27,
+    antwort: { de: nur bei A, en: only for A },
+    vertauscht: { de: nur bei B, en: only for B },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 27,
+    a1: 19,
+    b0: 20,
+    b1: 25,
+    antwort: { de: nur bei B, en: only for B },
+    vertauscht: { de: nur bei A, en: only for A },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 22,
+    a1: 14,
+    b0: 20,
+    b1: 15,
+    antwort: { de: weder bei A noch bei B, en: for neither A nor B },
+    vertauscht: { de: bei A und bei B, en: for both A and B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
+- {
+    a0: 18,
+    a1: 23,
+    b0: 21,
+    b1: 24,
+    antwort: { de: bei A und bei B, en: for both A and B },
+    vertauscht: { de: weder bei A noch bei B, en: for neither A nor B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
+- {
+    a0: 18,
+    a1: 23,
+    b0: 21,
+    b1: 18,
+    antwort: { de: nur bei A, en: only for A },
+    vertauscht: { de: nur bei B, en: only for B },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 18,
+    a1: 13,
+    b0: 21,
+    b1: 24,
+    antwort: { de: nur bei B, en: only for B },
+    vertauscht: { de: nur bei A, en: only for A },
+    teil1: { de: bei A und bei B, en: for both A and B },
+    teil2: { de: weder bei A noch bei B, en: for neither A nor B },
+  }
+- {
+    a0: 18,
+    a1: 13,
+    b0: 21,
+    b1: 18,
+    antwort: { de: weder bei A noch bei B, en: for neither A nor B },
+    vertauscht: { de: bei A und bei B, en: for both A and B },
+    teil1: { de: nur bei A, en: only for A },
+    teil2: { de: nur bei B, en: only for B },
+  }
